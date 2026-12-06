@@ -35,7 +35,14 @@
         "targetId": "6e62-9887-b03e-46f3",
         "type": "catalogue"
       },
-      {"name": "Imperium - Space Marines - Iron Hands", "id": "ca6b-9a72-a148-ae3f", "targetId": "935c-9f41-efac-ccfa", "type": "catalogue"}
+      {"name": "Imperium - Space Marines - Iron Hands", "id": "ca6b-9a72-a148-ae3f", "targetId": "935c-9f41-efac-ccfa", "type": "catalogue"},
+      {
+        "name": "Imperium - Space Marines - Space Wolves",
+        "id": "ef22-59d5-8060-760c",
+        "importRootEntries": false,
+        "targetId": "9c0d-bbf9-f128-8d31",
+        "type": "catalogue"
+      }
     ],
     "categoryEntries": [
       {"name": "[Chapter]", "id": "109e-e658-ee85-f181", "hidden": false},
@@ -828,7 +835,6 @@
       },
       {"name": "Reiver Squad", "id": "ae26-fb58-1442-f606", "hidden": false},
       {"name": "Incursor Squad", "id": "0cc9-5119-c967-e9d3", "hidden": false},
-      {"name": "Gravis", "id": "4e36-cdf8-e88f-dfaf", "hidden": false},
       {"name": "Inceptor Squad", "id": "d61a-1b70-111b-2e69", "hidden": false},
       {"name": "Suppressor Squad", "id": "c1dd-2ab9-94f7-0de7", "hidden": false},
       {"name": "Invader ATV", "id": "53ae-5b06-e751-88e8", "hidden": false},
@@ -1462,6 +1468,63 @@
             ]
           },
           {"name": "Vetran", "id": "ad02-6547-29ce-a64f", "hidden": false, "import": true, "targetId": "9afe-c14a-8172-9260", "type": "selectionEntry"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -1755,17 +1818,32 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditions": [
+            "conditionGroups": [
               {
-                "childId": "f935-82ae-81b0-2f0a",
-                "childName": "The Death Company",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f935-82ae-81b0-2f0a",
+                    "childName": "The Death Company",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -1827,6 +1905,63 @@
                     "scope": "force",
                     "shared": true,
                     "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1916,6 +2051,30 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -2026,6 +2185,16 @@
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -2092,6 +2261,74 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c7b7-b755-3afa-865f",
+                    "childName": "Dark Angels",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -2183,6 +2420,74 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -2218,6 +2523,50 @@
                 "shared": true,
                 "type": "instanceOf",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -2427,6 +2776,30 @@
             ]
           }
         ],
+        "modifierGroups": [
+          {
+            "comment": "Space Wolves",
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "41ca-4b23-3628-28b8",
+                "childName": "[Space Wolves]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"affects": "self.entries.recursive.29f9-6830-abbf-1619", "field": "hidden", "type": "set", "value": false},
+              {"affects": "self.entries.recursive.d234-b9a2-6840-fa97", "field": "hidden", "type": "set", "value": false},
+              {"affects": "self.entries.recursive.d234-b9a2-6840-fa97", "field": "hidden", "type": "set", "value": false},
+              {"affects": "self.entries.recursive.4c9f-5912-9c70-8062", "field": "hidden", "type": "set", "value": false}
+            ]
+          }
+        ],
         "modifiers": [
           {
             "field": "hidden",
@@ -2529,6 +2902,74 @@
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
           }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c7b7-b755-3afa-865f",
+                    "childName": "Dark Angels",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -2564,6 +3005,72 @@
                 "shared": true,
                 "type": "instanceOf",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -2659,6 +3166,16 @@
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -2680,6 +3197,74 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -2728,6 +3313,16 @@
                     "scope": "roster",
                     "shared": true,
                     "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2831,6 +3426,72 @@
                 "shared": true,
                 "type": "instanceOf",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -3014,6 +3675,16 @@
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -3035,6 +3706,74 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -3092,6 +3831,52 @@
                         "value": 1
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c7b7-b755-3afa-865f",
+                    "childName": "Dark Angels",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -3195,6 +3980,52 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "c7b7-b755-3afa-865f",
+                    "childName": "Dark Angels",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -3336,6 +4167,63 @@
                     "scope": "force",
                     "shared": true,
                     "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3620,6 +4508,16 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -3778,6 +4676,63 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -4000,6 +4955,52 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -4260,6 +5261,61 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "24e8-efde-3148-5d6e",
+                    "childName": "Black Templars",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -4344,6 +5400,16 @@
                     "scope": "roster",
                     "shared": true,
                     "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -4826,6 +5892,74 @@
               }
             ]
           }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -4861,6 +5995,61 @@
                 "shared": true,
                 "type": "instanceOf",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5bc5-fa86-1838-ee2e",
+                    "childName": "Grey Shields",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -5732,7 +6921,160 @@
         "targetId": "fa9a-ec8e-fc06-7ead",
         "type": "selectionEntry",
         "infoLinks": [{"name": "Combat Squads", "id": "bebf-4bb5-4e5d-aa4b", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"}]
-      }
+      },
+      {
+        "name": "Long Fangs",
+        "id": "acfe-4ec1-6881-3f45",
+        "hidden": false,
+        "import": true,
+        "targetId": "3472-e0c0-98c0-4211",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Fire Support", "id": "9efa-3cca-0108-cb11", "hidden": false, "primary": false, "targetId": "9d11-10f0-2d96-59e3"}]
+      },
+      {
+        "name": "Theiygn Battle Leader",
+        "id": "ec63-7270-25ff-5070",
+        "hidden": false,
+        "import": true,
+        "targetId": "157e-e9c5-1e57-153d",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "06d7-9af5-d9fe-83d2", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Logan Grimnar, The Old Wolf",
+        "id": "026d-cc61-2bb5-474b",
+        "hidden": false,
+        "import": true,
+        "targetId": "d4dc-d349-2ce9-33d2",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "b34d-4ed9-5610-e7c9", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Ragnar Blackmane",
+        "id": "6f9f-c822-e780-bf06",
+        "hidden": false,
+        "import": true,
+        "targetId": "fb9d-4c05-7d63-042c",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "84dc-4cdb-2ce7-bba9", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Krom Dragongaze",
+        "id": "ed0d-8d51-fab6-98c9",
+        "hidden": false,
+        "import": true,
+        "targetId": "09b2-51c3-1d96-ab45",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "a805-3989-08a5-5892", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Harold Deathwolf",
+        "id": "ee8f-bba8-68e7-3b06",
+        "hidden": false,
+        "import": true,
+        "targetId": "151a-86f6-07f3-34a3",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "9d30-e5e0-a9c2-bdaa", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Bran Redmaw",
+        "id": "3cf9-a018-56c3-7540",
+        "hidden": false,
+        "import": true,
+        "targetId": "e335-445a-e0b7-63f1",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "55b1-bcaf-d502-7143", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Arjac Rockfist",
+        "id": "de22-4a1c-d03b-424d",
+        "hidden": false,
+        "import": true,
+        "targetId": "2416-e929-f2e0-8db8",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "9199-7640-5acc-38df", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Canis Wolfborn",
+        "id": "9124-23c0-8950-a2bd",
+        "hidden": false,
+        "import": true,
+        "targetId": "f5db-e51e-4192-477e",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "9987-a539-b6f3-572c", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Njal Stormcaller",
+        "id": "0a46-388a-9a67-cc66",
+        "hidden": false,
+        "import": true,
+        "targetId": "a652-2b40-63a6-5f30",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "1f19-9087-c5d8-a07f", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Ulrik the Slayer",
+        "id": "1d80-ff92-069e-c734",
+        "hidden": false,
+        "import": true,
+        "targetId": "1d43-53df-fc0d-f341",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "7683-5170-a4e5-596a", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Bjorn the Fell Handed",
+        "id": "2c25-0ff2-a623-4a53",
+        "hidden": false,
+        "import": true,
+        "targetId": "b442-ee26-6777-0ce8",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "4677-156c-c848-2b5a", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Bloodclaws",
+        "id": "c0b5-74e7-e2d1-f79e",
+        "hidden": false,
+        "import": true,
+        "targetId": "839f-82b9-06cd-11c5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Battle Line", "id": "e6d9-ea14-b8fd-61b3", "hidden": false, "primary": false, "targetId": "52a4-b849-6620-8858"}]
+      },
+      {
+        "name": "Grey Hunters",
+        "id": "0bdd-c085-bce9-d51c",
+        "hidden": false,
+        "import": true,
+        "targetId": "4d23-5f9e-92e5-34f9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Battle Line", "id": "cb04-86c9-d6fc-cadb", "hidden": false, "primary": false, "targetId": "52a4-b849-6620-8858"}]
+      },
+      {"name": "Theiygn Guard", "id": "1db9-aa87-eb45-1af0", "hidden": false, "import": true, "targetId": "a827-3521-5634-2e19", "type": "selectionEntry"},
+      {"name": "Wolf Scouts", "id": "b299-ba1e-aa8b-fb90", "hidden": false, "import": true, "targetId": "793a-4130-9818-28da", "type": "selectionEntry"},
+      {"name": "Hounds of Morkai", "id": "00ba-383e-6419-6bd7", "hidden": false, "import": true, "targetId": "ed1e-d913-1e3a-fe46", "type": "selectionEntry"},
+      {"name": "Wulfen", "id": "255b-e1d0-ee6a-22ee", "hidden": false, "import": true, "targetId": "dda3-e695-bfe3-956c", "type": "selectionEntry"},
+      {"name": "Murderfang", "id": "785b-cbad-7a7e-3284", "hidden": false, "import": true, "targetId": "83d2-464d-98ef-df09", "type": "selectionEntry"},
+      {"name": "Lukas the Trickster", "id": "e2d1-f62d-1281-1a1b", "hidden": false, "import": true, "targetId": "976f-0da5-1631-bdbd", "type": "selectionEntry"},
+      {"name": "Stormwolf Gunship", "id": "4dec-8d87-7a49-553d", "hidden": false, "import": true, "targetId": "2110-7439-60c4-f025", "type": "selectionEntry"},
+      {"name": "Stormfang Gunship", "id": "36b1-49bc-d8ee-1d44", "hidden": false, "import": true, "targetId": "bca2-d08b-5a13-feff", "type": "selectionEntry"},
+      {
+        "name": "Skyclaws",
+        "id": "913f-88d0-aadd-09f8",
+        "hidden": false,
+        "import": true,
+        "targetId": "ef7b-4274-f093-2f2f",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Close Support", "id": "ff00-cb10-4644-a656", "hidden": false, "primary": false, "targetId": "720b-794e-4235-f757"}]
+      },
+      {
+        "name": "Swiftclaws",
+        "id": "aa9f-8e87-93e4-15b5",
+        "hidden": false,
+        "import": true,
+        "targetId": "6704-4469-00e5-c39a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Close Support", "id": "d5ed-5ee4-4647-d5b0", "hidden": false, "primary": false, "targetId": "720b-794e-4235-f757"}]
+      },
+      {"name": "Fenrisian Wolf Pack", "id": "a11c-b3e2-eb81-8e99", "hidden": false, "import": true, "targetId": "b6d0-29f8-384e-51d2", "type": "selectionEntry"}
     ],
     "publications": [{"name": "The Long War - Codex Space Marines", "id": "1606-03fb-e01d-e0cf", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -5881,6 +7223,14 @@
                 "import": true,
                 "targetId": "e03a-af68-b0fe-dee1",
                 "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Space Wolves Rites of War",
+                "id": "bc49-e047-acff-95de",
+                "hidden": false,
+                "import": true,
+                "targetId": "d895-d52b-559c-f106",
+                "type": "selectionEntryGroup"
               }
             ],
             "modifierGroups": [
@@ -5934,6 +7284,16 @@
                       {
                         "childId": "d6b5-16f9-ff80-5764",
                         "childName": "[Iron Hands]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "41ca-4b23-3628-28b8",
+                        "childName": "[Space Wolves]",
                         "field": "selections",
                         "includeChildSelections": false,
                         "scope": "force",
@@ -6037,16 +7397,31 @@
                     "field": "hidden",
                     "type": "set",
                     "value": true,
-                    "conditions": [
+                    "conditionGroups": [
                       {
-                        "childId": "ee46-6cc6-6244-6172",
-                        "childName": "[Black Templars]",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "ee46-6cc6-6244-6172",
+                            "childName": "[Black Templars]",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "41ca-4b23-3628-28b8",
+                            "childName": "[Space Wolves]",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
                     ]
                   }
@@ -6243,7 +7618,8 @@
               {"name": "Dark Angels", "id": "5ab0-50ad-856e-6003", "hidden": false, "import": true, "targetId": "c7b7-b755-3afa-865f", "type": "selectionEntry"},
               {"name": "Imperial Fists", "id": "b01a-eb26-103d-ab74", "hidden": false, "import": true, "targetId": "2e4b-aee9-4a40-d0a7", "type": "selectionEntry"},
               {"name": "Blood Angles", "id": "f6ea-b1a4-1bf5-d539", "hidden": false, "import": true, "targetId": "69c3-944c-6e99-d38c", "type": "selectionEntry"},
-              {"name": "Iron Hands", "id": "498c-4f4e-294d-1e94", "hidden": false, "import": true, "targetId": "0201-874d-8bc8-9a94", "type": "selectionEntry"}
+              {"name": "Iron Hands", "id": "498c-4f4e-294d-1e94", "hidden": false, "import": true, "targetId": "0201-874d-8bc8-9a94", "type": "selectionEntry"},
+              {"name": "Space Wolves", "id": "0bd5-4c2e-bafb-9dcb", "hidden": false, "import": true, "targetId": "223b-00aa-fd1e-3985", "type": "selectionEntry"}
             ],
             "modifiers": [
               {
@@ -9135,7 +10511,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "Space Wolves", "id": "9d63-683f-e85e-4991", "hidden": false, "targetId": "5cde-02d7-a0c0-e889", "type": "infoGroup"}
         ]
       },
       {
@@ -9581,24 +10958,6 @@
         ]
       },
       {
-        "name": "Scout Armour",
-        "id": "a4ba-4903-d3aa-0406",
-        "hidden": false,
-        "import": true,
-        "page": "9",
-        "publicationId": "1606-03fb-e01d-e0cf",
-        "type": "upgrade",
-        "modifiers": [{"affects": "profiles.Unit", "field": "c9ff-af68-092c-c4b3", "scope": "model", "type": "set", "value": "4"}],
-        "rules": [
-          {
-            "name": "Scout Armour",
-            "id": "1067-ff6e-5774-025d",
-            "description": "Basic Armour used by Space Marine Scout forces. It's lightweight and easy to move in. It provides a 4+ Armour save and gives the wearer the Scout, Outflank and Skirmisher special rules.",
-            "hidden": false
-          }
-        ]
-      },
-      {
         "name": "Tempest Bolter",
         "id": "9061-f012-9622-cdf4",
         "collective": true,
@@ -9729,33 +11088,6 @@
               {"name": "Strength", "$text": "9", "typeId": "4e85-0d56-33e2-acca"},
               {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
               {"name": "Rules", "$text": "Hunter Missile\nLauncher Skyfire", "typeId": "ba87-19e9-d692-6e30"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Skyhammer Missile Launcher",
-        "id": "a998-7c02-c223-dc33",
-        "collective": true,
-        "hidden": false,
-        "import": true,
-        "page": "15",
-        "publicationId": "1606-03fb-e01d-e0cf",
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Skyhammer Missile Launcher",
-            "id": "f572-0e78-14eb-8270",
-            "hidden": false,
-            "typeId": "4425-e2ff-1ce0-83c1",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-              {"name": "A", "$text": "2", "typeId": "0048-3de8-a98b-d7dd"},
-              {"name": "Range", "$text": "48", "typeId": "83a1-168d-3aa3-97f8"},
-              {"name": "Strength", "$text": "8", "typeId": "4e85-0d56-33e2-acca"},
-              {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
-              {"name": "Rules", "$text": "Skyfire", "typeId": "ba87-19e9-d692-6e30"}
             ]
           }
         ]
@@ -10495,53 +11827,6 @@
           {"name": "And they shall know no Fear", "id": "cd70-9983-2de9-26fc", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"},
           {"name": "Combat Squads", "id": "481f-33fc-ad9d-eff7", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Support Sergeant",
@@ -10734,103 +12019,17 @@
                 "import": true,
                 "targetId": "7850-b4d5-657d-7ea6",
                 "type": "selectionEntryGroup"
-              }
-            ],
-            "infoLinks": [{"name": "Sergeant", "id": "4d35-da95-a53a-fd36", "hidden": false, "targetId": "f345-9232-1970-d879", "type": "profile"}],
-            "selectionEntries": [
-              {
-                "name": "Castellan Krak Launcher",
-                "id": "408b-639b-71c7-1f3f",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "3885-9e59-0947-7257-min",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "3885-9e59-0947-7257-max",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
-                "modifierGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "ee56-3b5b-d487-68f2",
-                        "childName": "Castellan Krak Launcher",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [
-                      {"field": "3885-9e59-0947-7257-min", "type": "set", "value": 0},
-                      {"field": "3885-9e59-0947-7257-max", "type": "set", "value": 0},
-                      {"field": "hidden", "type": "set", "value": true}
-                    ]
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Castellan Krak Launcher (Castellan Missiles)",
-                    "id": "114a-9022-3f12-fbab",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "48", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "8", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Sunder, Ammo (1)", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
-                  },
-                  {
-                    "name": "Castellan Krak Launcher (Castellan Missiles)",
-                    "id": "2f6d-ec38-4fc7-5797",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "3", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Indirect Fire, Combi", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
-                  }
-                ]
               },
               {
                 "name": "Castellan Frag Launcher",
-                "id": "dfb3-1bbf-da4c-e2c5",
+                "id": "37a8-b092-f77b-1014",
                 "hidden": false,
                 "import": true,
-                "type": "upgrade",
+                "targetId": "3bf0-a191-c889-fb2c",
+                "type": "selectionEntry",
                 "constraints": [
                   {
-                    "id": "7fb8-7bd6-054e-9af0-min",
+                    "id": "6df3-8df2-8377-b7f7",
                     "automatic": true,
                     "field": "selections",
                     "includeChildSelections": false,
@@ -10840,7 +12039,7 @@
                     "value": 1
                   },
                   {
-                    "id": "7fb8-7bd6-054e-9af0-max",
+                    "id": "3a25-fb55-de92-0dbe",
                     "automatic": true,
                     "field": "selections",
                     "includeChildSelections": false,
@@ -10867,46 +12066,68 @@
                       }
                     ],
                     "modifiers": [
-                      {"field": "7fb8-7bd6-054e-9af0-min", "type": "set", "value": 0},
-                      {"field": "7fb8-7bd6-054e-9af0-max", "type": "set", "value": 0},
+                      {"field": "6df3-8df2-8377-b7f7", "type": "set", "value": 0},
+                      {"field": "3a25-fb55-de92-0dbe", "type": "set", "value": 0},
                       {"field": "hidden", "type": "set", "value": true}
                     ]
                   }
-                ],
-                "profiles": [
+                ]
+              },
+              {
+                "name": "Castellan Krak Launcher",
+                "id": "ffc4-11b8-10a2-b00d",
+                "hidden": false,
+                "import": true,
+                "targetId": "6530-bc20-828b-4fa5",
+                "type": "selectionEntry",
+                "constraints": [
                   {
-                    "name": "Castellan Frag Launcher (Frag)",
-                    "id": "f9fd-bfb1-0fa3-7d0a",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "48", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Blast (Small), Barrage (3) Ammo (1)", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
+                    "id": "d9d5-20d4-41dc-8da7",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
                   },
                   {
-                    "name": "Castellan Frag Launcher (Castellan Missiles)",
-                    "id": "0726-c1c5-5c38-adb3",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "3", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Indirect Fire, Combi", "typeId": "ba87-19e9-d692-6e30"}
+                    "id": "bacf-6346-51bf-fdf3",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "ee56-3b5b-d487-68f2",
+                        "childName": "Castellan Krak Launcher",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {"field": "d9d5-20d4-41dc-8da7", "type": "set", "value": 0},
+                      {"field": "bacf-6346-51bf-fdf3", "type": "set", "value": 0},
+                      {"field": "hidden", "type": "set", "value": true}
                     ]
                   }
                 ]
               }
-            ]
+            ],
+            "infoLinks": [{"name": "Sergeant", "id": "4d35-da95-a53a-fd36", "hidden": false, "targetId": "f345-9232-1970-d879", "type": "profile"}]
           },
           {
             "name": "Support Marine",
@@ -10922,6 +12143,58 @@
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
             "entryLinks": [
               {
+                "name": "Castellan Krak Launcher",
+                "id": "c37e-4138-bcb5-4e1e",
+                "hidden": false,
+                "targetId": "6530-bc20-828b-4fa5",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "4080-8722-8b69-7983-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "4080-8722-8b69-7983-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "ee56-3b5b-d487-68f2",
+                        "childName": "Castellan Krak Launcher",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {"field": "4080-8722-8b69-7983-min", "type": "set", "value": 0},
+                      {"field": "4080-8722-8b69-7983-max", "type": "set", "value": 0},
+                      {"field": "hidden", "type": "set", "value": true}
+                    ]
+                  }
+                ]
+              },
+              {
                 "name": "Bolt Pistol",
                 "id": "6609-8d44-c9f6-863a",
                 "defaultAmount": "1",
@@ -10932,6 +12205,58 @@
                 "constraints": [
                   {"id": "4ab5-4e87-875e-da13-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "4ab5-4e87-875e-da13-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Castellan Frag Launcher",
+                "id": "de58-4a47-6aba-a7e5",
+                "hidden": false,
+                "targetId": "3bf0-a191-c889-fb2c",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "3713-e7b0-b33c-7674-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "3713-e7b0-b33c-7674-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "03ad-cb52-e2f7-a4a7",
+                        "childName": "Castellan Frag Launcher",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {"field": "3713-e7b0-b33c-7674-min", "type": "set", "value": 0},
+                      {"field": "3713-e7b0-b33c-7674-max", "type": "set", "value": 0},
+                      {"field": "hidden", "type": "set", "value": true}
+                    ]
+                  }
                 ]
               },
               {"name": "Frag Grenades", "id": "acae-4920-5e8a-ba12", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
@@ -11076,177 +12401,7 @@
                 "type": "selectionEntryGroup"
               }
             ],
-            "infoLinks": [{"name": "Marine", "id": "d763-d89e-933c-1fb8", "hidden": false, "targetId": "19c0-dec2-3eb5-d2ad", "type": "profile"}],
-            "selectionEntries": [
-              {
-                "name": "Castellan Krak Launcher",
-                "id": "6530-bc20-828b-4fa5",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "4080-8722-8b69-7983-min",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "4080-8722-8b69-7983-max",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
-                "modifierGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "ee56-3b5b-d487-68f2",
-                        "childName": "Castellan Krak Launcher",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [
-                      {"field": "4080-8722-8b69-7983-min", "type": "set", "value": 0},
-                      {"field": "4080-8722-8b69-7983-max", "type": "set", "value": 0},
-                      {"field": "hidden", "type": "set", "value": true}
-                    ]
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Castellan Krak Launcher (Castellan Missiles)",
-                    "id": "4e01-e934-cbe4-c2b8",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "48", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "8", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Sunder, Ammo (1)", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
-                  },
-                  {
-                    "name": "Castellan Krak Launcher (Castellan Missiles)",
-                    "id": "cdd4-5944-4fa8-bce6",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "3", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Indirect Fire, Combi", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Castellan Frag Launcher",
-                "id": "3bf0-a191-c889-fb2c",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "3713-e7b0-b33c-7674-min",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "min",
-                    "value": 1
-                  },
-                  {
-                    "id": "3713-e7b0-b33c-7674-max",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-                "modifierGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "03ad-cb52-e2f7-a4a7",
-                        "childName": "Castellan Frag Launcher",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ],
-                    "modifiers": [
-                      {"field": "3713-e7b0-b33c-7674-min", "type": "set", "value": 0},
-                      {"field": "3713-e7b0-b33c-7674-max", "type": "set", "value": 0},
-                      {"field": "hidden", "type": "set", "value": true}
-                    ]
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Castellan Frag Launcher (Frag)",
-                    "id": "0778-4e5d-7aa3-bfd2",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "48", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Blast (Small), Barrage (3) Ammo (1)", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
-                  },
-                  {
-                    "name": "Castellan Frag Launcher (Castellan Missiles)",
-                    "id": "4fdc-fa6b-a637-60b6",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "3", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Indirect Fire, Combi", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
-                  }
-                ]
-              }
-            ]
+            "infoLinks": [{"name": "Marine", "id": "d763-d89e-933c-1fb8", "hidden": false, "targetId": "19c0-dec2-3eb5-d2ad", "type": "profile"}]
           }
         ],
         "selectionEntryGroups": [
@@ -13901,64 +15056,6 @@
           {"name": "Relentless", "id": "c33f-0388-7c91-f41e", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "And they shall know no Fear", "id": "1db8-ea8f-04a3-0bc8", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "c7b7-b755-3afa-865f",
-                    "childName": "Dark Angels",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Terminator Sergeant",
@@ -14573,64 +15670,6 @@
         "infoLinks": [
           {"name": "Combat Squads", "id": "3aa0-105e-1d76-828d", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"},
           {"name": "And they shall know no Fear", "id": "1a76-3240-2bc4-9718", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "selectionEntries": [
           {
@@ -17448,42 +18487,6 @@
           {"name": "Relentless", "id": "4914-0a28-1ef9-c650", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "Fly", "id": "8d3e-4c8b-b9a3-86c5", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "c7b7-b755-3afa-865f",
-                    "childName": "Dark Angels",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Stormtalon Gunship",
@@ -17622,42 +18625,6 @@
           {"name": "And they shall know no Fear", "id": "0bb5-03e5-8ac8-c666", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"},
           {"name": "Outflank", "id": "24a0-81f6-6ae2-0539", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Fleet", "id": "a412-81cf-b2d9-96f9", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "c7b7-b755-3afa-865f",
-                    "childName": "Dark Angels",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "rules": [{"name": "Air Intercept", "id": "3321-9a60-d84b-1fa6", "description": "This units weapons count as having the Skyfire special rule.", "hidden": false}],
         "selectionEntries": [
@@ -18173,42 +19140,6 @@
           {"name": "Firing Protocols (x)", "id": "6a94-7867-c627-28cd", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
           {"name": "Hover", "id": "60b7-2663-0119-dd60", "hidden": false, "targetId": "e689-492e-d8a3-2868", "type": "rule"},
           {"name": "Fly", "id": "1e86-bc88-0473-eb5b", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "selectionEntries": [
           {
@@ -20411,53 +21342,6 @@
         "infoLinks": [
           {"name": "Support Squad", "id": "a162-53a1-9f58-6697", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"},
           {"name": "And they shall know no Fear", "id": "b4fe-0566-abb0-72cd", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "rules": [
           {
@@ -24696,64 +25580,6 @@
           {"name": "Outflank", "id": "2333-8c20-c1db-a19a", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Skirmisher", "id": "26af-54c1-334c-2fb8", "hidden": false, "targetId": "066a-f61a-1732-66d5", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Scout Sergeant",
@@ -25901,53 +26727,6 @@
           {"name": "Hammer of Wrath (x)", "id": "903e-d9bd-ef74-98f3", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Outflank", "id": "1e03-875e-a466-db93", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Relentless", "id": "6094-0a12-1a98-07ed", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "selectionEntries": [
           {
@@ -31012,64 +31791,6 @@
           {"name": "Combat Squads", "id": "6c21-14a8-11cc-c3bc", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"},
           {"name": "Infiltrate", "id": "0948-0587-09fb-75ef", "hidden": false, "targetId": "1f09-f0fd-d463-db52", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Infiltrator Sergeant",
@@ -31323,53 +32044,6 @@
           {"name": "Combat Squads", "id": "54a9-4e79-b40e-3f32", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"},
           {"name": "And they shall know no Fear", "id": "ddee-901c-b524-e2d2", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"},
           {"name": "Infiltrate", "id": "37cf-150a-da2f-4e69", "hidden": false, "targetId": "1f09-f0fd-d463-db52", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "rules": [
           {
@@ -31634,53 +32308,6 @@
           {"name": "Hammer of Wrath (x)", "id": "992c-a428-3b95-99ad", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Deep Strike", "id": "7950-3571-f124-8d96", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
           {"name": "Bulky (x)", "id": "ea29-06be-e621-2b82", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "selectionEntries": [
           {
@@ -32577,53 +33204,6 @@
           {"name": "Combat Squads", "id": "6885-df78-33fd-e558", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"},
           {"name": "And they shall know no Fear", "id": "4866-38d3-d1f7-9b11", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"},
           {"name": "Bulky (x)", "id": "86e7-e2c8-efa0-8c23", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "selectionEntries": [
           {
@@ -34341,64 +34921,6 @@
           {"name": "Infiltrate", "id": "7d5a-adf7-59a4-ec93", "hidden": false, "targetId": "1f09-f0fd-d463-db52", "type": "rule"},
           {"name": "Combat Squads", "id": "059d-f027-2a1c-3635", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Eliminator Sergeant",
@@ -35694,6 +36216,34 @@
                     "targetId": "446b-047d-0872-5352",
                     "type": "selectionEntry",
                     "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+                  },
+                  {
+                    "name": "Great Frost Axe",
+                    "id": "c895-1441-5876-8e69",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "2999-85e9-8bcd-67ba",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+                    "modifiers": [
+                      {
+                        "field": "hidden",
+                        "type": "set",
+                        "value": true,
+                        "conditions": [
+                          {
+                            "childId": "41ca-4b23-3628-28b8",
+                            "childName": "[Space Wolves]",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "selectionEntries": [
@@ -35995,64 +36545,6 @@
           {"name": "Relentless", "id": "7995-c71a-3f08-0140", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "Slow and purposeful", "id": "62f8-5bef-fa7d-89e6", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"},
           {"name": "Bulky (x)", "id": "ef21-92be-038b-1df8", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "selectionEntries": [
           {
@@ -37826,42 +38318,6 @@
           {"name": "Outflank", "id": "f281-0d67-6f1e-5078", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Fleet", "id": "4b7d-10b9-654b-017c", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Attack Bike",
@@ -38428,64 +38884,6 @@
           {"name": "Deep Strike", "id": "8048-c8f0-a28f-6b62", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
           {"name": "Relentless", "id": "b1bc-46b3-4a6c-d529", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "24e8-efde-3148-5d6e",
-                    "childName": "Black Templars",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "c7b7-b755-3afa-865f",
-                    "childName": "Dark Angels",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Terminator Sergeant",
@@ -38750,64 +39148,6 @@
         "infoLinks": [
           {"name": "Combat Squads", "id": "502d-e82a-9302-2dd8", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"},
           {"name": "And they shall know no Fear", "id": "fd7a-c784-5a2f-f902", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "5bc5-fa86-1838-ee2e",
-                    "childName": "Grey Shields",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
         ],
         "selectionEntries": [
           {
@@ -39928,6 +40268,14 @@
             "import": true,
             "targetId": "1ffc-874d-b444-e432",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Space Wolves Rites of War",
+            "id": "e025-402a-7c77-67a2",
+            "hidden": false,
+            "import": true,
+            "targetId": "d895-d52b-559c-f106",
+            "type": "selectionEntryGroup"
           }
         ],
         "modifiers": [
@@ -40016,6 +40364,17 @@
                       {
                         "childId": "d6b5-16f9-ff80-5764",
                         "childName": "[Iron Hands]",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "41ca-4b23-3628-28b8",
+                        "childName": "[Space Wolves]",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -41141,7 +41500,8 @@
               }
             ]
           },
-          {"name": "Iron Hands Wargear", "id": "133f-1a72-5e04-1ec8", "hidden": false, "import": true, "targetId": "ec92-8eb3-c6b1-374a", "type": "selectionEntryGroup"}
+          {"name": "Iron Hands Wargear", "id": "133f-1a72-5e04-1ec8", "hidden": false, "import": true, "targetId": "ec92-8eb3-c6b1-374a", "type": "selectionEntryGroup"},
+          {"name": "Space Wolves Wargear", "id": "30f0-3573-cb03-e3d3", "hidden": false, "import": true, "targetId": "065c-d0d9-911b-f2b7", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -41237,6 +41597,14 @@
             "import": true,
             "targetId": "7519-402f-3859-2e4b",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Tempastas Psychic Powers",
+            "id": "b607-338d-16aa-5048",
+            "hidden": false,
+            "import": true,
+            "targetId": "a6a1-2d38-ce16-aeba",
+            "type": "selectionEntryGroup"
           }
         ]
       },
@@ -41279,7 +41647,8 @@
             "targetId": "745e-3f85-b48d-8dac",
             "type": "selectionEntryGroup"
           },
-          {"name": "Iron Hands Relics", "id": "7b30-4d06-6fea-2828", "hidden": false, "import": true, "targetId": "719d-5e95-51c1-8f45", "type": "selectionEntryGroup"}
+          {"name": "Iron Hands Relics", "id": "7b30-4d06-6fea-2828", "hidden": false, "import": true, "targetId": "719d-5e95-51c1-8f45", "type": "selectionEntryGroup"},
+          {"name": "Space Wolves Relics", "id": "5b9f-1229-79c0-d924", "hidden": false, "import": true, "targetId": "ee48-83c4-bab0-e163", "type": "selectionEntryGroup"}
         ],
         "selectionEntryGroups": [
           {
@@ -41344,6 +41713,17 @@
                       {
                         "childId": "d6b5-16f9-ff80-5764",
                         "childName": "[Iron Hands]",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "41ca-4b23-3628-28b8",
+                        "childName": "[Space Wolves]",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": false,
@@ -41896,7 +42276,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "Space Wolves Wargear", "id": "8c53-a644-9c08-c2dd", "hidden": false, "import": true, "targetId": "065c-d0d9-911b-f2b7", "type": "selectionEntryGroup"}
         ]
       },
       {
