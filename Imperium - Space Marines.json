@@ -42,6 +42,13 @@
         "importRootEntries": false,
         "targetId": "9c0d-bbf9-f128-8d31",
         "type": "catalogue"
+      },
+      {
+        "name": "Imperium - Space Marines - Ultramarines",
+        "id": "eb7f-d811-04c9-3d27",
+        "importRootEntries": true,
+        "targetId": "119b-af8e-034a-4b99",
+        "type": "catalogue"
       }
     ],
     "categoryEntries": [
@@ -213,11 +220,12 @@
             "field": "selections",
             "includeChildSelections": true,
             "message": "roster requires {difference} more Fire Support vehicles to run this many {of} vehicles",
-            "scope": "roster",
+            "scope": "force",
             "shared": true,
             "type": "max",
             "value": 0
-          }
+          },
+          {"id": "3691-3eef-f503-3032", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}
         ],
         "modifiers": [
           {
@@ -248,7 +256,7 @@
                 "includeChildForces": true,
                 "includeChildSelections": true,
                 "repeats": 1,
-                "scope": "roster",
+                "scope": "force",
                 "type": "atLeast",
                 "value": 1,
                 "conditionGroups": [
@@ -347,7 +355,7 @@
                     "field": "selections",
                     "includeChildForces": true,
                     "includeChildSelections": true,
-                    "scope": "roster",
+                    "scope": "force",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
@@ -395,10 +403,52 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "3691-3eef-f503-3032",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "ae12-d378-e7b4-10a2",
+                "childName": "[Ultramarines]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
           }
         ]
       },
-      {"name": "Battle Line", "id": "52a4-b849-6620-8858", "hidden": false},
+      {
+        "name": "Battle Line",
+        "id": "52a4-b849-6620-8858",
+        "hidden": false,
+        "constraints": [{"id": "8dc2-38e3-8d58-7617", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "8dc2-38e3-8d58-7617",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "ae12-d378-e7b4-10a2",
+                "childName": "[Ultramarines]",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Tactical Squad",
         "id": "b445-e70f-9300-286e",
@@ -849,11 +899,12 @@
             "field": "selections",
             "includeChildSelections": true,
             "message": "roster requires more Close Support or Battle Line infantry to take more Fire Support infantry",
-            "scope": "roster",
+            "scope": "force",
             "shared": true,
             "type": "max",
             "value": 0
-          }
+          },
+          {"id": "3e5e-9d27-2d36-a4c5", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}
         ],
         "modifiers": [
           {
@@ -1026,6 +1077,23 @@
                     ]
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "3e5e-9d27-2d36-a4c5",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "ae12-d378-e7b4-10a2",
+                "childName": "[Ultramarines]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -7074,7 +7142,141 @@
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Close Support", "id": "d5ed-5ee4-4647-d5b0", "hidden": false, "primary": false, "targetId": "720b-794e-4235-f757"}]
       },
-      {"name": "Fenrisian Wolf Pack", "id": "a11c-b3e2-eb81-8e99", "hidden": false, "import": true, "targetId": "b6d0-29f8-384e-51d2", "type": "selectionEntry"}
+      {"name": "Fenrisian Wolf Pack", "id": "a11c-b3e2-eb81-8e99", "hidden": false, "import": true, "targetId": "b6d0-29f8-384e-51d2", "type": "selectionEntry"},
+      {
+        "name": "Tyrannic War Veterans",
+        "id": "2186-6d2f-20d8-580b",
+        "hidden": false,
+        "import": true,
+        "targetId": "5c85-7659-af05-73c3",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Combat Squads", "id": "e78d-93b4-4837-20f1", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"}]
+      },
+      {
+        "name": "Marneus Calgar",
+        "id": "ef9e-ab26-13d3-6e2a",
+        "hidden": false,
+        "import": true,
+        "targetId": "2550-4db3-56b5-18e2",
+        "type": "selectionEntry",
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "7019-63d6-de06-6a0a",
+            "hidden": false,
+            "import": true,
+            "targetId": "af31-89ae-7eb1-df93",
+            "type": "selectionEntry",
+            "constraints": [{"id": "077e-fd8f-1c60-f5e3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Chief Librarian Tigurius",
+        "id": "a564-836a-69dc-dfb1",
+        "hidden": false,
+        "import": true,
+        "targetId": "0c02-5028-6e5c-3e97",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Lieutenant", "id": "ebd9-6599-d395-d259", "hidden": false, "primary": false, "targetId": "7f3b-8dcd-3e9e-0d9c"}],
+        "entryLinks": [
+          {"name": "Warlord", "id": "b96b-716b-79b1-fde4", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"},
+          {"name": "Sub Commander", "id": "56f1-60df-e411-9bad", "hidden": false, "import": true, "targetId": "30fa-606a-fde9-2f19", "type": "selectionEntry"},
+          {
+            "name": "Librarius Psychic Powers",
+            "id": "3887-bed2-1018-68a0",
+            "hidden": false,
+            "import": true,
+            "targetId": "e38c-7c3f-2d01-60a9",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Chaplain Cassius",
+        "id": "7aeb-ba05-461c-bcdb",
+        "hidden": false,
+        "import": true,
+        "targetId": "dbc2-9689-0e96-574d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Lieutenant", "id": "2d64-632a-ce30-156d", "hidden": false, "primary": false, "targetId": "7f3b-8dcd-3e9e-0d9c"}],
+        "entryLinks": [
+          {"name": "Warlord", "id": "73d2-adfd-4000-a400", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"},
+          {"name": "Sub Commander", "id": "31e5-f01e-27a1-cdde", "hidden": false, "import": true, "targetId": "30fa-606a-fde9-2f19", "type": "selectionEntry"},
+          {"name": "Litany of Prayers", "id": "4ea8-8050-6546-e6a9", "hidden": false, "import": true, "targetId": "830d-5d9f-1d8a-708c", "type": "selectionEntryGroup"}
+        ]
+      },
+      {
+        "name": "Captain Cato Sicarius",
+        "id": "5a7b-9da9-5d3a-fbd7",
+        "hidden": false,
+        "import": true,
+        "targetId": "5d28-fa02-4c24-fccb",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "6b67-7211-762b-8c68", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Sergeant Telion",
+        "id": "3e46-86b1-a944-ac44",
+        "hidden": false,
+        "import": true,
+        "targetId": "825d-a2dc-830b-3790",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Lieutenant", "id": "05a3-e3f9-1df1-426f", "hidden": false, "primary": false, "targetId": "7f3b-8dcd-3e9e-0d9c"}],
+        "entryLinks": [
+          {"name": "Warlord", "id": "8d9d-92d0-3da5-5aef", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"},
+          {"name": "Sub Commander", "id": "b81b-81bf-ca3e-9f03", "hidden": false, "import": true, "targetId": "30fa-606a-fde9-2f19", "type": "selectionEntry"}
+        ]
+      },
+      {
+        "name": "Sergeant Chronus",
+        "id": "d683-c2e5-072b-48e3",
+        "hidden": false,
+        "import": true,
+        "targetId": "2db9-4112-7d38-7112",
+        "type": "selectionEntry",
+        "entryLinks": [{"name": "Warlord", "id": "69fa-a573-ad8a-39a3", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {
+        "name": "Captain Titus, Master of the Watch",
+        "id": "e54b-262f-4b1b-1bc5",
+        "hidden": false,
+        "import": true,
+        "targetId": "9cfa-096a-1476-341e",
+        "type": "selectionEntry",
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "35c3-150e-1b23-8d6f",
+            "hidden": false,
+            "import": true,
+            "targetId": "af31-89ae-7eb1-df93",
+            "type": "selectionEntry",
+            "constraints": [{"id": "49ac-76ba-8555-9ec4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Wardens of Ultramar", "id": "a568-f57b-30a1-743a", "hidden": false, "import": true, "targetId": "42b0-a450-679c-148d", "type": "selectionEntry"},
+      {
+        "name": "Roboute Guiliman, Primarch of the Ultramarines",
+        "id": "545b-241a-3418-b958",
+        "hidden": false,
+        "import": true,
+        "targetId": "d6d3-ded3-883e-438c",
+        "type": "selectionEntry",
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "b8c9-5958-ad65-b1c2",
+            "hidden": false,
+            "import": true,
+            "targetId": "af31-89ae-7eb1-df93",
+            "type": "selectionEntry",
+            "constraints": [{"id": "a826-6f20-7aba-c31d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ]
+      },
+      {"name": "Victrix Honour Guard", "id": "a885-aacd-ddd6-1d21", "hidden": false, "import": true, "targetId": "d913-3446-e5d2-fa6d", "type": "selectionEntry"}
     ],
     "publications": [{"name": "The Long War - Codex Space Marines", "id": "1606-03fb-e01d-e0cf", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -7619,7 +7821,8 @@
               {"name": "Imperial Fists", "id": "b01a-eb26-103d-ab74", "hidden": false, "import": true, "targetId": "2e4b-aee9-4a40-d0a7", "type": "selectionEntry"},
               {"name": "Blood Angles", "id": "f6ea-b1a4-1bf5-d539", "hidden": false, "import": true, "targetId": "69c3-944c-6e99-d38c", "type": "selectionEntry"},
               {"name": "Iron Hands", "id": "498c-4f4e-294d-1e94", "hidden": false, "import": true, "targetId": "0201-874d-8bc8-9a94", "type": "selectionEntry"},
-              {"name": "Space Wolves", "id": "0bd5-4c2e-bafb-9dcb", "hidden": false, "import": true, "targetId": "223b-00aa-fd1e-3985", "type": "selectionEntry"}
+              {"name": "Space Wolves", "id": "0bd5-4c2e-bafb-9dcb", "hidden": false, "import": true, "targetId": "223b-00aa-fd1e-3985", "type": "selectionEntry"},
+              {"name": "Ultramarines", "id": "96d5-87c4-f683-dfa4", "hidden": false, "import": true, "targetId": "461e-0970-aa47-0f26", "type": "selectionEntry"}
             ],
             "modifiers": [
               {
@@ -40276,6 +40479,14 @@
             "import": true,
             "targetId": "d895-d52b-559c-f106",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Ultramarines Warlord Traits",
+            "id": "295a-c4be-4bc6-b7e3",
+            "hidden": false,
+            "import": true,
+            "targetId": "2460-cd29-5e5c-f553",
+            "type": "selectionEntryGroup"
           }
         ],
         "modifiers": [
@@ -41501,7 +41712,50 @@
             ]
           },
           {"name": "Iron Hands Wargear", "id": "133f-1a72-5e04-1ec8", "hidden": false, "import": true, "targetId": "ec92-8eb3-c6b1-374a", "type": "selectionEntryGroup"},
-          {"name": "Space Wolves Wargear", "id": "30f0-3573-cb03-e3d3", "hidden": false, "import": true, "targetId": "065c-d0d9-911b-f2b7", "type": "selectionEntryGroup"}
+          {"name": "Space Wolves Wargear", "id": "30f0-3573-cb03-e3d3", "hidden": false, "import": true, "targetId": "065c-d0d9-911b-f2b7", "type": "selectionEntryGroup"},
+          {
+            "name": "Ultramarines Wargear",
+            "id": "e0e7-d283-f71a-dca9",
+            "hidden": false,
+            "import": true,
+            "targetId": "0f18-8e1c-60b6-243e",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "affects": "4c74-1b12-e06d-e0ee",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "4a59-0aa3-cb44-5abb",
+                        "childName": "Space Marine Lieutenant",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "f6db-fa51-db5d-7cc6",
+                        "childName": "Space Marine Captain",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -41648,7 +41902,8 @@
             "type": "selectionEntryGroup"
           },
           {"name": "Iron Hands Relics", "id": "7b30-4d06-6fea-2828", "hidden": false, "import": true, "targetId": "719d-5e95-51c1-8f45", "type": "selectionEntryGroup"},
-          {"name": "Space Wolves Relics", "id": "5b9f-1229-79c0-d924", "hidden": false, "import": true, "targetId": "ee48-83c4-bab0-e163", "type": "selectionEntryGroup"}
+          {"name": "Space Wolves Relics", "id": "5b9f-1229-79c0-d924", "hidden": false, "import": true, "targetId": "ee48-83c4-bab0-e163", "type": "selectionEntryGroup"},
+          {"name": "Ultramarines Relics", "id": "ce12-84b6-3934-9cf4", "hidden": false, "import": true, "targetId": "41be-6630-d761-2bc3", "type": "selectionEntryGroup"}
         ],
         "selectionEntryGroups": [
           {
