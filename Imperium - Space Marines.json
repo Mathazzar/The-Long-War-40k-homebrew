@@ -49,7 +49,8 @@
         "importRootEntries": true,
         "targetId": "119b-af8e-034a-4b99",
         "type": "catalogue"
-      }
+      },
+      {"name": "Imperium - Space Marines - White Scars", "id": "860f-11c9-0564-a281", "targetId": "cb8b-c8d9-6678-e081", "type": "catalogue"}
     ],
     "categoryEntries": [
       {"name": "[Chapter]", "id": "109e-e658-ee85-f181", "hidden": false},
@@ -635,7 +636,8 @@
             "shared": true,
             "type": "min",
             "value": 0
-          }
+          },
+          {"id": "4e89-a61a-84de-cfae", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": -1}
         ],
         "modifiers": [
           {
@@ -653,6 +655,38 @@
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
+              }
+            ]
+          },
+          {
+            "field": "4e89-a61a-84de-cfae",
+            "type": "set",
+            "value": 1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "f8fa-6c0a-95e7-4b0d",
+                    "childName": "[White Scars]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "be96-7f66-ef84-9e59",
+                    "childName": "The Sagyar Mazan",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -749,7 +783,31 @@
       {"name": "Impulsor", "id": "6566-a813-d3e0-ff7a", "hidden": false},
       {"name": "Stormhawk Interceptor", "id": "a13d-7258-d495-fb91", "hidden": false},
       {"name": "Stormtalon Gunship", "id": "fe0e-b6cf-c937-6c3c", "hidden": false},
-      {"name": "Bike Squad", "id": "f7a6-38ad-b9fe-3b78", "hidden": false},
+      {
+        "name": "Bike Squad",
+        "id": "f7a6-38ad-b9fe-3b78",
+        "hidden": false,
+        "constraints": [{"id": "c7db-489f-878e-edf9", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "c7db-489f-878e-edf9",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "998b-f5da-03b1-ce5c",
+                "childName": "Chogorian Brotherhood",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Scout Bike Squad",
         "id": "ccb4-50b1-55a0-0755",
@@ -1104,7 +1162,10 @@
         "name": "Devastator Squad",
         "id": "772b-c1ff-0fd2-62fa",
         "hidden": false,
-        "constraints": [{"id": "35af-e759-2071-d39a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "constraints": [
+          {"id": "35af-e759-2071-d39a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0},
+          {"id": "07eb-0c46-9df6-5ab7", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": -1}
+        ],
         "modifiers": [
           {
             "field": "35af-e759-2071-d39a",
@@ -1154,6 +1215,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "07eb-0c46-9df6-5ab7",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "998b-f5da-03b1-ce5c",
+                "childName": "Chogorian Brotherhood",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -1161,7 +1239,10 @@
         "name": "Weapon Support Squad",
         "id": "5a22-48b4-a0a1-26a4",
         "hidden": false,
-        "constraints": [{"id": "de93-2035-7ea0-5986", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "constraints": [
+          {"id": "de93-2035-7ea0-5986", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0},
+          {"id": "c7dc-e491-9a45-e934", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": -1}
+        ],
         "modifiers": [
           {
             "field": "de93-2035-7ea0-5986",
@@ -1211,10 +1292,51 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "c7dc-e491-9a45-e934",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "998b-f5da-03b1-ce5c",
+                "childName": "Chogorian Brotherhood",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
           }
         ]
       },
-      {"name": "Gravis Squad", "id": "a036-c446-ea47-84c2", "hidden": false},
+      {
+        "name": "Gravis Squad",
+        "id": "a036-c446-ea47-84c2",
+        "hidden": false,
+        "constraints": [{"id": "5189-5054-2d3b-66c7", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": -1}],
+        "modifiers": [
+          {
+            "field": "5189-5054-2d3b-66c7",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "998b-f5da-03b1-ce5c",
+                "childName": "Chogorian Brotherhood",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Firestrike Servo Turret",
         "id": "a067-cffa-6b20-d6b2",
@@ -2572,6 +2694,70 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Force Organization: Free",
+            "id": "f75f-3516-7333-9838",
+            "hidden": false,
+            "import": true,
+            "targetId": "4e6e-a84c-60c4-47e9",
+            "type": "selectionEntry",
+            "constraints": [{"id": "c4a3-41ed-7d00-545b", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": false, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "998b-f5da-03b1-ce5c",
+                    "childName": "Chogorian Brotherhood",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "c4a3-41ed-7d00-545b",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "f7a6-38ad-b9fe-3b78",
+                    "childName": "Bike Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "c4a3-41ed-7d00-545b",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "53ae-5b06-e751-88e8",
+                    "childName": "Invader ATV",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -2697,6 +2883,7 @@
           {"name": "[Chapter]", "id": "0765-7e51-f726-a756", "hidden": false, "primary": false, "targetId": "109e-e658-ee85-f181"},
           {"name": "Battle Line", "id": "e898-11ac-5070-cd2d", "hidden": false, "primary": false, "targetId": "52a4-b849-6620-8858"}
         ],
+        "constraints": [{"id": "ffc3-3a6f-07d3-c219", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": -1}],
         "entryLinks": [
           {
             "name": "Chapter Supplements Unit Wargear",
@@ -2933,6 +3120,23 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "ffc3-3a6f-07d3-c219",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "f8fa-6c0a-95e7-4b0d",
+                "childName": "[White Scars]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -3195,6 +3399,17 @@
                         "scope": "force",
                         "shared": true,
                         "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "998b-f5da-03b1-ce5c",
+                        "childName": "Chogorian Brotherhood",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -4150,6 +4365,64 @@
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
           }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f7ea-4caf-2ed7-469a",
+                    "childName": "Vanguard Support",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7a38-109f-dfd0-3054",
+                    "childName": "Deathwing Strike Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6410-7a47-89db-b0b7",
+                    "childName": "Ravenwing Hunt Talon",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "998b-f5da-03b1-ce5c",
+                    "childName": "Chogorian Brotherhood",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -4599,6 +4872,7 @@
         "hidden": false,
         "targetId": "a42c-5348-53ea-c15b",
         "type": "selectionEntry",
+        "constraints": [{"id": "fce6-ba57-29ea-6173", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": -1}],
         "entryLinks": [
           {
             "name": "Chapter Supplements Unit Wargear",
@@ -4725,6 +4999,25 @@
                     ]
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "fce6-ba57-29ea-6173",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "f8fa-6c0a-95e7-4b0d",
+                "childName": "[White Scars]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -5086,6 +5379,70 @@
             "import": true,
             "targetId": "03d1-305a-7bcd-4e39",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Force Organization: Free",
+            "id": "12be-6b79-e31d-568b",
+            "hidden": false,
+            "import": true,
+            "targetId": "4e6e-a84c-60c4-47e9",
+            "type": "selectionEntry",
+            "constraints": [{"id": "d81d-4037-37fd-3926", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": false, "type": "max", "value": 0}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "998b-f5da-03b1-ce5c",
+                    "childName": "Chogorian Brotherhood",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "d81d-4037-37fd-3926",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "f7a6-38ad-b9fe-3b78",
+                    "childName": "Bike Squad",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "d81d-4037-37fd-3926",
+                "type": "decrement",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "53ae-5b06-e751-88e8",
+                    "childName": "Invader ATV",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -6129,6 +6486,7 @@
         "hidden": false,
         "targetId": "b444-d433-9276-f9c7",
         "type": "selectionEntry",
+        "constraints": [{"id": "e51a-6de7-2174-21f6", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": -1}],
         "entryLinks": [
           {
             "name": "Chapter Supplements Unit Wargear",
@@ -6150,6 +6508,23 @@
               {
                 "childId": "5310-859a-dbb6-04ad",
                 "childName": "[Raptors]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "e51a-6de7-2174-21f6",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "f8fa-6c0a-95e7-4b0d",
+                "childName": "[White Scars]",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "force",
@@ -7276,7 +7651,84 @@
           }
         ]
       },
-      {"name": "Victrix Honour Guard", "id": "a885-aacd-ddd6-1d21", "hidden": false, "import": true, "targetId": "d913-3446-e5d2-fa6d", "type": "selectionEntry"}
+      {"name": "Victrix Honour Guard", "id": "a885-aacd-ddd6-1d21", "hidden": false, "import": true, "targetId": "d913-3446-e5d2-fa6d", "type": "selectionEntry"},
+      {
+        "name": "Kyzagan Assault Speeder",
+        "id": "b7d2-7e18-6f9b-cecc",
+        "hidden": false,
+        "import": true,
+        "targetId": "c9bd-4e90-cbba-fa4a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Close Support", "id": "93e4-6087-ac13-41bc", "hidden": false, "primary": false, "targetId": "720b-794e-4235-f757"}]
+      },
+      {
+        "name": "Kor’sarro Khan, Master of the Hunt",
+        "id": "205f-6ccf-e71c-f7e0",
+        "hidden": false,
+        "import": true,
+        "targetId": "7492-c046-c19f-0ab6",
+        "type": "selectionEntry",
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "ebec-3cc2-af6e-a11f",
+            "hidden": false,
+            "import": true,
+            "targetId": "af31-89ae-7eb1-df93",
+            "type": "selectionEntry",
+            "constraints": [{"id": "b200-ed2b-7ea3-55d2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Suboden Khan",
+        "id": "6d28-df48-71e8-52cb",
+        "hidden": false,
+        "import": true,
+        "targetId": "7244-ab00-768e-21e2",
+        "type": "selectionEntry",
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "5106-6fe7-02d4-657f",
+            "hidden": false,
+            "import": true,
+            "targetId": "af31-89ae-7eb1-df93",
+            "type": "selectionEntry",
+            "constraints": [{"id": "995e-8405-7aac-a5d0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Saghari, Chief Stormseer of the White Scars",
+        "id": "0e60-420d-a94c-57ed",
+        "hidden": false,
+        "import": true,
+        "targetId": "1dd8-7027-56ab-343c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Lieutenant", "id": "3c8e-d92b-dcc0-ec53", "hidden": false, "primary": false, "targetId": "7f3b-8dcd-3e9e-0d9c"}],
+        "entryLinks": [{"name": "Warlord", "id": "58f7-0f0e-a6fe-f676", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}]
+      },
+      {"name": "Ebon Keshig Cohort", "id": "f72c-109a-9c79-df02", "hidden": false, "import": true, "targetId": "7fee-a148-6890-0e91", "type": "selectionEntry"},
+      {
+        "name": "Falcon’s Claws",
+        "id": "edcb-103a-fd12-1d77",
+        "hidden": false,
+        "import": true,
+        "targetId": "c8da-9c63-d4c2-8cb2",
+        "type": "selectionEntry",
+        "infoLinks": [{"name": "Combat Squads", "id": "a37d-ee43-58c8-d467", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"}]
+      },
+      {
+        "name": "Karaoghlanlar",
+        "id": "c2b9-d803-2465-7ab6",
+        "hidden": false,
+        "import": true,
+        "targetId": "8717-99c1-b656-99cc",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Close Support", "id": "ad99-c3d8-3f74-44c8", "hidden": false, "primary": false, "targetId": "720b-794e-4235-f757"}],
+        "infoLinks": [{"name": "Combat Squads", "id": "da8c-4e6d-7104-7f1c", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"}]
+      }
     ],
     "publications": [{"name": "The Long War - Codex Space Marines", "id": "1606-03fb-e01d-e0cf", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -7433,6 +7885,14 @@
                 "import": true,
                 "targetId": "d895-d52b-559c-f106",
                 "type": "selectionEntryGroup"
+              },
+              {
+                "name": "White Scars Rites of War",
+                "id": "365d-c83f-a353-db23",
+                "hidden": false,
+                "import": true,
+                "targetId": "8579-5255-6241-063e",
+                "type": "selectionEntryGroup"
               }
             ],
             "modifierGroups": [
@@ -7549,6 +8009,16 @@
                             "shared": true,
                             "type": "instanceOf",
                             "value": 1
+                          },
+                          {
+                            "childId": "f8fa-6c0a-95e7-4b0d",
+                            "childName": "[White Scars]",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
                           }
                         ]
                       }
@@ -7574,7 +8044,26 @@
                 "page": "28",
                 "publicationId": "1606-03fb-e01d-e0cf",
                 "type": "upgrade",
-                "modifiers": [{"affects": "entries.recursive.0177-02e2-2373-23eb", "field": "category", "scope": "force", "type": "add", "value": "7c9a-170b-ce58-8bb6"}]
+                "modifiers": [
+                  {"affects": "entries.recursive.0177-02e2-2373-23eb", "field": "category", "scope": "force", "type": "add", "value": "7c9a-170b-ce58-8bb6"},
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "f8fa-6c0a-95e7-4b0d",
+                        "childName": "[White Scars]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "name": "Mechanised Assault",
@@ -7822,7 +8311,8 @@
               {"name": "Blood Angles", "id": "f6ea-b1a4-1bf5-d539", "hidden": false, "import": true, "targetId": "69c3-944c-6e99-d38c", "type": "selectionEntry"},
               {"name": "Iron Hands", "id": "498c-4f4e-294d-1e94", "hidden": false, "import": true, "targetId": "0201-874d-8bc8-9a94", "type": "selectionEntry"},
               {"name": "Space Wolves", "id": "0bd5-4c2e-bafb-9dcb", "hidden": false, "import": true, "targetId": "223b-00aa-fd1e-3985", "type": "selectionEntry"},
-              {"name": "Ultramarines", "id": "96d5-87c4-f683-dfa4", "hidden": false, "import": true, "targetId": "461e-0970-aa47-0f26", "type": "selectionEntry"}
+              {"name": "Ultramarines", "id": "96d5-87c4-f683-dfa4", "hidden": false, "import": true, "targetId": "461e-0970-aa47-0f26", "type": "selectionEntry"},
+              {"name": "White Scars", "id": "a403-5b8d-16d6-93bb", "hidden": false, "import": true, "targetId": "d3ab-17f6-3136-f11a", "type": "selectionEntry"}
             ],
             "modifiers": [
               {
@@ -10715,7 +11205,8 @@
               }
             ]
           },
-          {"name": "Space Wolves", "id": "9d63-683f-e85e-4991", "hidden": false, "targetId": "5cde-02d7-a0c0-e889", "type": "infoGroup"}
+          {"name": "Space Wolves", "id": "9d63-683f-e85e-4991", "hidden": false, "targetId": "5cde-02d7-a0c0-e889", "type": "infoGroup"},
+          {"name": "White Scars", "id": "223c-1b69-08b4-d16f", "hidden": false, "targetId": "65ac-7aa7-863e-55eb", "type": "infoGroup"}
         ]
       },
       {
@@ -20245,6 +20736,15 @@
                     "targetId": "0a92-8fdf-536b-16fe",
                     "type": "selectionEntry",
                     "entryLinks": [{"name": "Litany of Prayers", "id": "c663-e968-bf6b-67d5", "hidden": false, "import": true, "targetId": "830d-5d9f-1d8a-708c", "type": "selectionEntryGroup"}]
+                  },
+                  {
+                    "name": "Stormseer",
+                    "id": "8004-3f49-6c64-a9ae",
+                    "comment": "todo: no chainsword equipped by default to exchange for force stave",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "3648-2b16-06cc-ab96",
+                    "type": "selectionEntry"
                   }
                 ],
                 "selectionEntries": [
@@ -20361,16 +20861,31 @@
                         "field": "hidden",
                         "type": "set",
                         "value": true,
-                        "conditions": [
+                        "conditionGroups": [
                           {
-                            "childId": "d6b5-16f9-ff80-5764",
-                            "childName": "[Iron Hands]",
-                            "field": "selections",
-                            "includeChildSelections": false,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "instanceOf",
-                            "value": 1
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "d6b5-16f9-ff80-5764",
+                                "childName": "[Iron Hands]",
+                                "field": "selections",
+                                "includeChildSelections": false,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              },
+                              {
+                                "childId": "f8fa-6c0a-95e7-4b0d",
+                                "childName": "[White Scars]",
+                                "field": "selections",
+                                "includeChildSelections": false,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              }
+                            ]
                           }
                         ]
                       }
@@ -20490,17 +21005,33 @@
                         "field": "hidden",
                         "type": "set",
                         "value": true,
-                        "conditions": [
+                        "conditionGroups": [
                           {
-                            "childId": "24e8-efde-3148-5d6e",
-                            "childName": "Black Templars",
-                            "field": "selections",
-                            "includeChildForces": true,
-                            "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "ee46-6cc6-6244-6172",
+                                "childName": "[Black Templars]",
+                                "field": "selections",
+                                "includeChildForces": false,
+                                "includeChildSelections": false,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              },
+                              {
+                                "childId": "f8fa-6c0a-95e7-4b0d",
+                                "childName": "[White Scars]",
+                                "field": "selections",
+                                "includeChildForces": false,
+                                "includeChildSelections": false,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              }
+                            ]
                           }
                         ]
                       }
@@ -20609,7 +21140,26 @@
                             ]
                           }
                         ],
-                        "infoLinks": [{"name": "Slow and purposeful", "id": "ef90-3c51-8f3c-13c5", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"}]
+                        "infoLinks": [{"name": "Slow and purposeful", "id": "ef90-3c51-8f3c-13c5", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"}],
+                        "modifiers": [
+                          {
+                            "field": "hidden",
+                            "type": "set",
+                            "value": true,
+                            "conditions": [
+                              {
+                                "childId": "998b-f5da-03b1-ce5c",
+                                "childName": "Chogorian Brotherhood",
+                                "field": "selections",
+                                "includeChildSelections": false,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
                       },
                       {
                         "name": "Servo Arm, Plasma Pistol, Flamer, and Firing Protocolts (3)",
@@ -21001,6 +21551,16 @@
                                     "shared": true,
                                     "type": "lessThan",
                                     "value": 1
+                                  },
+                                  {
+                                    "childId": "3648-2b16-06cc-ab96",
+                                    "childName": "Stormseer",
+                                    "field": "selections",
+                                    "includeChildSelections": false,
+                                    "scope": "parent",
+                                    "shared": true,
+                                    "type": "lessThan",
+                                    "value": 1
                                   }
                                 ]
                               }
@@ -21222,28 +21782,10 @@
                     "id": "353a-99ee-9d57-ce24",
                     "hidden": false,
                     "import": true,
+                    "sortIndex": 0,
                     "targetId": "840b-c47a-0e8d-fa15",
                     "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-                    "modifiers": [
-                      {
-                        "field": "hidden",
-                        "type": "set",
-                        "value": true,
-                        "conditions": [
-                          {
-                            "childId": "86ae-0492-47fb-5350",
-                            "childName": "Librarian",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "lessThan",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
                   },
                   {
                     "name": "Power Fist",
@@ -21297,26 +21839,7 @@
                     "import": true,
                     "targetId": "896e-0836-daec-f0a8",
                     "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-                    "modifiers": [
-                      {
-                        "field": "hidden",
-                        "type": "set",
-                        "value": true,
-                        "conditions": [
-                          {
-                            "childId": "86ae-0492-47fb-5350",
-                            "childName": "Librarian",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "lessThan",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
                   },
                   {
                     "name": "Force Axe",
@@ -21325,26 +21848,7 @@
                     "import": true,
                     "targetId": "3a5f-68dd-68b7-f2f4",
                     "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-                    "modifiers": [
-                      {
-                        "field": "hidden",
-                        "type": "set",
-                        "value": true,
-                        "conditions": [
-                          {
-                            "childId": "86ae-0492-47fb-5350",
-                            "childName": "Librarian",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "lessThan",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
                   }
                 ],
                 "modifierGroups": [
@@ -21365,7 +21869,6 @@
                     ],
                     "modifiers": [
                       {"field": "defaultSelectionEntryId", "type": "set", "value": "5a4a-74a2-7031-bba3"},
-                      {"affects": "ce76-1e12-38f5-98c7", "field": "hidden", "type": "set", "value": true},
                       {"affects": "4e5d-8e80-1671-f1f9", "field": "hidden", "type": "set", "value": true},
                       {"affects": "2607-4972-6fde-3757", "field": "hidden", "type": "set", "value": true},
                       {"affects": "a7ed-640e-8d57-4f6f", "field": "hidden", "type": "set", "value": true},
@@ -21417,6 +21920,58 @@
                       {"affects": "7387-4d1b-e3e4-b301", "field": "hidden", "type": "set", "value": true},
                       {"affects": "f82a-555a-d38f-b930", "field": "hidden", "type": "set", "value": true},
                       {"affects": "ba4d-218f-3817-c775", "field": "hidden", "type": "set", "value": true}
+                    ]
+                  },
+                  {
+                    "comment": "Librarian",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4e4d-1694-c7c7-88b1",
+                        "childName": "Psyker",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {"affects": "896e-0836-daec-f0a8", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "3a5f-68dd-68b7-f2f4", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "840b-c47a-0e8d-fa15", "field": "hidden", "type": "set", "value": true}
+                    ]
+                  },
+                  {
+                    "comment": "Stormseer",
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "3648-2b16-06cc-ab96",
+                        "childName": "Stormseer",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {"affects": "896e-0836-daec-f0a8", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                      {"affects": "3a5f-68dd-68b7-f2f4", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 5},
+                      {"affects": "840b-c47a-0e8d-fa15", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                      {"affects": "840b-c47a-0e8d-fa15", "field": "defaultSelectionEntryId", "type": "set", "value": "5a4a-74a2-7031-bba3"},
+                      {"affects": "4e5d-8e80-1671-f1f9", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "2607-4972-6fde-3757", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "a7ed-640e-8d57-4f6f", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "e38e-0c5b-3e05-b098", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "6dff-d1d6-7194-b1d0", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "7387-4d1b-e3e4-b301", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "f82a-555a-d38f-b930", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "ba4d-218f-3817-c775", "field": "hidden", "type": "set", "value": true},
+                      {"affects": "84dd-49d6-4915-6b09", "field": "hidden", "type": "set", "value": true}
                     ]
                   }
                 ],
@@ -34311,53 +34866,6 @@
           {"name": "Slow and purposeful", "id": "b98a-2d05-4c58-3189", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"},
           {"name": "And they shall know no Fear", "id": "f2d2-ea03-6774-6b1e", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"}
         ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "f7ea-4caf-2ed7-469a",
-                    "childName": "Vanguard Support",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "7a38-109f-dfd0-3054",
-                    "childName": "Deathwing Strike Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6410-7a47-89db-b0b7",
-                    "childName": "Ravenwing Hunt Talon",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "selectionEntries": [
           {
             "name": "Firestrike Servo Turret",
@@ -40216,6 +40724,33 @@
                         "value": 1
                       }
                     ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "998b-f5da-03b1-ce5c",
+                        "childName": "Chogorian Brotherhood",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "e615-33d8-dabc-1bcd",
+                        "childName": "Space Marine Captain",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
                   }
                 ],
                 "conditions": [
@@ -40486,6 +41021,14 @@
             "hidden": false,
             "import": true,
             "targetId": "2460-cd29-5e5c-f553",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "White Scars Warlord Traits",
+            "id": "aaa0-fac4-19f2-a2c0",
+            "hidden": false,
+            "import": true,
+            "targetId": "eec6-e430-8bdd-4539",
             "type": "selectionEntryGroup"
           }
         ],
@@ -41755,6 +42298,101 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "White Scars Wargear",
+            "id": "c8e8-0bb4-020b-67aa",
+            "hidden": false,
+            "import": true,
+            "targetId": "fbd8-a3e4-f4ea-c25d",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "4a59-0aa3-cb44-5abb",
+                        "childName": "Space Marine Lieutenant",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "f6db-fa51-db5d-7cc6",
+                        "childName": "Space Marine Captain",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {"affects": "c7b1-8613-10cb-80d7", "field": "hidden", "type": "set", "value": false},
+                  {"affects": "2c8c-a966-2ef4-11d2", "field": "hidden", "type": "set", "value": false}
+                ]
+              },
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "998b-f5da-03b1-ce5c",
+                        "childName": "Chogorian Brotherhood",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "eb19-4d11-fc20-092b",
+                        "childName": "Veteran Squad",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {"affects": "7638-e70b-3351-8f8b", "field": "hidden", "type": "set", "value": false},
+                  {
+                    "affects": "b7e1-5c8b-1aac-152e",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "fa9d-896e-a495-babb",
+                        "childName": "Bike",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -41859,6 +42497,14 @@
             "import": true,
             "targetId": "a6a1-2d38-ce16-aeba",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Stormspeaker Psyker Discipline",
+            "id": "4855-315b-ce71-4a3f",
+            "hidden": false,
+            "import": true,
+            "targetId": "6d00-3549-b737-1ead",
+            "type": "selectionEntryGroup"
           }
         ]
       },
@@ -41903,7 +42549,8 @@
           },
           {"name": "Iron Hands Relics", "id": "7b30-4d06-6fea-2828", "hidden": false, "import": true, "targetId": "719d-5e95-51c1-8f45", "type": "selectionEntryGroup"},
           {"name": "Space Wolves Relics", "id": "5b9f-1229-79c0-d924", "hidden": false, "import": true, "targetId": "ee48-83c4-bab0-e163", "type": "selectionEntryGroup"},
-          {"name": "Ultramarines Relics", "id": "ce12-84b6-3934-9cf4", "hidden": false, "import": true, "targetId": "41be-6630-d761-2bc3", "type": "selectionEntryGroup"}
+          {"name": "Ultramarines Relics", "id": "ce12-84b6-3934-9cf4", "hidden": false, "import": true, "targetId": "41be-6630-d761-2bc3", "type": "selectionEntryGroup"},
+          {"name": "White Scars Relics", "id": "8f0c-4ade-db09-db9e", "hidden": false, "import": true, "targetId": "a684-b1aa-dce6-4954", "type": "selectionEntryGroup"}
         ],
         "selectionEntryGroups": [
           {
@@ -42532,7 +43179,48 @@
               }
             ]
           },
-          {"name": "Space Wolves Wargear", "id": "8c53-a644-9c08-c2dd", "hidden": false, "import": true, "targetId": "065c-d0d9-911b-f2b7", "type": "selectionEntryGroup"}
+          {"name": "Space Wolves Wargear", "id": "8c53-a644-9c08-c2dd", "hidden": false, "import": true, "targetId": "065c-d0d9-911b-f2b7", "type": "selectionEntryGroup"},
+          {
+            "name": "White Scars Wargear",
+            "id": "df95-5c02-32b9-c9c4",
+            "hidden": false,
+            "import": true,
+            "targetId": "2ccb-5689-042e-518d",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "998b-f5da-03b1-ce5c",
+                        "childName": "Chogorian Brotherhood",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "eb19-4d11-fc20-092b",
+                        "childName": "Veteran Squad",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [{"affects": "cd1c-37c9-b49b-eb52", "field": "hidden", "type": "set", "value": false}]
+              }
+            ]
+          }
         ]
       },
       {
