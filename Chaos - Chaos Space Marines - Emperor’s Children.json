@@ -461,6 +461,7 @@
         "page": "4",
         "publicationId": "040d-11ee-2741-10e6",
         "type": "upgrade",
+        "constraints": [{"id": "23a2-f094-1a0b-2553", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
         "entryLinks": [
           {
@@ -501,6 +502,23 @@
                 "scope": "force",
                 "shared": true,
                 "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "23a2-f094-1a0b-2553",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "5bfc-b148-137b-fe5d",
+                "childName": "Cacaphonic Orchestra",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -1241,16 +1259,31 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditions": [
+            "conditionGroups": [
               {
-                "childId": "97bb-6edd-b3de-0e3b",
-                "childName": "[Emperor’s Children]",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "force",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "97bb-6edd-b3de-0e3b",
+                    "childName": "[Emperor’s Children]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5bfc-b148-137b-fe5d",
+                    "childName": "Cacaphonic Orchestra",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -1261,7 +1294,8 @@
             "id": "92f5-74cd-42b7-a6d0",
             "description": "At the start of each Combat Phase in which Fulgrim is engaged, all enemy units in the unit must make a Leadership Test. If the test is passed, nothing happens. If the test is failed, that unit halves its Attacks (A) characteristic (min 1).",
             "hidden": false
-          }
+          },
+          {"name": "Master of Damnation", "id": "815f-4e15-905f-ddb8", "comment": "todo: No profile provided in reference", "hidden": false}
         ],
         "selectionEntries": [
           {
@@ -2902,23 +2936,30 @@
         "infoLinks": [
           {"name": "Allegiance: Emperor’s Children", "id": "57cd-b5fb-6488-89eb", "hidden": false, "targetId": "d0f8-caf9-3749-c710", "type": "rule"},
           {"name": "Let the Galaxy Burn", "id": "46b1-2d46-ad16-435f", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
-          {"name": "Sudden Strike", "id": "9f7e-f72b-8ac6-2fcf", "hidden": false, "targetId": "e8ec-274c-8bea-40d2", "type": "rule"}
-        ],
-        "modifiers": [
+          {"name": "Sudden Strike", "id": "9f7e-f72b-8ac6-2fcf", "hidden": false, "targetId": "e8ec-274c-8bea-40d2", "type": "rule"},
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
+            "name": "Support Squad",
+            "id": "2c5f-c6a6-6189-4eb5",
+            "hidden": false,
+            "targetId": "b206-387f-6a4e-2a67",
+            "type": "rule",
+            "modifiers": [
               {
-                "childId": "97bb-6edd-b3de-0e3b",
-                "childName": "[Emperor’s Children]",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "force",
-                "shared": true,
-                "type": "notInstanceOf",
-                "value": 1
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "97bb-6edd-b3de-0e3b",
+                    "childName": "[Emperor’s Children]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
