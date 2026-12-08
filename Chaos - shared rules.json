@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 14,
     "library": true,
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "Khorne", "id": "baf3-e3a8-5dda-fc45", "hidden": false},
@@ -17,7 +17,8 @@
       {"name": "Daemon Prince", "id": "2f32-89f4-934a-3e5f", "hidden": false},
       {"name": "Fiend Pack", "id": "87e3-aa69-6296-550f", "hidden": false},
       {"name": "Daemon Engine", "id": "4709-0bee-0cdf-a950", "hidden": false},
-      {"name": "Noctolith Crown", "id": "7dd3-4e52-a97d-6d88", "hidden": false}
+      {"name": "Noctolith Crown", "id": "7dd3-4e52-a97d-6d88", "hidden": false},
+      {"name": "Slaangors", "id": "cf71-deed-2cfc-990e", "hidden": false}
     ],
     "sharedRules": [
       {
@@ -199,6 +200,26 @@
             "value": 0
           }
         ],
+        "modifiers": [
+          {
+            "field": "aa58-0e4f-ac1f-e586",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "baf3-e3a8-5dda-fc45",
+                "childName": "Khorne",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "rules": [
           {
             "name": "The Mark of Khorne",
@@ -226,6 +247,26 @@
             "shared": true,
             "type": "min",
             "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "daab-8f69-2ef7-75b6",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "1739-c92f-edf1-0754",
+                "childName": "Nurgle",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
           }
         ],
         "rules": [
@@ -257,6 +298,26 @@
             "value": 0
           }
         ],
+        "modifiers": [
+          {
+            "field": "78f6-cb4c-b69b-6287",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "aa44-f9ed-c483-8c97",
+                "childName": "Slaanesh",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "rules": [
           {
             "name": "The Mark of Slaanesh",
@@ -284,6 +345,26 @@
             "shared": true,
             "type": "min",
             "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "1039-5feb-57da-ad4c",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "b73b-d185-5635-38fe",
+                "childName": "Tzeentch",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
           }
         ],
         "rules": [
@@ -1280,6 +1361,115 @@
                   {"name": "I", "$text": "0", "typeId": "7f1b-fabe-598c-f8de"},
                   {"name": "LD", "$text": "8", "typeId": "7b21-f3da-4802-3e38"},
                   {"name": "Transport Capacity", "$text": "0", "typeId": "8058-3a16-8bc0-ad4b"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Slaangors",
+        "id": "eb53-15df-9bff-f7b3",
+        "hidden": false,
+        "import": true,
+        "publicationId": "37ca-6494-9a87-a7cb",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Chaos", "id": "2652-7a59-0518-870a", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "Faction: Renegades & Heretics", "id": "12b1-3546-43e4-43d8", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
+          {"name": "Elite", "id": "c0bb-e5d6-ff66-d904", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Slaangors", "id": "dff8-fc34-7adb-f2fc", "hidden": false, "primary": false, "targetId": "cf71-deed-2cfc-990e"},
+          {"name": "Beast", "id": "1234-849e-2d1b-78f7", "hidden": false, "primary": false, "targetId": "82fa-5d59-37bc-213c"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 9}],
+        "infoLinks": [
+          {"name": "Sudden Strike", "id": "0ef8-c621-3101-724f", "hidden": false, "targetId": "e8ec-274c-8bea-40d2", "type": "rule"},
+          {"name": "Hammer of Wrath (x)", "id": "9a93-308f-8573-1289", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+          {"name": "Sprint (x)", "id": "6b80-463c-9201-f21f", "hidden": false, "targetId": "a60e-abf9-0bfd-1a6f", "type": "rule"},
+          {"name": "Fleet", "id": "b8ee-c13e-2da5-817e", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"}
+        ],
+        "selectionEntries": [
+          {
+            "name": "Slaangor",
+            "id": "ac4c-7c1d-f09c-4208",
+            "defaultAmount": "3",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "bab3-3593-1b82-75af", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 3},
+              {"id": "8310-5c7f-2a85-f486", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 17}],
+            "entryLinks": [
+              {
+                "name": "Hideous Mutations",
+                "id": "995e-ead6-9bcf-f635",
+                "defaultAmount": "2",
+                "hidden": false,
+                "import": true,
+                "targetId": "1997-f913-52c0-cee5",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "f26a-824b-4a92-2f6e-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "f26a-824b-4a92-2f6e-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ]
+              },
+              {
+                "name": "The Mark of Slaanesh",
+                "id": "fbbf-72ef-180a-46db",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "7e6c-73ce-f18e-2f52",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "f414-4029-bf5a-d395-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f414-4029-bf5a-d395-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Close Combat Weapons",
+                "id": "d5f6-d9d5-d87e-3151",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "ba4d-218f-3817-c775",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "208b-93c8-fb91-9b3c-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "208b-93c8-fb91-9b3c-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Scrap Armour",
+                "id": "ab0c-7153-5bdb-e7f3",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8626-5e63-0597-5402",
+                "type": "selectionEntry",
+                "constraints": [{"id": "cc96-78da-fa32-5488", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Slaangor",
+                "id": "ef53-8d6f-6e9d-298d",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "10", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "4", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "2", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "2", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "2", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "5", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "6", "typeId": "c9ff-af68-092c-c4b3"}
                 ]
               }
             ]

@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "1606-03fb-e01d-e0cf",
-    "revision": 23,
+    "revision": 24,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -11205,8 +11205,60 @@
               }
             ]
           },
-          {"name": "Space Wolves", "id": "9d63-683f-e85e-4991", "hidden": false, "targetId": "5cde-02d7-a0c0-e889", "type": "infoGroup"},
-          {"name": "White Scars", "id": "223c-1b69-08b4-d16f", "hidden": false, "targetId": "65ac-7aa7-863e-55eb", "type": "infoGroup"}
+          {
+            "name": "Space Wolves",
+            "id": "9d63-683f-e85e-4991",
+            "hidden": false,
+            "targetId": "5cde-02d7-a0c0-e889",
+            "type": "infoGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "41ca-4b23-3628-28b8",
+                    "childName": "[Space Wolves]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "White Scars",
+            "id": "223c-1b69-08b4-d16f",
+            "hidden": false,
+            "targetId": "65ac-7aa7-863e-55eb",
+            "type": "infoGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "f8fa-6c0a-95e7-4b0d",
+                    "childName": "[White Scars]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
