@@ -7,9 +7,12 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "cd32-7680-79bc-f6c6",
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
-    "catalogueLinks": [{"name": "Chaos - shared rules", "id": "e987-556f-6a19-3a66", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
+    "catalogueLinks": [
+      {"name": "Chaos - shared rules", "id": "e987-556f-6a19-3a66", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
+      {"name": "Chaos - Space Marines - Emperor’s Children", "id": "81fe-b77b-afc9-962f", "targetId": "23b1-181b-1da9-7c23", "type": "catalogue"}
+    ],
     "categoryEntries": [
       {
         "name": "LoD",
@@ -534,6 +537,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "9fc3-ba2c-f212-74cc",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ]
       },
@@ -546,6 +557,16 @@
         "categoryLinks": [
           {"name": "Faction: Chaos Space Marines", "id": "c004-5a08-6dea-b3cc", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
           {"name": "[Legion]", "id": "c016-9fcf-c836-3582", "hidden": false, "primary": false, "targetId": "4bf9-b0c8-1bb4-b380"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "2d4c-e0ae-867a-febd",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ]
       }
     ],
@@ -598,6 +619,51 @@
                 "value": 1
               }
             ],
+            "entryLinks": [
+              {
+                "name": "Emperor’s Children Rites of War",
+                "id": "bfb5-abb7-3abb-1a64",
+                "hidden": false,
+                "import": true,
+                "targetId": "45a5-9cbb-3b85-0365",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "field": "error",
+                    "scope": "force",
+                    "type": "add",
+                    "value": "Your army must include at least 1 Inductii unit.",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "c145-2361-0e47-8b89",
+                            "childName": "Pleasurekin of Slaanesh",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "9790-8c96-9b84-3b23",
+                            "childName": "Inductii",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
             "selectionEntries": [
               {
                 "name": "Raptor Assault",
@@ -617,7 +683,31 @@
                 "page": "28",
                 "publicationId": "cd32-7680-79bc-f6c6",
                 "type": "upgrade",
-                "modifiers": [{"affects": "self.entries.forces.recursive.560f-2dca-57fb-5997", "field": "category", "scope": "roster", "type": "add", "value": "440f-54ea-d6f8-fd4d"}]
+                "modifiers": [
+                  {"affects": "self.entries.forces.recursive.560f-2dca-57fb-5997", "field": "category", "scope": "roster", "type": "add", "value": "440f-54ea-d6f8-fd4d"},
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "97bb-6edd-b3de-0e3b",
+                            "childName": "[Emperor’s Children]",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "name": "Engine Horde",
@@ -781,6 +871,7 @@
                 "value": 1
               }
             ],
+            "entryLinks": [{"name": "Emperor’s Children", "id": "25f8-4236-ed81-730b", "hidden": false, "import": true, "targetId": "550b-045a-7e81-e4c4", "type": "selectionEntry"}],
             "selectionEntries": [
               {
                 "name": "Black Legion",
@@ -1154,6 +1245,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "3590-c86d-1fe6-d36d",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -1233,7 +1332,15 @@
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
               },
-              {"name": "Mark of Chaos", "id": "ec90-fddd-9443-772a", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}
+              {"name": "Mark of Chaos", "id": "ec90-fddd-9443-772a", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "c2cc-6a78-c7e6-323f",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -2158,7 +2265,15 @@
           {"name": "Psychic Powers", "id": "8aef-62e0-fd88-425a", "hidden": false, "import": true, "targetId": "b112-82f8-c4f4-5ade", "type": "selectionEntryGroup"},
           {"name": "Relic", "id": "9d7e-5a8e-4be2-5d12", "hidden": false, "import": true, "targetId": "f93b-9192-3b56-736b", "type": "selectionEntryGroup"},
           {"name": "Warlord Trait", "id": "02e7-f853-4ea5-b20b", "hidden": false, "import": true, "targetId": "487e-6816-07e9-a388", "type": "selectionEntryGroup"},
-          {"name": "Vetran", "id": "c3ad-f2cc-8b7f-597c", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "c3ad-f2cc-8b7f-597c", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "ee11-2a74-dfac-a122",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Chaos Boons", "id": "e029-d492-6091-4dfb", "hidden": false, "targetId": "765a-5707-a8d1-6fed", "type": "rule"},
@@ -2193,6 +2308,7 @@
             "hidden": false,
             "import": true,
             "type": "model",
+            "categoryLinks": [{"name": "Champion", "id": "4da5-2fe8-2d77-ff3d", "hidden": false, "primary": false, "targetId": "ece9-bfb6-951e-4910"}],
             "constraints": [
               {"id": "57f0-1d7b-8975-1758-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "57f0-1d7b-8975-1758-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -2309,6 +2425,14 @@
                 "targetId": "eb0b-0cfe-0bbd-8eac",
                 "type": "selectionEntry",
                 "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+              },
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "d940-9c82-f2ea-2b63",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -4836,7 +4960,15 @@
               }
             ]
           },
-          {"name": "Vetran", "id": "6c38-b956-8eda-61d0", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "6c38-b956-8eda-61d0", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "2164-d53d-b92e-8f7e",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Expendable", "id": "fc00-2baa-dee2-7723", "hidden": false, "targetId": "10fa-7459-7b04-1f93", "type": "rule"},
@@ -4917,6 +5049,14 @@
                   {"id": "a286-6df7-a68e-9bfb-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "a286-6df7-a68e-9bfb-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "cd7c-e21a-7113-7f83",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -5108,7 +5248,15 @@
             "type": "selectionEntry",
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}]
           },
-          {"name": "Vetran", "id": "8467-a02e-5164-179b", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "8467-a02e-5164-179b", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "6fe9-fd0e-d416-7daf",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [{"name": "Let the Galaxy Burn", "id": "81d9-348a-8a17-d7b1", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"}],
         "selectionEntries": [
@@ -5165,6 +5313,14 @@
                   {"id": "1b7d-e108-ee4b-ed27-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "1b7d-e108-ee4b-ed27-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "d495-12d9-a05d-3c66",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -8712,7 +8868,17 @@
           {"name": "Infantry", "id": "a4d3-1c12-cee1-04f7", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Troop", "id": "8158-216d-6876-9b54", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}
         ],
-        "entryLinks": [{"name": "Vetran", "id": "beb7-aef7-006f-6ce7", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}]
+        "entryLinks": [
+          {"name": "Vetran", "id": "beb7-aef7-006f-6ce7", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "f03e-970d-85cc-fcd8",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ]
       },
       {
         "name": "Plague Marines",
@@ -8730,7 +8896,17 @@
           {"name": "Infantry", "id": "5795-7e9f-31a3-5517", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Troop", "id": "cd3d-1a40-60cc-0952", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}
         ],
-        "entryLinks": [{"name": "Vetran", "id": "18b3-bb3a-3dce-9a4a", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}]
+        "entryLinks": [
+          {"name": "Vetran", "id": "18b3-bb3a-3dce-9a4a", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "e383-2942-4e88-097f",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ]
       },
       {
         "name": "Noise Marines",
@@ -8748,7 +8924,17 @@
           {"name": "Infantry", "id": "d453-a994-373b-b6e7", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Troop", "id": "c4b6-14b6-42f4-2eeb", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}
         ],
-        "entryLinks": [{"name": "Vetran", "id": "99ad-25e9-cfa4-0f73", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}]
+        "entryLinks": [
+          {"name": "Vetran", "id": "99ad-25e9-cfa4-0f73", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "9fcf-78e6-d14b-807b",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ]
       },
       {
         "name": "Rubric Marines",
@@ -8765,6 +8951,16 @@
           {"name": "M31", "id": "546d-8a12-f117-6ae2", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
           {"name": "Infantry", "id": "22ed-2153-59f2-cf1c", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Troop", "id": "4a73-93b7-e464-33c4", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "bcf7-021d-15b2-ea2e",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ]
       },
       {
@@ -8824,6 +9020,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "7a75-dbf0-3fd0-990a",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [{"name": "Let the Galaxy Burn", "id": "2296-72f5-766f-0fdd", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"}],
@@ -8835,6 +9039,7 @@
             "hidden": false,
             "import": true,
             "type": "model",
+            "categoryLinks": [{"name": "Champion", "id": "8e23-06d4-7df4-97c7", "hidden": false, "primary": false, "targetId": "ece9-bfb6-951e-4910"}],
             "constraints": [
               {"id": "0a0d-5868-00ef-8ddd-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "0a0d-5868-00ef-8ddd-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -8907,6 +9112,14 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "3355-53a9-fc02-be55",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -9139,6 +9352,14 @@
                 "targetId": "eb0b-0cfe-0bbd-8eac",
                 "type": "selectionEntry",
                 "constraints": [{"id": "6bcc-e730-5c24-53e5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              },
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "a4ee-a8e6-e2e7-c235",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -9519,7 +9740,15 @@
               }
             ]
           },
-          {"name": "Vetran", "id": "775b-3795-b0b6-cc3b", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "775b-3795-b0b6-cc3b", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "9603-a288-5f71-9a86",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Daemon", "id": "751f-3c37-7755-8546", "hidden": false, "targetId": "be8b-3155-d9be-22da", "type": "rule"},
@@ -9533,6 +9762,7 @@
             "hidden": false,
             "import": true,
             "type": "model",
+            "categoryLinks": [{"name": "Champion", "id": "f4c5-3b6f-d646-97c3", "hidden": false, "primary": false, "targetId": "ece9-bfb6-951e-4910"}],
             "constraints": [
               {"id": "6213-2480-87ee-264d-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "6213-2480-87ee-264d-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -9567,6 +9797,14 @@
                   {"id": "6f63-8c7b-df71-16c2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "6f63-8c7b-df71-16c2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "f8bf-f734-d2c4-3c0a",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -9720,6 +9958,14 @@
                   {"id": "16f1-6d6d-cf61-918f-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "16f1-6d6d-cf61-918f-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "bafc-31b6-79f6-d29e",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -9766,7 +10012,15 @@
         ],
         "entryLinks": [
           {"name": "Mark of Chaos", "id": "b078-54a1-7fd0-8291", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
-          {"name": "Vetran", "id": "8d7b-fe80-93a9-2079", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "8d7b-fe80-93a9-2079", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "f8bb-c53a-3f1d-882b",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Bulky (x)", "id": "9d48-6abc-39f1-63d1", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
@@ -9874,6 +10128,14 @@
                   {"id": "946c-1cb3-fc9e-1fdf-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "946c-1cb3-fc9e-1fdf-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "3689-daa6-7942-22c6",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -9919,7 +10181,17 @@
           {"name": "Despoiler", "id": "97ba-03d7-860f-591d", "hidden": false, "primary": false, "targetId": "f468-878c-c134-3ead"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 105}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "1338-0ae0-b7ab-04b3", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "1338-0ae0-b7ab-04b3", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "7c68-aeda-71e7-594d",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Let the Galaxy Burn", "id": "33a8-757a-baf9-c8d2", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Hammer of Wrath (x)", "id": "5d8a-2593-135e-9dee", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
@@ -9941,7 +10213,15 @@
             ],
             "entryLinks": [
               {"name": "Smoke Launchers", "id": "bf56-c641-901c-8c04", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"},
-              {"name": "Dreadnought Plate", "id": "c9a6-f825-fdaf-575f", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"}
+              {"name": "Dreadnought Plate", "id": "c9a6-f825-fdaf-575f", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "e9ca-4f2f-22b8-6f49",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -10327,6 +10607,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "f2a2-c5d2-848d-602b",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -10360,6 +10648,14 @@
                 "type": "selectionEntry",
                 "constraints": [{"id": "fa63-acd8-5f61-e92a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+              },
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "6bf9-1862-49f8-8180",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -10754,6 +11050,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "158c-6f37-1b96-9c16",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -10823,6 +11127,14 @@
                   {"id": "f96a-6282-26a1-1a46-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "f96a-6282-26a1-1a46-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "bece-bc13-d2a2-92fa",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -10890,6 +11202,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "36fc-0b47-cf07-3249",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -10971,7 +11291,15 @@
               },
               {"name": "Searchlight", "id": "8f66-7338-b102-d69f", "hidden": false, "import": true, "targetId": "0e9d-bd2d-5ade-e0c2", "type": "selectionEntry"},
               {"name": "Smoke Launchers", "id": "0ead-31f6-d380-7327", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"},
-              {"name": "Chaos Marine Crew Weapons", "id": "548b-052d-51d1-fb21", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"}
+              {"name": "Chaos Marine Crew Weapons", "id": "548b-052d-51d1-fb21", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "8c07-ef78-526c-a62f",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -11021,7 +11349,17 @@
         ],
         "constraints": [{"id": "f8d1-d000-a28c-3e78", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 2}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 180}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "c9f3-9e0b-efba-1092", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "c9f3-9e0b-efba-1092", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "11f2-149b-602d-4d04",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Reliable Machine Spirit", "id": "f165-3f17-37a5-e64e", "hidden": false, "targetId": "bdf3-62d2-3342-08fe", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "6d97-f8c0-f5c5-4325", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
@@ -11075,7 +11413,15 @@
               },
               {"name": "Searchlight", "id": "dfcf-acb0-46a6-b0eb", "hidden": false, "import": true, "targetId": "0e9d-bd2d-5ade-e0c2", "type": "selectionEntry"},
               {"name": "Smoke Launchers", "id": "6998-ebc2-80c4-a366", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"},
-              {"name": "Chaos Marine Crew Weapons", "id": "de9c-d799-4c95-195e", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"}
+              {"name": "Chaos Marine Crew Weapons", "id": "de9c-d799-4c95-195e", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "50fb-76b3-828d-a074",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -11302,7 +11648,17 @@
           {"name": "Trans", "id": "63d6-78b8-d7c4-ff46", "hidden": false, "primary": false, "targetId": "eacf-3c44-adcd-78b8"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 95}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "d17e-288e-1cb9-b3c5", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "d17e-288e-1cb9-b3c5", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "5c03-a886-3fc5-0caa",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Heat Blast", "id": "ef29-3585-a2f1-3551", "hidden": false, "targetId": "0e7a-9266-5b47-899a", "type": "rule"},
           {"name": "Hammer of Wrath (x)", "id": "35ad-46b7-ad08-3205", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
@@ -11346,6 +11702,14 @@
                   {"id": "55dd-975f-721e-1a22-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "0f55-c6c9-974d-e870",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -11425,7 +11789,17 @@
           {"name": "Trans", "id": "ddf2-7bb3-204a-8ba8", "hidden": false, "primary": false, "targetId": "eacf-3c44-adcd-78b8"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 205}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "75a3-b8d3-0ab9-79be", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "75a3-b8d3-0ab9-79be", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "4134-121b-f551-e1a5",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "65be-93e5-8591-f68c", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
           {"name": "Fade & Fire", "id": "1a70-5713-1359-ee9f", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -11484,6 +11858,14 @@
                   {"id": "c4f5-eb06-5f4c-9669-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "c20d-8a93-c888-38eb",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -11532,7 +11914,17 @@
           {"name": "Trans", "id": "2875-fd0b-0caa-1545", "hidden": false, "primary": false, "targetId": "eacf-3c44-adcd-78b8"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 60}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "8358-f0e1-c63f-bd6d", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "8358-f0e1-c63f-bd6d", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "d668-5c17-54aa-915c",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "a3a2-ad50-3465-7e6c", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
           {"name": "Fade & Fire", "id": "7b1b-7c86-ac04-7e38", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -11567,7 +11959,15 @@
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
               },
-              {"name": "Chaos Marine Crew Weapons", "id": "69b4-23f6-beac-09f4", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"}
+              {"name": "Chaos Marine Crew Weapons", "id": "69b4-23f6-beac-09f4", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "b4ac-32ae-da7c-f2f3",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -11733,6 +12133,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "6717-151d-dd80-83f9",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -11772,7 +12180,15 @@
                 ]
               },
               {"name": "Daemon Engine Armour", "id": "4c66-4d48-7640-b9b5", "hidden": false, "import": true, "targetId": "8c69-6fdc-d50d-1370", "type": "selectionEntry"},
-              {"name": "Wings", "id": "32e7-c47b-925e-183d", "hidden": false, "import": true, "targetId": "32f6-d80e-0d93-0348", "type": "selectionEntry"}
+              {"name": "Wings", "id": "32e7-c47b-925e-183d", "hidden": false, "import": true, "targetId": "32f6-d80e-0d93-0348", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "ac2d-515a-f335-808d",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -11887,6 +12303,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "a67e-3566-9aa6-97b5",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -11932,6 +12356,14 @@
                   {"id": "5199-e07e-98a4-b49a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "1106-3eb3-c02e-e025",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "modifiers": [{"affects": "profiles.Ranged Weapons", "field": "ba87-19e9-d692-6e30", "join": ", ", "skipIfPresent": "Sky", "type": "append", "value": "Skyfire"}],
@@ -11978,7 +12410,17 @@
           {"name": "Hell Talon", "id": "7f88-a9e9-74a3-4935", "hidden": false, "primary": false, "targetId": "a208-e9d6-5991-cd47"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 115}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "7a90-1951-d4e3-0280", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "7a90-1951-d4e3-0280", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "2193-613d-5a0e-b730",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Firing Protocols (x)", "id": "1b5f-85f5-d997-4d99", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
           {"name": "Fleet", "id": "d136-50dc-3094-8ff4", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"},
@@ -12014,6 +12456,14 @@
                   {"id": "c9e3-1d30-7808-f760-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "51e4-5433-426d-72b6",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "selectionEntries": [
@@ -12102,7 +12552,17 @@
           {"name": "Xiphon Interceptor", "id": "4d0f-c3b8-6e21-2ce7", "hidden": false, "primary": false, "targetId": "6e80-47c1-20e5-ebe4"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 150}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "9bc0-6c8d-3367-d7d8", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "9bc0-6c8d-3367-d7d8", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "46f4-3089-677c-16c9",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Firing Protocols (x)", "id": "fda1-c66a-880b-af0c", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
           {"name": "Fleet", "id": "2d6a-58c4-7546-5130", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"},
@@ -12146,6 +12606,14 @@
                   {"id": "5eae-6930-2f48-7a78-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "f027-300f-a0ec-fd9d",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "modifiers": [{"affects": "profiles.Ranged Weapons", "field": "ba87-19e9-d692-6e30", "join": ", ", "skipIfPresent": "Sky", "type": "append", "value": "Sky fire"}],
@@ -12224,7 +12692,17 @@
           {"name": "Storm Eagle Gunship", "id": "aa9a-7eba-0b55-8ee3", "hidden": false, "primary": false, "targetId": "47c8-6520-d129-daed"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 160}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "afaa-6dd7-fa18-2367", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "afaa-6dd7-fa18-2367", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "54c3-759e-d596-1d22",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Firing Protocols (x)", "id": "00a5-5124-6f8e-c63e", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
           {"name": "Fleet", "id": "1113-d88d-c2bf-a34c", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"},
@@ -12246,7 +12724,17 @@
               {"id": "6f11-b5a5-b3ee-47b9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "ca64-59b9-e308-562d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
-            "entryLinks": [{"name": "Vengeance Launcher (P)", "id": "2dda-3a3e-eaff-98e1", "hidden": false, "import": true, "targetId": "8bc9-9d7e-5b09-9e3d", "type": "selectionEntry"}],
+            "entryLinks": [
+              {"name": "Vengeance Launcher (P)", "id": "2dda-3a3e-eaff-98e1", "hidden": false, "import": true, "targetId": "8bc9-9d7e-5b09-9e3d", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "63bd-e79d-af3b-f921",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
+            ],
             "profiles": [
               {
                 "name": "Storm Eagle",
@@ -12558,6 +13046,14 @@
             "targetId": "d2d9-063a-0bbb-bab0",
             "type": "selectionEntry",
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "ab65-b983-da67-67e9",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -12610,6 +13106,14 @@
                   {"id": "6813-6a48-cf9b-0017-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "6813-6a48-cf9b-0017-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "9ec8-52df-dfcb-cd35",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -12985,7 +13489,15 @@
               }
             ]
           },
-          {"name": "Vetran", "id": "f9ee-2a66-f13b-1c9a", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "f9ee-2a66-f13b-1c9a", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "8b07-4f1e-cc8d-79f0",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Let the Galaxy Burn", "id": "97d4-b142-7ae9-84bc", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
@@ -13048,6 +13560,14 @@
                   {"id": "065b-ea93-b427-1fba-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "065b-ea93-b427-1fba-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "3f40-e7d2-38db-a1b0",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -13459,7 +13979,15 @@
               }
             ]
           },
-          {"name": "Vetran", "id": "d4d4-b01b-108d-9eac", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "d4d4-b01b-108d-9eac", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "ff77-a618-574e-6d7e",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Let the Galaxy Burn", "id": "4385-ae6b-b9ca-7601", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
@@ -13526,6 +14054,14 @@
                   {"id": "c45e-9a98-e421-09c2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "c45e-9a98-e421-09c2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "a8e3-2856-0c07-8f0e",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -13649,7 +14185,17 @@
           {"name": "Jetbike", "id": "6597-9473-9b1b-d9d9", "hidden": false, "primary": false, "targetId": "0709-887f-8d36-2d6b"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "0bc8-59f4-e979-0025", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "0bc8-59f4-e979-0025", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "717e-1989-3137-9e6e",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Let the Galaxy Burn", "id": "2924-8a99-b8e7-6a63", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Hammer of Wrath (x)", "id": "9298-8729-f916-7f04", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
@@ -13726,6 +14272,14 @@
                   {"id": "562e-f44c-6376-d4e7-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "562e-f44c-6376-d4e7-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "dddd-34a8-5949-1737",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -13918,7 +14472,15 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 100}],
         "entryLinks": [
           {"name": "Mark of Chaos", "id": "df6e-cac8-bba5-a4da", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
-          {"name": "Vetran", "id": "d4e8-55e0-e75c-5a1f", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "d4e8-55e0-e75c-5a1f", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "95fe-e557-5f52-ec90",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Fade & Fire", "id": "60c3-0be8-d6f4-b4d1", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -13982,7 +14544,15 @@
                   {"id": "f3be-213e-4560-2079-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
               },
-              {"name": "2 Hunter-Killer Missiles", "id": "a0e5-7638-57b1-9711", "hidden": false, "import": true, "targetId": "7323-64ae-41e3-34be", "type": "selectionEntry"}
+              {"name": "2 Hunter-Killer Missiles", "id": "a0e5-7638-57b1-9711", "hidden": false, "import": true, "targetId": "7323-64ae-41e3-34be", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "e265-f4be-91e5-b799",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -14132,7 +14702,17 @@
           {"name": "Sabre Strike Tank", "id": "3f12-95eb-efd3-07d2", "hidden": false, "primary": false, "targetId": "8880-2f96-6395-7122"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 105}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "67ab-6a4a-59e9-6960", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "67ab-6a4a-59e9-6960", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "1f33-7e47-0572-d730",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Let the Galaxy Burn", "id": "1eaf-8991-9a52-47cb", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "3e79-f52a-31c2-86b8", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
@@ -14155,7 +14735,15 @@
             ],
             "entryLinks": [
               {"name": "Smoke Launchers", "id": "2bd2-6483-8cda-6825", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"},
-              {"name": "Chaos Marine Crew Weapons", "id": "2887-6b56-2b3a-ff3a", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"}
+              {"name": "Chaos Marine Crew Weapons", "id": "2887-6b56-2b3a-ff3a", "hidden": false, "import": true, "targetId": "7c57-d087-8ff6-6aba", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "63d6-54fb-f929-92ce",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -14389,7 +14977,15 @@
               }
             ]
           },
-          {"name": "Vetran", "id": "61f7-8d19-670f-1893", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "61f7-8d19-670f-1893", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "e8dd-92fa-495e-804f",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [{"name": "Let the Galaxy Burn", "id": "69bb-d78a-501e-467a", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"}],
         "selectionEntries": [
@@ -14458,6 +15054,14 @@
                   {"id": "0a94-6522-a8b6-315a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "0a94-6522-a8b6-315a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "6c5e-e4e7-cd1b-eb5c",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -14620,7 +15224,15 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
         "entryLinks": [
           {"name": "Mark of Chaos", "id": "94bb-dc99-6fd4-679b", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
-          {"name": "Vetran", "id": "6223-5ec5-7382-cae6", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "6223-5ec5-7382-cae6", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "0db8-2d2f-f8c4-de32",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Firing Protocols (x)", "id": "8316-5416-dd6f-2f59", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
@@ -14755,6 +15367,14 @@
                   {"id": "cc80-2322-09bb-a896-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "cc80-2322-09bb-a896-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "4aa5-5b4c-c1ba-3c8d",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -14801,7 +15421,15 @@
         ],
         "entryLinks": [
           {"name": "Mark of Chaos", "id": "fe52-77fe-1d05-e4bf", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
-          {"name": "Vetran", "id": "1c2d-cd39-f68d-857e", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}
+          {"name": "Vetran", "id": "1c2d-cd39-f68d-857e", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "37f4-69e2-1333-1f3b",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
         ],
         "infoLinks": [
           {"name": "Bulky (x)", "id": "f08f-9e60-d285-566d", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
@@ -14874,6 +15502,14 @@
                   {"id": "d4b0-23b4-2cf5-d934-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "d4b0-23b4-2cf5-d934-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "e717-acf9-e325-d0b9",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -15026,6 +15662,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "4453-1fba-8459-9aff",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -15081,7 +15725,15 @@
                   {"id": "22ae-4b2b-0e30-117c-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
                 ]
               },
-              {"name": "Daemon Engine Armour", "id": "9ff6-d696-4a41-5efd", "hidden": false, "import": true, "targetId": "8c69-6fdc-d50d-1370", "type": "selectionEntry"}
+              {"name": "Daemon Engine Armour", "id": "9ff6-d696-4a41-5efd", "hidden": false, "import": true, "targetId": "8c69-6fdc-d50d-1370", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "ed56-1e23-334d-2bda",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -15382,7 +16034,17 @@
           {"name": "Predator Tank", "id": "ee3b-02f4-b9f6-f357", "hidden": false, "primary": false, "targetId": "a416-1797-0b52-c519"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 115}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "9f01-9d2c-44b4-4691", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "9f01-9d2c-44b4-4691", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "cff3-cfb7-b834-aa84",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Fade & Fire", "id": "4e0c-95ee-d6a9-5f3a", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
           {"name": "Hammer of Wrath (x)", "id": "c255-f8e6-3089-10cd", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
@@ -15466,6 +16128,14 @@
                 "constraints": [{"id": "4c6c-a6d2-cb8e-a304", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
                 "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 3}],
                 "modifiers": [{"field": "name", "type": "append", "value": "(S)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "6aee-941e-68f1-3d8d",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -15648,7 +16318,17 @@
           {"name": "Vindicator Tank", "id": "5b2d-9e8d-b2d2-eec5", "hidden": false, "primary": false, "targetId": "c162-8318-2e0d-fcb0"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 115}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "4962-3cdd-110a-689b", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "4962-3cdd-110a-689b", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "e2f7-6263-475c-c7b8",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Fade & Fire", "id": "fc31-8b35-f6cc-7c74", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "69dd-9a6c-8f9e-5934", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
@@ -15746,6 +16426,14 @@
                   }
                 ],
                 "modifiers": [{"affects": "90c9-36e3-ba67-2cfc", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 25}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "1c85-a00a-4198-9854",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -15793,7 +16481,17 @@
           {"name": "Arquitor Bombard", "id": "7d66-985f-7dc8-9bbe", "hidden": false, "primary": false, "targetId": "c859-6854-cd94-c053"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 140}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "26b2-4044-d393-b3cb", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "26b2-4044-d393-b3cb", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "ec67-4eda-0432-8fba",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Super Heavy (x)", "id": "d4b9-908a-5d53-7a3d", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "ab8b-8fb0-ad7d-3bdf", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
@@ -15866,7 +16564,15 @@
                 "modifiers": [{"field": "name", "type": "append", "value": "(S)"}]
               },
               {"name": "Searchlight", "id": "8afd-711c-7662-06aa", "hidden": false, "import": true, "targetId": "0e9d-bd2d-5ade-e0c2", "type": "selectionEntry"},
-              {"name": "Smoke Launchers", "id": "2896-050f-6252-3053", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"}
+              {"name": "Smoke Launchers", "id": "2896-050f-6252-3053", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "97a9-7e34-4774-eaa5",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -16056,6 +16762,14 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "b573-94c1-d9c3-5a89",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
           }
         ],
         "infoLinks": [
@@ -16092,7 +16806,15 @@
                   {"id": "f0fb-5cbe-a849-0535", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
               },
-              {"name": "Dreadnought Plate", "id": "16d4-8377-f508-420e", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"}
+              {"name": "Dreadnought Plate", "id": "16d4-8377-f508-420e", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "d858-b96f-b27b-646e",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -16256,7 +16978,17 @@
           {"name": "Aircraft", "id": "03ff-8ebc-f495-793b", "hidden": false, "primary": false, "targetId": "6af1-500e-865d-e08f"},
           {"name": "Fire Raptor Gunship", "id": "fbbb-878e-921c-b124", "hidden": false, "primary": false, "targetId": "06df-3fff-2f28-fade"}
         ],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "f23d-f7d9-b801-608f", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "f23d-f7d9-b801-608f", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "3f47-1cff-5a06-8ec9",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Let the Galaxy Burn", "id": "c977-a66e-fac7-31b7", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "dbec-db4b-82c5-a930", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
@@ -16288,6 +17020,14 @@
                 "targetId": "13d7-490d-26a5-a027",
                 "type": "selectionEntry",
                 "modifiers": [{"field": "name", "type": "set", "value": "Linked Avenger Bolt Cannon (P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "aa79-c8c4-76f4-2410",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -16443,7 +17183,17 @@
           {"name": "Tank", "id": "d3c8-3d58-64fa-15a9", "hidden": false, "primary": false, "targetId": "f18c-7036-60d2-364f"},
           {"name": "Vindicator Laser Destroyer", "id": "ada4-57f7-4f06-38fb", "hidden": false, "primary": false, "targetId": "2ac1-5915-fba5-1f8c"}
         ],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "f5b1-0c86-d4fe-68f6", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "f5b1-0c86-d4fe-68f6", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "e027-5a64-5be1-ab5b",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Relentless", "id": "348a-794c-aee9-3c25", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "Fade & Fire", "id": "86fe-386f-9923-83c9", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -16514,7 +17264,15 @@
                 ]
               },
               {"name": "Smoke Launchers", "id": "5180-030c-bc64-e3d1", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"},
-              {"name": "Laser Volley Cannon (P)", "id": "dc1d-03c3-1fac-246c", "hidden": false, "import": true, "targetId": "fa0f-6c03-05ed-1436", "type": "selectionEntry"}
+              {"name": "Laser Volley Cannon (P)", "id": "dc1d-03c3-1fac-246c", "hidden": false, "import": true, "targetId": "fa0f-6c03-05ed-1436", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "d89f-9d3a-5f80-42be",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -16561,7 +17319,17 @@
         ],
         "constraints": [{"id": "dbbd-f298-9944-7d4b", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 130}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "ed5a-c0c8-8ebe-4f07", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "ed5a-c0c8-8ebe-4f07", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "56a8-945c-67ae-f424",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Fade & Fire", "id": "8909-fc1f-3725-cf80", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "aa9b-6210-2913-2247", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
@@ -16648,6 +17416,14 @@
                     "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
                   }
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "6e1b-118e-058b-ebf1",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -16778,7 +17554,17 @@
         ],
         "constraints": [{"id": "89df-7c17-7792-b005", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 215}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "382d-cf2f-1d69-094b", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "382d-cf2f-1d69-094b", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "5e28-e544-dc7f-7005",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Fade & Fire", "id": "d49b-81db-5ac8-f503", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "36fb-ff84-1b2b-5023", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
@@ -16828,6 +17614,14 @@
                   {"id": "d760-ed50-ae5e-8b5e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "max", "value": 1}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(S)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "76c8-293c-35ec-91f7",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -16957,7 +17751,17 @@
           {"name": "Leviathan", "id": "dfed-e21e-83c4-7e99", "hidden": false, "primary": false, "targetId": "bdd2-2329-6247-e568"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 160}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "629e-75e8-bb69-46ad", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "629e-75e8-bb69-46ad", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "35c1-9726-2678-4387",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Fade & Fire", "id": "3fbf-1ea1-89d8-cf2f", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "c8f5-ad0e-c47a-3ae1", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
@@ -16993,7 +17797,15 @@
                 ]
               },
               {"name": "Dreadnought Plate", "id": "e96f-06d6-24a0-d00e", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"},
-              {"name": "Atomantic Shielding", "id": "bd12-0df2-bd26-9645", "hidden": false, "import": true, "targetId": "22bf-68df-6ed4-225d", "type": "selectionEntry"}
+              {"name": "Atomantic Shielding", "id": "bd12-0df2-bd26-9645", "hidden": false, "import": true, "targetId": "22bf-68df-6ed4-225d", "type": "selectionEntry"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "6820-c149-1540-ddf8",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -17159,7 +17971,17 @@
         ],
         "constraints": [{"id": "ef51-4c5d-fa9d-ffbc", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 2}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 275}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "09b1-10cc-98a5-8a0f", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "09b1-10cc-98a5-8a0f", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "3baa-1904-3f1c-6f6d",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Let the Galaxy Burn", "id": "ec36-bd75-1978-7524", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "325a-10c6-b808-3c28", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
@@ -17218,6 +18040,14 @@
                   {"id": "c378-896f-fc4d-85e1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "8f33-7271-ef29-ae4f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "05af-af5d-6683-4f4f",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -17264,7 +18094,17 @@
           {"name": "Tank", "id": "e36a-5c85-d9a9-59f9", "hidden": false, "primary": false, "targetId": "f18c-7036-60d2-364f"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 280}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "e92c-452e-9fa2-df1e", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "e92c-452e-9fa2-df1e", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "5ed2-5c22-b181-0d3d",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Super Heavy (x)", "id": "d708-30e4-f368-4312", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Fade & Fire", "id": "0e80-d450-2397-433b", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -17317,6 +18157,14 @@
                   {"id": "3d35-2431-dcf1-c16f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "dada-1b1f-4b22-5c23", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
+              },
+              {
+                "name": "Legion Supplments Model Wargear",
+                "id": "9f56-4b55-13b0-d7ae",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -17363,7 +18211,17 @@
           {"name": "Tank", "id": "cd79-5b50-7efc-d1a2", "hidden": false, "primary": false, "targetId": "f18c-7036-60d2-364f"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 290}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "0da3-bb89-f91d-68e2", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "0da3-bb89-f91d-68e2", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "9379-3694-92ae-ea37",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Super Heavy (x)", "id": "7712-4416-e34e-6783", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Fade & Fire", "id": "6129-652c-233e-342f", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -17417,7 +18275,15 @@
                 "targetId": "6f7f-cca6-f535-e813",
                 "type": "selectionEntryGroup"
               },
-              {"name": "(S)", "id": "42c2-2b48-94f8-084c", "hidden": false, "import": true, "targetId": "2b57-4795-619f-a3c5", "type": "selectionEntryGroup"}
+              {"name": "(S)", "id": "42c2-2b48-94f8-084c", "hidden": false, "import": true, "targetId": "2b57-4795-619f-a3c5", "type": "selectionEntryGroup"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "c8bc-e448-6f7b-c8b2",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -17463,7 +18329,17 @@
           {"name": "Tank", "id": "e935-0ab9-ac24-1c1c", "hidden": false, "primary": false, "targetId": "f18c-7036-60d2-364f"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 275}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "c106-35d6-b929-3e0f", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "c106-35d6-b929-3e0f", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "3c82-0e87-8207-9d05",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Super Heavy (x)", "id": "3e51-9607-336b-f49d", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Fade & Fire", "id": "c070-a2bf-86f6-1900", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -17517,6 +18393,14 @@
                 "import": true,
                 "targetId": "f976-6a2c-b341-2d74",
                 "type": "selectionEntryGroup"
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "d456-3b0f-d89f-abfd",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -17562,7 +18446,17 @@
         ],
         "constraints": [{"id": "90c2-3f80-fde9-cc90", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 2}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 445}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "96e8-b597-6855-a707", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "96e8-b597-6855-a707", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "8c5c-5c61-fa10-5277",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Super Heavy (x)", "id": "c756-0b26-e4dd-780f", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Machine Spirit", "id": "5c36-1367-dc5b-4137", "hidden": false, "targetId": "90e4-fe1e-9971-6663", "type": "rule"},
@@ -17630,6 +18524,14 @@
                   {"id": "99ad-3daa-085c-77b6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "ad80-4dc5-2424-b6be",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -17691,7 +18593,17 @@
           {"name": "Tank", "id": "f5e1-6d2b-6d45-8baa", "hidden": false, "primary": false, "targetId": "f18c-7036-60d2-364f"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 265}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "bd71-83e0-7b09-0dc2", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "bd71-83e0-7b09-0dc2", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "36c9-db0c-9ed3-898c",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Super Heavy (x)", "id": "6808-3f1f-c678-9ca6", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Siege Attackers", "id": "4e33-e1e6-3e72-01c0", "hidden": false, "targetId": "3e7a-0247-41cd-6980", "type": "rule"},
@@ -17752,7 +18664,15 @@
                 ]
               },
               {"name": "(P)", "id": "1337-8e66-c0e4-9eee", "hidden": false, "import": true, "targetId": "6166-7040-4727-7d2c", "type": "selectionEntryGroup"},
-              {"name": "(S)", "id": "f817-cad5-ed3b-b261", "hidden": false, "import": true, "targetId": "2b57-4795-619f-a3c5", "type": "selectionEntryGroup"}
+              {"name": "(S)", "id": "f817-cad5-ed3b-b261", "hidden": false, "import": true, "targetId": "2b57-4795-619f-a3c5", "type": "selectionEntryGroup"},
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "f939-d245-84ac-f071",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
+              }
             ],
             "profiles": [
               {
@@ -17798,7 +18718,17 @@
           {"name": "Thunderhawk Gunship", "id": "9e56-fbab-b204-5c63", "hidden": false, "primary": false, "targetId": "4505-7bdc-e66f-c1ec"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 460}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "08bb-3e36-a859-357e", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "08bb-3e36-a859-357e", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "7275-4bcf-cdb3-bf71",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Firing Protocols (x)", "id": "61bf-8ea4-35ac-5ac7", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
           {"name": "Hammer of Wrath (x)", "id": "c2cc-6afe-6495-77f0", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
@@ -17846,6 +18776,14 @@
                   {"id": "3cce-f2cc-1e88-4e8c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "b7af-9777-0d86-9d0e",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -17979,7 +18917,17 @@
           {"name": "Hammerfall Bunker", "id": "bd69-ce6d-096b-bde4", "hidden": false, "primary": false, "targetId": "c176-7344-0763-fd36"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 145}],
-        "entryLinks": [{"name": "Mark of Chaos", "id": "bc79-e1ad-1b7b-5622", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
+        "entryLinks": [
+          {"name": "Mark of Chaos", "id": "bc79-e1ad-1b7b-5622", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
+          {
+            "name": "Legion Supplments Unit Wargear",
+            "id": "f1ff-a69d-7cbc-e703",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
         "infoLinks": [
           {"name": "Deep Strike", "id": "e97d-0e9d-3b0e-b321", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "8c7c-1fb4-c5e9-395b", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"}
@@ -18010,6 +18958,14 @@
                   {"id": "1805-dbb5-6a59-4fd1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ],
                 "modifiers": [{"field": "name", "type": "append", "value": "(P)"}]
+              },
+              {
+                "name": "Legion Supplements Model Wargear",
+                "id": "e793-3184-40ff-22d8",
+                "hidden": false,
+                "import": true,
+                "targetId": "46bb-0726-dff2-48bb",
+                "type": "selectionEntryGroup"
               }
             ],
             "profiles": [
@@ -18227,6 +19183,32 @@
                     "scope": "force",
                     "shared": true,
                     "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Emperor’s Children",
+            "id": "d606-d8ca-ed0a-f365",
+            "hidden": false,
+            "targetId": "5d48-22e9-9315-581d",
+            "type": "infoGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "97bb-6edd-b3de-0e3b",
+                    "childName": "[Emperor’s Children]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -19105,6 +20087,7 @@
         "hidden": false,
         "import": true,
         "type": "model",
+        "categoryLinks": [{"name": "Champion", "id": "d17b-8274-822e-58fe", "hidden": false, "primary": false, "targetId": "ece9-bfb6-951e-4910"}],
         "constraints": [
           {"id": "1ff3-f14a-da2b-153c-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
           {"id": "1ff3-f14a-da2b-153c-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
@@ -19152,6 +20135,14 @@
             "targetId": "eb0b-0cfe-0bbd-8eac",
             "type": "selectionEntry",
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+          },
+          {
+            "name": "Legion Supplments Model Wargear",
+            "id": "7e3d-b102-c360-9c40",
+            "hidden": false,
+            "import": true,
+            "targetId": "46bb-0726-dff2-48bb",
+            "type": "selectionEntryGroup"
           }
         ],
         "profiles": [
@@ -19298,6 +20289,7 @@
         "name": "Relic",
         "id": "f93b-9192-3b56-736b",
         "collapsible": true,
+        "comment": "Core CSM Codex",
         "defaultSelectionEntryId": "none",
         "hidden": false,
         "constraints": [
@@ -19462,6 +20454,7 @@
       {
         "name": "Warlord Trait",
         "id": "487e-6816-07e9-a388",
+        "comment": "Core CSM Codex",
         "defaultSelectionEntryId": "none",
         "hidden": false,
         "constraints": [
@@ -22225,6 +23218,204 @@
         "entryLinks": [
           {"name": "Heavy Flamer", "id": "d0c5-90e3-7359-6d7f", "hidden": false, "import": true, "targetId": "4b58-2b09-3805-2dab", "type": "selectionEntry"},
           {"name": "Linked Heavy Bolter", "id": "c90a-6d25-3c23-0400", "hidden": false, "import": true, "targetId": "7812-1637-a222-add0", "type": "selectionEntry"}
+        ]
+      },
+      {
+        "name": "Relic",
+        "id": "b536-651c-25a7-e7d1",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Relic",
+            "id": "7218-eac1-7e84-e407",
+            "flatten": true,
+            "hidden": false,
+            "import": true,
+            "targetId": "f93b-9192-3b56-736b",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "97bb-6edd-b3de-0e3b",
+                        "childName": "[Emperor’s Children]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Emperor’s Children Relics",
+            "id": "3067-60c9-943a-6e5c",
+            "hidden": false,
+            "import": true,
+            "targetId": "bae6-c7ba-6a80-269a",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Warlord Trait",
+        "id": "765a-8630-4493-8f1d",
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Warlord Trait",
+            "id": "b88a-2b9d-0f3e-db95",
+            "flatten": true,
+            "hidden": false,
+            "import": true,
+            "targetId": "487e-6816-07e9-a388",
+            "type": "selectionEntryGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "97bb-6edd-b3de-0e3b",
+                        "childName": "[Emperor’s Children]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Emperor’s Children Warlord Traits",
+            "id": "56dd-7314-9fc5-4ce4",
+            "hidden": false,
+            "import": true,
+            "targetId": "34b6-79a0-8347-5f1b",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Legion Supplements Unit Wargear",
+        "id": "c7db-35a2-6769-0f88",
+        "flatten": true,
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Emperor’s Children Wargear",
+            "id": "1100-cacf-e145-9413",
+            "hidden": false,
+            "import": true,
+            "targetId": "a800-4573-cad7-83be",
+            "type": "selectionEntryGroup"
+          }
+        ]
+      },
+      {
+        "name": "Legion Supplements Model Wargear",
+        "id": "46bb-0726-dff2-48bb",
+        "flatten": true,
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Emperor’s Children Wargear",
+            "id": "a8b8-943e-8b4b-746e",
+            "hidden": false,
+            "import": true,
+            "targetId": "6758-24e5-fd51-a431",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "16e2-f582-924c-6c4e",
+                        "childName": "Chaos Champion",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "3e5b-c056-7d36-01f9",
+                        "childName": "Chaos Lord",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "affects": "c416-ddc0-8180-fd0e",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "84dd-49d6-4915-6b09",
+                        "childName": "Power Sword",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "affects": "2ade-29c7-05b0-c6ee",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "a7ed-640e-8d57-4f6f",
+                        "childName": "Power Lance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
         ]
       }
     ]
