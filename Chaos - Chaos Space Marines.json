@@ -7,7 +7,7 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "cd32-7680-79bc-f6c6",
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Chaos - shared rules", "id": "e987-556f-6a19-3a66", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
@@ -17,7 +17,8 @@
         "importRootEntries": true,
         "targetId": "23b1-181b-1da9-7c23",
         "type": "catalogue"
-      }
+      },
+      {"name": "Chaos - Space Marines - Alpha Legion", "id": "f39a-d3a0-3566-a73f", "importRootEntries": true, "targetId": "a2f3-9d52-2271-0619", "type": "catalogue"}
     ],
     "categoryEntries": [
       {
@@ -677,9 +678,151 @@
         "targetId": "b7be-486c-8d2c-fd38",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Despoiler", "id": "04be-7c63-d327-ed1c", "hidden": false, "primary": false, "targetId": "f468-878c-c134-3ead"}],
-        "entryLinks": [{"name": "Vetran", "id": "c1b4-d564-f782-3746", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}]
+        "entryLinks": [{"name": "Vetran", "id": "c1b4-d564-f782-3746", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "1739-c92f-edf1-0754",
+                    "childName": "Nurgle",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "baf3-e3a8-5dda-fc45",
+                    "childName": "Khorne",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b73b-d185-5635-38fe",
+                    "childName": "Tzeentch",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "205a-c2b1-551c-544c",
+                    "childName": "Coils of the Hydra",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
-      {"name": "Flawless Blades", "id": "3905-1ac2-b999-291f", "hidden": false, "import": true, "targetId": "7511-b8d3-00d4-aa98", "type": "selectionEntry"}
+      {"name": "Flawless Blades", "id": "3905-1ac2-b999-291f", "hidden": false, "import": true, "targetId": "7511-b8d3-00d4-aa98", "type": "selectionEntry"},
+      {"name": "Headhunters", "id": "1f38-c811-03a7-15f3", "hidden": false, "import": true, "targetId": "c935-8687-08ef-ec43", "type": "selectionEntry"},
+      {
+        "name": "Lord Arkos, the Faithless",
+        "id": "6314-a9f2-5745-3a39",
+        "hidden": false,
+        "import": true,
+        "targetId": "7283-b4ac-7bbb-f41a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Chaos Lord", "id": "8780-db48-ae5f-07ee", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "f749-6551-4bfc-649f",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "0c1c-20fe-119d-92fb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "acad-b397-5fca-46b8", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Solomon Akurra",
+        "id": "5cc4-25f2-52c5-a5e9",
+        "hidden": false,
+        "import": true,
+        "targetId": "8089-a503-ac38-6935",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Chaos Lord", "id": "90f1-7129-3682-616d", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "70a7-cbd7-b647-3c1b",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "ec08-a7d5-c759-84ba", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "dd3d-be7d-4098-a582", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Exodus",
+        "id": "664d-1ee2-b31f-378b",
+        "hidden": false,
+        "import": true,
+        "targetId": "caaf-58cd-6166-63c9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Chaos Champion", "id": "7434-756b-7c12-703f", "hidden": false, "primary": false, "targetId": "16e2-f582-924c-6c4e"}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "643b-76a3-29c0-db2c",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf2b-7ae1-7518-e819",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 2
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Legion Operatives", "id": "adb9-0bf9-54b2-624e", "hidden": false, "import": true, "targetId": "051a-fa4f-d702-5951", "type": "selectionEntry"},
+      {"name": "Lernaean Terminators", "id": "3db1-14e7-6aff-cbb3", "hidden": false, "import": true, "targetId": "96de-4a33-e06f-8a06", "type": "selectionEntry"},
+      {"name": "Legion Saboteur", "id": "d98b-5bc4-7cd1-aaef", "hidden": false, "import": true, "targetId": "c1c8-18b4-4733-b427", "type": "selectionEntry"}
     ],
     "publications": [{"name": "The Long War - Codex Chaos Space Marines", "id": "cd32-7680-79bc-f6c6", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -773,6 +916,14 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Alpha Legion Rites of War",
+                "id": "250f-a18a-3899-4b99",
+                "hidden": false,
+                "import": true,
+                "targetId": "c6e9-4f6a-14c5-c802",
+                "type": "selectionEntryGroup"
               }
             ],
             "selectionEntries": [
@@ -982,7 +1133,10 @@
                 "value": 1
               }
             ],
-            "entryLinks": [{"name": "Emperor’s Children", "id": "25f8-4236-ed81-730b", "hidden": false, "import": true, "targetId": "550b-045a-7e81-e4c4", "type": "selectionEntry"}],
+            "entryLinks": [
+              {"name": "Emperor’s Children", "id": "25f8-4236-ed81-730b", "hidden": false, "import": true, "targetId": "550b-045a-7e81-e4c4", "type": "selectionEntry"},
+              {"name": "Alpha Legion", "id": "d6ec-ccd8-c157-333c", "hidden": false, "import": true, "targetId": "b248-5255-3c18-a6e2", "type": "selectionEntry"}
+            ],
             "selectionEntries": [
               {
                 "name": "Black Legion",
@@ -1247,6 +1401,30 @@
           {"name": "Hammer of Wrath (x)", "id": "655c-c31a-c6bb-961b", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Move through Cover", "id": "5dbf-effe-3302-3381", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"},
           {"name": "Regeneration", "id": "aeee-d8e2-6145-cdee", "hidden": false, "targetId": "a674-ec4a-7fd9-dae6", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "205a-c2b1-551c-544c",
+                    "childName": "Coils of the Hydra",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       },
       {
@@ -5030,6 +5208,17 @@
                     "includeChildForces": false,
                     "includeChildSelections": false,
                     "scope": "roster",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "f168-5a7d-edfb-b2bb",
+                    "childName": "[Alpha Legion]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
@@ -19494,6 +19683,32 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Alpha Legion",
+            "id": "654f-20ef-b7a8-9995",
+            "hidden": false,
+            "targetId": "3dcf-37d7-7c29-c2b6",
+            "type": "infoGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "f168-5a7d-edfb-b2bb",
+                    "childName": "[Alpha Legion]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -23531,6 +23746,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "f168-5a7d-edfb-b2bb",
+                        "childName": "[Alpha Legion]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -23545,7 +23770,8 @@
             "import": true,
             "targetId": "bae6-c7ba-6a80-269a",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Alpha Legion Relics", "id": "3146-9630-c14a-33eb", "hidden": false, "import": true, "targetId": "f769-ae85-46f6-5ea3", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -23579,6 +23805,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "f168-5a7d-edfb-b2bb",
+                        "childName": "[Alpha Legion]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -23592,6 +23828,14 @@
             "hidden": false,
             "import": true,
             "targetId": "34b6-79a0-8347-5f1b",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Alpha Legion Warlord Traits",
+            "id": "b454-13fb-930c-ec4c",
+            "hidden": false,
+            "import": true,
+            "targetId": "16d2-c3a8-ef6f-9343",
             "type": "selectionEntryGroup"
           }
         ]
@@ -23609,7 +23853,8 @@
             "import": true,
             "targetId": "a800-4573-cad7-83be",
             "type": "selectionEntryGroup"
-          }
+          },
+          {"name": "Alpha Legion Wargear", "id": "28a7-cf55-6d7d-4859", "hidden": false, "import": true, "targetId": "0f1b-7039-974e-770a", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -23695,7 +23940,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "Alpha Legion Wargear", "id": "3267-c524-ac5a-d226", "hidden": false, "import": true, "targetId": "f577-c10b-4897-94b4", "type": "selectionEntryGroup"}
         ]
       }
     ]
