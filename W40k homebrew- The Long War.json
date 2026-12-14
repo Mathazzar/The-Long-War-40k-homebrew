@@ -5,7 +5,7 @@
     "battleScribeVersion": "2.03",
     "library": true,
     "publicationId": "2f45-00bc-b53c-c859",
-    "revision": 23,
+    "revision": 24,
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Default Category", "id": "default-category"},
@@ -244,7 +244,8 @@
       {"name": "Bastion", "id": "69af-8155-3254-e7f3", "hidden": false},
       {"name": "Character", "id": "bf2b-7ae1-7518-e819", "hidden": true},
       {"name": "M40", "id": "6b06-4dd3-48ca-a808", "hidden": false},
-      {"name": "Arquitor Bombard", "id": "c859-6854-cd94-c053", "hidden": false}
+      {"name": "Arquitor Bombard", "id": "c859-6854-cd94-c053", "hidden": false},
+      {"name": "Firestorm Redoubt", "id": "456c-0506-05ba-3eb3", "hidden": false}
     ],
     "costTypes": [
       {
@@ -7462,6 +7463,53 @@
               {"name": "Strength", "$text": "7", "typeId": "4e85-0d56-33e2-acca"},
               {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
               {"name": "Rules", "$text": "Ordnance, Blast (Large), Barrage (D6), Pinning", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Boarding Shield",
+        "id": "af00-058f-ea9c-dfae",
+        "hidden": false,
+        "import": true,
+        "page": "4",
+        "publicationId": "e28b-31b7-b599-f5fe",
+        "type": "upgrade",
+        "constraints": [{"id": "b940-7b11-d32a-2186", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "rules": [
+          {
+            "name": "Boarding Shield",
+            "id": "cdbf-afa3-914c-9f38",
+            "description": "A model equipped with this wargear gains a 5+ Invulnerable save. If at least 3 models in a unit are equipped with Boarding Shields, all charges against the equipped unit are treated as Disordered Charges.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Quad Icarus Las Cannons (P)",
+        "id": "e188-0abd-65a4-d25a",
+        "defaultAmount": "2",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {"id": "e36b-1053-300e-afbb-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+          {"id": "e36b-1053-300e-afbb-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+        ],
+        "profiles": [
+          {
+            "name": "Quad Icarus Las Cannon",
+            "id": "b81b-f6c6-2b19-bd0d",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "2", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "48", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "9", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "2", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Linked, Skyfire", "typeId": "ba87-19e9-d692-6e30"}
             ]
           }
         ]

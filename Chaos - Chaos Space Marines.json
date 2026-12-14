@@ -19,7 +19,8 @@
         "type": "catalogue"
       },
       {"name": "Chaos - Space Marines - Alpha Legion", "id": "f39a-d3a0-3566-a73f", "importRootEntries": true, "targetId": "a2f3-9d52-2271-0619", "type": "catalogue"},
-      {"name": "Chaos - Space Marines - Death Guard", "id": "a6f8-af48-8ea7-fd10", "importRootEntries": true, "targetId": "36e8-32a0-eeb9-16b4", "type": "catalogue"}
+      {"name": "Chaos - Space Marines - Death Guard", "id": "a6f8-af48-8ea7-fd10", "importRootEntries": true, "targetId": "36e8-32a0-eeb9-16b4", "type": "catalogue"},
+      {"name": "Chaos - Space Marines - Iron Warriors", "id": "249a-3c33-332c-9523", "targetId": "fc79-e94d-f046-b005", "type": "catalogue"}
     ],
     "categoryEntries": [
       {
@@ -273,7 +274,51 @@
       {"name": "[Legion]", "id": "4bf9-b0c8-1bb4-b380", "hidden": false},
       {"name": "[Black Legion]", "id": "ee38-7a4d-87fb-a2e3", "hidden": false},
       {"name": "[Red Corsairs]", "id": "5998-f72a-bfd5-ee7b", "hidden": false},
-      {"name": "Chaos Lord", "id": "3e5b-c056-7d36-01f9", "hidden": false},
+      {
+        "name": "Chaos Lord",
+        "id": "3e5b-c056-7d36-01f9",
+        "hidden": false,
+        "constraints": [
+          {"id": "3517-1497-7c93-939d", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0},
+          {"id": "8cb6-d298-09c6-604f", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}
+        ],
+        "modifiers": [
+          {
+            "field": "3517-1497-7c93-939d",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "d30a-7af9-6214-cb17",
+                "childName": "Olympic Grand Company",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "8cb6-d298-09c6-604f",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d30a-7af9-6214-cb17",
+                "childName": "Olympic Grand Company",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {
         "name": "Chaos Champion",
         "id": "16e2-f582-924c-6c4e",
@@ -284,16 +329,31 @@
             "field": "4c57-3915-ae65-0786",
             "type": "set",
             "value": 2,
-            "conditions": [
+            "conditionGroups": [
               {
-                "childId": "671a-759c-6f38-b0ad",
-                "childName": "Mortarion’s Chosen",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "force",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 1
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "671a-759c-6f38-b0ad",
+                    "childName": "Mortarion’s Chosen",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fcc4-9abf-d3e7-e206",
+                    "childName": "Obliterator Cult",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -330,7 +390,31 @@
         "hidden": false,
         "constraints": [{"id": "6374-9cf2-db7a-a9e7", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}]
       },
-      {"name": "Inductii", "id": "9790-8c96-9b84-3b23", "hidden": false},
+      {
+        "name": "Inductii",
+        "id": "9790-8c96-9b84-3b23",
+        "hidden": false,
+        "constraints": [{"id": "bf8a-3026-310f-fa65", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "bf8a-3026-310f-fa65",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "d30a-7af9-6214-cb17",
+                "childName": "Olympic Grand Company",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {"name": "Legionnaire Squad", "id": "a2db-fed9-5b35-024f", "hidden": false},
       {
         "name": "Chosen",
@@ -450,7 +534,31 @@
       {"name": "Sabre Strike Tank", "id": "8880-2f96-6395-7122", "hidden": false},
       {"name": "Desolator", "id": "9b4b-db2e-98a6-7232", "hidden": false},
       {"name": "Havoc", "id": "cc5f-fcd7-2a27-9519", "hidden": false},
-      {"name": "Obliterators", "id": "7e32-0859-10e5-990c", "hidden": false},
+      {
+        "name": "Obliterators",
+        "id": "7e32-0859-10e5-990c",
+        "hidden": false,
+        "constraints": [{"id": "6735-c4f1-751e-38a8", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "6735-c4f1-751e-38a8",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "fcc4-9abf-d3e7-e206",
+                "childName": "Obliterator Cult",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {"name": "Rapier Battery", "id": "914d-32f1-5be3-3786", "hidden": false},
       {"name": "Defiler", "id": "738b-832a-fea1-9fce", "hidden": false},
       {
@@ -763,6 +871,17 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "ac4e-a1ec-55ef-add0",
+                    "childName": "[Iron Warriors]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -992,6 +1111,17 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "ac4e-a1ec-55ef-add0",
+                    "childName": "[Iron Warriors]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -1002,7 +1132,109 @@
       {"name": "Blightlord Terminators", "id": "cbca-e597-5199-1399", "hidden": false, "import": true, "targetId": "ca0e-9f40-3f88-be6e", "type": "selectionEntry"},
       {"name": "Deathshroud Terminators", "id": "4c45-4428-ad71-f404", "hidden": false, "import": true, "targetId": "2da5-6638-3a13-1b10", "type": "selectionEntry"},
       {"name": "Myphitic Blight Hauler", "id": "5b45-35d6-4a51-4e53", "hidden": false, "import": true, "targetId": "3fd6-4e4f-f90c-1e1e", "type": "selectionEntry"},
-      {"name": "Foetid Bloat Drone", "id": "f9d2-c70b-3b15-6929", "hidden": false, "import": true, "targetId": "be44-8f4a-0cb1-7a4e", "type": "selectionEntry"}
+      {"name": "Foetid Bloat Drone", "id": "f9d2-c70b-3b15-6929", "hidden": false, "import": true, "targetId": "be44-8f4a-0cb1-7a4e", "type": "selectionEntry"},
+      {"name": "Firestorm Redoubt", "id": "0f63-6540-c3fa-ff75", "hidden": false, "import": true, "targetId": "fae9-ebee-5684-05c1", "type": "selectionEntry"},
+      {
+        "name": "Shon’tu",
+        "id": "35b9-7ba0-582c-df15",
+        "hidden": false,
+        "import": true,
+        "targetId": "7599-3098-1720-9ea8",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Chaos Lord", "id": "d6f8-81ef-cac5-9505", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"},
+          {"name": "LoD", "id": "385b-7a66-362a-116f", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "e161-1b5d-74cb-be93",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "5b71-7ba1-fecb-bd0a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "ab5f-ed0d-1808-4efd", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Honsou",
+        "id": "ea3b-a69d-c2d1-f85f",
+        "hidden": false,
+        "import": true,
+        "targetId": "9353-0e8b-4b02-2a91",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Chaos Lord", "id": "e982-d579-b0ef-ff05", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"},
+          {"name": "LoD", "id": "8dcc-c8fe-919e-ad97", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "62e4-526b-ebcf-d80e",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "cfc9-4490-19eb-eddf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "352c-91a5-343a-ec5a", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Kravek Morne",
+        "id": "889e-9deb-cdee-d11f",
+        "hidden": false,
+        "import": true,
+        "targetId": "ce83-f0af-fda4-e688",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Chaos Lord", "id": "196e-0a6d-03ca-1309", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"},
+          {"name": "LoD", "id": "6ef7-b677-724a-8da6", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "e7f2-2f73-a6de-e70d",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "e70e-b0b0-cfdc-2cf6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "c74e-3951-1078-8de0", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {"name": "Tyrant Siege Terminators", "id": "a3d8-398c-4973-18ef", "hidden": false, "import": true, "targetId": "a487-d1d5-3c88-daec", "type": "selectionEntry"},
+      {"name": "Earthshaker Carriage", "id": "bc8c-20a3-79e2-654c", "hidden": false, "import": true, "targetId": "e56b-64f3-8f6a-0d6a", "type": "selectionEntry"},
+      {
+        "name": "Iron Legion Castellax Battle Automata",
+        "id": "303e-5d63-45c3-d4bd",
+        "hidden": false,
+        "import": true,
+        "targetId": "09fe-27e7-152b-e576",
+        "type": "selectionEntry"
+      },
+      {
+        "name": "Iron Havocs",
+        "id": "ee3a-4332-aac2-7f7b",
+        "hidden": false,
+        "import": true,
+        "targetId": "f4a4-c6fa-2ca0-cf2c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Desolator", "id": "7e00-b8a6-aa88-cae2", "hidden": false, "primary": false, "targetId": "9b4b-db2e-98a6-7232"}]
+      },
+      {
+        "name": "Legion Basilisk Artillery Gun",
+        "id": "0a5e-ac72-7f95-db58",
+        "hidden": false,
+        "import": true,
+        "targetId": "4502-b78f-83ff-51c8",
+        "type": "selectionEntry"
+      },
+      {"name": "Bastion", "id": "1534-8f2d-9b9e-94d7", "hidden": false, "import": true, "targetId": "cd5d-a545-6b2d-f39b", "type": "selectionEntry"},
+      {"name": "Aegis Defence Line", "id": "f039-5fee-633b-d3cc", "hidden": false, "import": true, "targetId": "8d8f-f524-7907-b59f", "type": "selectionEntry"}
     ],
     "publications": [{"name": "The Long War - Codex Chaos Space Marines", "id": "cd32-7680-79bc-f6c6", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -1173,6 +1405,59 @@
                                 ]
                               }
                             ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Iron Warriors Rites of War",
+                "id": "82ed-c6ce-5096-9416",
+                "hidden": false,
+                "import": true,
+                "targetId": "2c6d-014e-464e-8235",
+                "type": "selectionEntryGroup",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {
+                        "affects": "entries.7e32-0859-10e5-990c",
+                        "field": "category",
+                        "scope": "force",
+                        "type": "add",
+                        "value": "fcc4-9abf-d3e7-e206",
+                        "conditions": [
+                          {
+                            "childId": "f745-5be1-b6f5-0178",
+                            "childName": "Obliterator Cult",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "entries.a2db-fed9-5b35-024f",
+                        "field": "add-info",
+                        "scope": "force",
+                        "type": "add",
+                        "value": "b206-387f-6a4e-2a67",
+                        "conditions": [
+                          {
+                            "childId": "7013-10b4-3dc7-aefc",
+                            "childName": "Olympic Grand Company",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
                           }
                         ]
                       }
@@ -1423,7 +1708,8 @@
             "entryLinks": [
               {"name": "Emperor’s Children", "id": "25f8-4236-ed81-730b", "hidden": false, "import": true, "targetId": "550b-045a-7e81-e4c4", "type": "selectionEntry"},
               {"name": "Alpha Legion", "id": "d6ec-ccd8-c157-333c", "hidden": false, "import": true, "targetId": "b248-5255-3c18-a6e2", "type": "selectionEntry"},
-              {"name": "Death Guard", "id": "46b7-a124-12f8-7f48", "hidden": false, "import": true, "targetId": "a4fb-0dde-40ec-5c98", "type": "selectionEntry"}
+              {"name": "Death Guard", "id": "46b7-a124-12f8-7f48", "hidden": false, "import": true, "targetId": "a4fb-0dde-40ec-5c98", "type": "selectionEntry"},
+              {"name": "Iron Warriors", "id": "bca6-818b-e7cd-0b20", "hidden": false, "import": true, "targetId": "ae1b-53ba-965c-18ad", "type": "selectionEntry"}
             ],
             "selectionEntries": [
               {
@@ -2071,6 +2357,39 @@
                                 "value": 1
                               }
                             ]
+                          },
+                          {
+                            "affects": "6029-ff30-bd91-9976",
+                            "field": "hidden",
+                            "type": "set",
+                            "value": true,
+                            "conditionGroups": [
+                              {
+                                "type": "or",
+                                "conditions": [
+                                  {
+                                    "childId": "b137-5b31-034a-9fe1",
+                                    "childName": "Daemonsmith",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "model",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  },
+                                  {
+                                    "childId": "580a-bfe6-b5db-9c07",
+                                    "childName": "Warsmith",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "model",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
                           }
                         ]
                       },
@@ -2171,6 +2490,26 @@
                             "shared": true,
                             "type": "atLeast",
                             "value": 1
+                          },
+                          {
+                            "childId": "b137-5b31-034a-9fe1",
+                            "childName": "Daemonsmith",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "580a-bfe6-b5db-9c07",
+                            "childName": "Warsmith",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
                           }
                         ]
                       }
@@ -2248,6 +2587,14 @@
                     "hidden": false,
                     "import": true,
                     "targetId": "94d7-b22d-d005-a2cb",
+                    "type": "selectionEntryGroup"
+                  },
+                  {
+                    "name": "Iron Warriors Chaos Lord Upgrades",
+                    "id": "1a9e-89f7-0fea-11b8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "494b-82ff-4e6b-2d1e",
                     "type": "selectionEntryGroup"
                   }
                 ],
@@ -2835,18 +3182,33 @@
                         ],
                         "modifierGroups": [
                           {
-                            "comment": "Lord Discordant",
+                            "comment": "Lord Discordant/Iron Warriors",
                             "type": "and",
-                            "conditions": [
+                            "conditionGroups": [
                               {
-                                "childId": "844e-1c32-6ece-f797",
-                                "childName": "Chain Glaive",
-                                "field": "selections",
-                                "includeChildSelections": true,
-                                "scope": "model",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
+                                "type": "or",
+                                "conditions": [
+                                  {
+                                    "childId": "844e-1c32-6ece-f797",
+                                    "childName": "Chain Glaive",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "model",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  },
+                                  {
+                                    "childId": "f298-43ba-623e-e090",
+                                    "childName": "Servo Arm",
+                                    "field": "selections",
+                                    "includeChildSelections": true,
+                                    "scope": "model",
+                                    "shared": true,
+                                    "type": "atLeast",
+                                    "value": 1
+                                  }
+                                ]
                               }
                             ],
                             "modifiers": [
@@ -3206,17 +3568,33 @@
             "field": "7a1c-1a9b-b6f0-75fe",
             "type": "set",
             "value": 1,
-            "conditions": [
+            "conditionGroups": [
               {
-                "childId": "5f24-e2f7-2017-690f",
-                "childName": "Engine Horde",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "5f24-e2f7-2017-690f",
+                    "childName": "Engine Horde",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "fcc4-9abf-d3e7-e206",
+                    "childName": "Obliterator Cult",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -3907,6 +4285,16 @@
                     "shared": true,
                     "type": "max",
                     "value": 1
+                  },
+                  {
+                    "id": "2c63-d478-62cb-93bc",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "message": "Your army must include at least 1 Chaos Champion with no upgrades.",
+                    "scope": "force",
+                    "shared": true,
+                    "type": "max",
+                    "value": -1
                   }
                 ],
                 "entryLinks": [
@@ -3917,6 +4305,42 @@
                     "import": true,
                     "targetId": "e46a-3580-eb7d-a36b",
                     "type": "selectionEntryGroup"
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "field": "2c63-d478-62cb-93bc",
+                    "type": "increment",
+                    "value": 1,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "fcc4-9abf-d3e7-e206",
+                            "childName": "Obliterator Cult",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "16e2-f582-924c-6c4e",
+                            "childName": "Chaos Champion",
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 2
+                          }
+                        ]
+                      }
+                    ]
                   }
                 ],
                 "selectionEntries": [
@@ -4033,17 +4457,33 @@
                         "field": "33c9-3333-d589-b392",
                         "type": "set",
                         "value": 1,
-                        "conditions": [
+                        "conditionGroups": [
                           {
-                            "childId": "5f24-e2f7-2017-690f",
-                            "childName": "Engine Horde",
-                            "field": "selections",
-                            "includeChildForces": true,
-                            "includeChildSelections": true,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "5f24-e2f7-2017-690f",
+                                "childName": "Engine Horde",
+                                "field": "selections",
+                                "includeChildForces": true,
+                                "includeChildSelections": true,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "fcc4-9abf-d3e7-e206",
+                                "childName": "Obliterator Cult",
+                                "field": "selections",
+                                "includeChildForces": false,
+                                "includeChildSelections": false,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              }
+                            ]
                           }
                         ]
                       }
@@ -10162,6 +10602,17 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "ac4e-a1ec-55ef-add0",
+                    "childName": "[Iron Warriors]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -10240,6 +10691,17 @@
                   {
                     "childId": "205a-c2b1-551c-544c",
                     "childName": "Coils of the Hydra",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ac4e-a1ec-55ef-add0",
+                    "childName": "[Iron Warriors]",
                     "field": "selections",
                     "includeChildForces": false,
                     "includeChildSelections": false,
@@ -11311,6 +11773,34 @@
             "import": true,
             "targetId": "c7db-35a2-6769-0f88",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Force Organization: Troop",
+            "id": "126e-3095-f185-68f9",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Support Squad", "id": "f2d8-4b59-60cb-992f", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "fcc4-9abf-d3e7-e206",
+                    "childName": "Obliterator Cult",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -16279,6 +16769,30 @@
           }
         ],
         "infoLinks": [{"name": "Let the Galaxy Burn", "id": "69bb-d78a-501e-467a", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "ac4e-a1ec-55ef-add0",
+                    "childName": "[Iron Warriors]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Havocs",
@@ -16523,6 +17037,34 @@
             "import": true,
             "targetId": "c7db-35a2-6769-0f88",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Force Organization: Troop",
+            "id": "871c-4626-3e0b-98b0",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Support Squad", "id": "9def-a1d8-7aa3-ca96", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "fcc4-9abf-d3e7-e206",
+                    "childName": "Obliterator Cult",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -20531,6 +21073,32 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Death Guard",
+            "id": "0b04-b03e-b5e3-7b50",
+            "hidden": false,
+            "targetId": "8ac4-bffa-f9d3-b20b",
+            "type": "infoGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "4a82-9372-09ec-daa3",
+                    "childName": "[Death Guard]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -20820,32 +21388,6 @@
         ]
       },
       {
-        "name": "Reaper Chain Cannon",
-        "id": "7d83-2ab8-9e01-97bc",
-        "hidden": false,
-        "import": true,
-        "page": "13",
-        "publicationId": "cd32-7680-79bc-f6c6",
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Reaper Chain Cannon",
-            "id": "d0e0-0a69-2684-f65b",
-            "hidden": false,
-            "typeId": "4425-e2ff-1ce0-83c1",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-              {"name": "A", "$text": "5", "typeId": "0048-3de8-a98b-d7dd"},
-              {"name": "Range", "$text": "14", "typeId": "83a1-168d-3aa3-97f8"},
-              {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
-              {"name": "AP", "$text": "6", "typeId": "1fa3-547b-b56c-c34e"},
-              {"name": "Rules", "$text": "Pinning", "typeId": "ba87-19e9-d692-6e30"}
-            ]
-          }
-        ]
-      },
-      {
         "name": "Volkite Pistol",
         "id": "4cab-9ba5-7965-9c72",
         "collective": true,
@@ -20900,32 +21442,6 @@
         ]
       },
       {
-        "name": "Grav Cannon",
-        "id": "fafc-8f10-8b53-4309",
-        "hidden": false,
-        "import": true,
-        "page": "15",
-        "publicationId": "cd32-7680-79bc-f6c6",
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Grav Cannon",
-            "id": "0d8d-4bf7-86cc-8bfc",
-            "hidden": false,
-            "typeId": "4425-e2ff-1ce0-83c1",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-              {"name": "A", "$text": "3", "typeId": "0048-3de8-a98b-d7dd"},
-              {"name": "Range", "$text": "30", "typeId": "83a1-168d-3aa3-97f8"},
-              {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
-              {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
-              {"name": "Rules", "$text": "Crushing (5+), Haywire (5+)", "typeId": "ba87-19e9-d692-6e30"}
-            ]
-          }
-        ]
-      },
-      {
         "name": "Quad Launcher",
         "id": "a83c-be47-98b5-b106",
         "hidden": false,
@@ -20972,36 +21488,6 @@
               {"name": "Strength", "$text": "+2", "typeId": "a10f-8fce-fc56-cafc"},
               {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
               {"name": "Rules", "$text": "Two-Handed, Unwieldy, Precision Hits", "typeId": "cc29-b1e7-88e5-c90f"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chaos Marine Crew Weapons",
-        "id": "7c57-d087-8ff6-6aba",
-        "defaultAmount": "1",
-        "hidden": false,
-        "import": true,
-        "page": "17",
-        "publicationId": "cd32-7680-79bc-f6c6",
-        "type": "upgrade",
-        "constraints": [
-          {"id": "fad1-ce06-c3cc-3606-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "fad1-ce06-c3cc-3606-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-        ],
-        "profiles": [
-          {
-            "name": "Chaos Marine Crew Weapons",
-            "id": "09b8-d4c4-928c-8a1a",
-            "hidden": false,
-            "typeId": "8fa1-1cd9-5ae1-0e93",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
-              {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
-              {"name": "Strength", "$text": "4", "typeId": "a10f-8fce-fc56-cafc"},
-              {"name": "AP", "$text": "", "typeId": "65af-3e5a-1d24-5a74"},
-              {"name": "Rules", "$text": "", "typeId": "cc29-b1e7-88e5-c90f"}
             ]
           }
         ]
@@ -24615,6 +25101,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "ac4e-a1ec-55ef-add0",
+                        "childName": "[Iron Warriors]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -24631,7 +25127,8 @@
             "type": "selectionEntryGroup"
           },
           {"name": "Alpha Legion Relics", "id": "3146-9630-c14a-33eb", "hidden": false, "import": true, "targetId": "f769-ae85-46f6-5ea3", "type": "selectionEntryGroup"},
-          {"name": "Death Guard Relics", "id": "ae14-adab-bf0d-c530", "hidden": false, "import": true, "targetId": "2b01-3a57-3773-7631", "type": "selectionEntryGroup"}
+          {"name": "Death Guard Relics", "id": "ae14-adab-bf0d-c530", "hidden": false, "import": true, "targetId": "2b01-3a57-3773-7631", "type": "selectionEntryGroup"},
+          {"name": "Iron Warriors Relics", "id": "28b1-2397-ec0f-1170", "hidden": false, "import": true, "targetId": "01b0-0031-b5d4-5672", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -24685,6 +25182,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "ac4e-a1ec-55ef-add0",
+                        "childName": "[Iron Warriors]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -24715,6 +25222,14 @@
             "import": true,
             "targetId": "f1df-4b21-f465-9d26",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Iron Warriors Warlord Traits",
+            "id": "f50e-fe82-5958-75a3",
+            "hidden": false,
+            "import": true,
+            "targetId": "b5e1-3cf2-a822-d23c",
+            "type": "selectionEntryGroup"
           }
         ]
       },
@@ -24732,7 +25247,15 @@
             "targetId": "a800-4573-cad7-83be",
             "type": "selectionEntryGroup"
           },
-          {"name": "Alpha Legion Wargear", "id": "28a7-cf55-6d7d-4859", "hidden": false, "import": true, "targetId": "0f1b-7039-974e-770a", "type": "selectionEntryGroup"}
+          {"name": "Alpha Legion Wargear", "id": "28a7-cf55-6d7d-4859", "hidden": false, "import": true, "targetId": "0f1b-7039-974e-770a", "type": "selectionEntryGroup"},
+          {
+            "name": "Iron Warriors Wargear",
+            "id": "3441-1f76-7b45-5ff2",
+            "hidden": false,
+            "import": true,
+            "targetId": "00ef-8219-f53f-f5e2",
+            "type": "selectionEntryGroup"
+          }
         ]
       },
       {
@@ -24873,6 +25396,122 @@
                         "shared": true,
                         "type": "atLeast",
                         "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Iron Warriors Wargear",
+            "id": "17d9-1bac-1dc4-41b7",
+            "hidden": false,
+            "import": true,
+            "targetId": "714e-7478-cb68-8474",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {
+                    "affects": "8c5b-c1b1-f3f1-a6d2",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "ba4d-218f-3817-c775",
+                            "childName": "Close Combat Weapons",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "39dc-8322-a5f9-39b1",
+                            "childName": "Chosen",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "affects": "af00-058f-ea9c-dfae",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "a2db-fed9-5b35-024f",
+                        "childName": "Legionnaire Squad",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "affects": "89fa-da57-5f87-d582",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "16e2-f582-924c-6c4e",
+                                "childName": "Chaos Champion",
+                                "field": "selections",
+                                "includeChildSelections": false,
+                                "scope": "unit",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              },
+                              {
+                                "childId": "3e5b-c056-7d36-01f9",
+                                "childName": "Chaos Lord",
+                                "field": "selections",
+                                "includeChildSelections": false,
+                                "scope": "unit",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ],
+                        "conditions": [
+                          {
+                            "childId": "2607-4972-6fde-3757",
+                            "childName": "Power Maul",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
                       }
                     ]
                   }
