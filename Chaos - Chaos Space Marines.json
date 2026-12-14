@@ -3259,7 +3259,71 @@
               },
               {"name": "Frag Grenades", "id": "408c-4e5d-b16b-6fc3", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
               {"name": "Krak Grenades", "id": "00f9-15cf-f366-4971", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
-              {"name": "Bolt Pistol", "id": "d44d-ba67-9f4d-093c", "hidden": false, "import": true, "targetId": "a683-0162-f877-d6a8", "type": "selectionEntryGroup"},
+              {
+                "name": "Bolt Pistol",
+                "id": "d44d-ba67-9f4d-093c",
+                "hidden": false,
+                "import": true,
+                "targetId": "a683-0162-f877-d6a8",
+                "type": "selectionEntryGroup",
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "9f6c-e471-6515-2787",
+                            "childName": "Noxious Blightbringer",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "6d72-552d-ed6a-534c",
+                            "childName": "Foul Blightspawn",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ce71-6826-2a66-a5c3",
+                            "childName": "Biologus Putrifier",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "c483-fdb2-dd85-f757",
+                            "childName": "Tallyman",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "modifiers": [
+                      {"field": "c941-08f1-1f21-412b-max", "type": "set", "value": 0},
+                      {"field": "hidden", "type": "set", "value": true},
+                      {"field": "c941-08f1-1f21-412b-min", "type": "set", "value": 0}
+                    ]
+                  }
+                ]
+              },
               {"name": "Mobility", "id": "de0b-7018-6ecd-112d", "hidden": false, "import": true, "targetId": "3619-2523-ce26-47d8", "type": "selectionEntryGroup"},
               {"name": "Mark of Chaos", "id": "6d22-a20f-21c2-9dd2", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
               {
@@ -3456,6 +3520,73 @@
                           }
                         ]
                       }
+                    ]
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "9f6c-e471-6515-2787",
+                            "childName": "Noxious Blightbringer",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "f607-4b8a-4c9f-ff7a",
+                            "childName": "Plague Surgeon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "6d72-552d-ed6a-534c",
+                            "childName": "Foul Blightspawn",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ce71-6826-2a66-a5c3",
+                            "childName": "Biologus Putrifier",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          },
+                          {
+                            "childId": "c483-fdb2-dd85-f757",
+                            "childName": "Tallyman",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "modifiers": [
+                      {"field": "ff63-d424-4e5a-fc24-min", "type": "set", "value": 0},
+                      {"field": "hidden", "type": "set", "value": true},
+                      {"field": "ff63-d424-4e5a-fc24-max", "type": "set", "value": 0}
                     ]
                   }
                 ],
@@ -24696,57 +24827,52 @@
             "import": true,
             "targetId": "00ee-34b2-c5ed-fa95",
             "type": "selectionEntryGroup",
-            "modifierGroups": [
+            "modifiers": [
               {
-                "type": "and",
-                "modifiers": [
+                "affects": "5c75-0da8-24fb-a28f",
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
                   {
-                    "affects": "5c75-0da8-24fb-a28f",
-                    "field": "hidden",
-                    "type": "set",
-                    "value": false,
+                    "type": "and",
                     "conditionGroups": [
                       {
-                        "type": "and",
-                        "conditionGroups": [
-                          {
-                            "type": "or",
-                            "conditions": [
-                              {
-                                "childId": "16e2-f582-924c-6c4e",
-                                "childName": "Chaos Champion",
-                                "field": "selections",
-                                "includeChildSelections": false,
-                                "scope": "unit",
-                                "shared": true,
-                                "type": "instanceOf",
-                                "value": 1
-                              },
-                              {
-                                "childId": "3e5b-c056-7d36-01f9",
-                                "childName": "Chaos Lord",
-                                "field": "selections",
-                                "includeChildSelections": false,
-                                "scope": "unit",
-                                "shared": true,
-                                "type": "instanceOf",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ],
+                        "type": "or",
                         "conditions": [
                           {
-                            "childId": "a7ed-640e-8d57-4f6f",
-                            "childName": "Power Lance",
+                            "childId": "16e2-f582-924c-6c4e",
+                            "childName": "Chaos Champion",
                             "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "model",
+                            "includeChildSelections": false,
+                            "scope": "unit",
                             "shared": true,
-                            "type": "atLeast",
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3e5b-c056-7d36-01f9",
+                            "childName": "Chaos Lord",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "type": "instanceOf",
                             "value": 1
                           }
                         ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "a7ed-640e-8d57-4f6f",
+                        "childName": "Power Lance",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
                       }
                     ]
                   }

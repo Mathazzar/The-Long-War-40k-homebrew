@@ -7170,7 +7170,19 @@
             "hidden": false,
             "import": true,
             "type": "upgrade",
-            "constraints": [{"id": "013a-d3db-91cd-5eb3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "constraints": [
+              {"id": "013a-d3db-91cd-5eb3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+              {
+                "id": "9941-23f3-2bc9-ebc6",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              }
+            ],
             "infoLinks": [
               {
                 "name": "Blight Grenades",
@@ -7232,6 +7244,23 @@
                     "scope": "model",
                     "shared": true,
                     "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "9941-23f3-2bc9-ebc6",
+                "type": "set",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "ce71-6826-2a66-a5c3",
+                    "childName": "Biologus Putrifier",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model",
+                    "shared": true,
+                    "type": "atLeast",
                     "value": 1
                   }
                 ]
@@ -7486,16 +7515,6 @@
             "type": "upgrade",
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
             "entryLinks": [
-              {
-                "name": "Blight Grenades",
-                "id": "cf2b-09de-f88c-5443",
-                "defaultAmount": "1",
-                "hidden": false,
-                "import": true,
-                "targetId": "542c-5fae-6ab6-c828",
-                "type": "selectionEntry",
-                "constraints": [{"id": "7820-b23b-bb03-895b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
-              },
               {
                 "name": "Injector Pistol",
                 "id": "1ceb-ec43-8f85-1a9b",
