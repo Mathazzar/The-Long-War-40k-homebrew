@@ -7,7 +7,7 @@
     "gameSystemRevision": 24,
     "library": true,
     "publicationId": "b59f-05db-8922-434a",
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Chaos - shared rules", "id": "2f0d-447c-d8a1-99cf", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
     "categoryEntries": [
@@ -2815,6 +2815,29 @@
           },
           {"name": "Nostromo Nobility", "id": "5b64-8990-f9a6-18bf", "hidden": false, "import": true, "targetId": "bd60-f2a4-6de0-9e08", "type": "selectionEntry"}
         ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "6308-215c-b611-3886",
+                "childName": "[Night Lords]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"affects": "entries.8cbd-930e-704b-b337", "field": "hidden", "scope": "unit", "type": "set", "value": true},
+              {"affects": "entries.d7c9-bd72-2650-52d3", "field": "hidden", "scope": "unit", "type": "set", "value": true},
+              {"affects": "entries.a70f-07f4-5c21-cc20", "field": "hidden", "scope": "unit", "type": "set", "value": true},
+              {"affects": "entries.7e6c-73ce-f18e-2f52", "field": "hidden", "scope": "unit", "type": "set", "value": true}
+            ]
+          }
+        ],
         "modifiers": [
           {
             "field": "hidden",
@@ -3388,6 +3411,29 @@
         "comment": "model",
         "flatten": true,
         "hidden": false,
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "6308-215c-b611-3886",
+                "childName": "[Night Lords]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"affects": "entries.8cbd-930e-704b-b337", "field": "hidden", "scope": "model", "type": "set", "value": true},
+              {"affects": "entries.d7c9-bd72-2650-52d3", "field": "hidden", "scope": "model", "type": "set", "value": true},
+              {"affects": "entries.a70f-07f4-5c21-cc20", "field": "hidden", "scope": "model", "type": "set", "value": true},
+              {"affects": "entries.7e6c-73ce-f18e-2f52", "field": "hidden", "scope": "model", "type": "set", "value": true}
+            ]
+          }
+        ],
         "modifiers": [
           {
             "field": "hidden",

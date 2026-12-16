@@ -1,0 +1,1990 @@
+{
+  "catalogue": {
+    "name": "Chaos - Space Marines - Thousand Sons",
+    "id": "f12e-b916-9757-1289",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-a003-176c-de1f-4eba",
+    "gameSystemRevision": 24,
+    "library": true,
+    "publicationId": "bf76-c21f-a093-2961",
+    "revision": 1,
+    "type": "catalogue",
+    "catalogueLinks": [{"name": "Chaos - shared rules", "id": "038b-d81b-d2cc-ce11", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
+    "categoryEntries": [
+      {"name": "[Thousand Sons]", "id": "dc2f-fa44-6c70-a51e", "hidden": false},
+      {"name": "Sorcerer Coven", "id": "f8ab-0544-96b3-93f0", "hidden": false},
+      {"name": "Guard of the Crimson King", "id": "0481-d8fb-9046-d7e0", "hidden": false},
+      {"name": "Changekin of Tzeentch", "id": "fe0e-a7b4-d559-46e2", "hidden": false},
+      {"name": "Ahriman", "id": "b2bf-2a25-06e2-b9ad", "hidden": false},
+      {"name": "Magnus the Red, Daemon Primarch of the Thousand Sons", "id": "55cc-7c99-232a-0d85", "hidden": false},
+      {
+        "name": "TZ",
+        "id": "215e-f384-92fb-cd3e",
+        "comment": "todo: going insane trying to get comparisons in condition groups to work, and even more insane with categories not doing anything when attatched to a force/roster when querying from roster scope",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "f719-80c5-4dce-365e",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "message": "All of your units must have the Mark of Tzeentch or Tzeentch Keyword.{difference}",
+            "scope": "roster",
+            "shared": true,
+            "type": "min",
+            "value": 0
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "f719-80c5-4dce-365e",
+            "type": "increment",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "1824-940f-6956-8c75",
+                "childName": "Thousand Sons",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ],
+            "repeats": [
+              {
+                "childId": "unit",
+                "childName": "unit",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "roster",
+                "shared": true,
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "publications": [{"name": "Long War - Codex Supplement Thousand Sons", "id": "bf76-c21f-a093-2961", "hidden": false, "publisher": "5.0"}],
+    "selectionEntries": [
+      {
+        "name": "Ahriman",
+        "id": "cd33-981f-c133-d6ad",
+        "hidden": false,
+        "import": true,
+        "page": "16",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "HQ", "id": "e425-3a56-3bc4-cb0c", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
+          {"name": "Infantry", "id": "1565-0c6f-55a4-fdec", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Faction: Chaos Space Marines", "id": "cb51-0ddd-0231-134d", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "7bcd-2ea0-beae-c872", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Thousand Sons]", "id": "76a6-049d-9b55-8e8e", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Psyker", "id": "7f8a-8149-5087-a75a", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "M31", "id": "0c34-9686-bbf8-3bc6", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Tzeentch", "id": "97bf-58c3-2ca2-efb3", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "Unique", "id": "c4c2-3255-3a72-819a", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
+          {"name": "Ahriman", "id": "e713-8435-4b27-4cc3", "hidden": false, "primary": false, "targetId": "b2bf-2a25-06e2-b9ad"},
+          {"name": "Character", "id": "e749-090e-47bd-e247", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 140}],
+        "entryLinks": [
+          {
+            "name": "Arcana Psychic Discipline",
+            "id": "2893-543f-d0f8-875f",
+            "hidden": false,
+            "import": true,
+            "targetId": "c3b9-71c1-62c9-0058",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Thousand Sons Wargear",
+            "id": "1b69-21c7-c436-417b",
+            "hidden": false,
+            "import": true,
+            "targetId": "4204-ac16-8a7e-f610",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "188c-8f8b-e4ac-69a1", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Psychic Powers",
+            "id": "7aaa-c975-2fc2-adc5",
+            "hidden": false,
+            "import": true,
+            "targetId": "b112-82f8-c4f4-5ade",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {
+                "id": "12cd-15d7-b463-2d5b-min",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 5
+              },
+              {
+                "id": "12cd-15d7-b463-2d5b-max",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "cb4e-a20a-ef17-5368", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "bf6b-7727-c7e7-b173", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "c606-c597-372f-8c07", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "92a9-74a8-50ff-11ad", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0}
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Allegiance: Thousand Sons", "id": "ff38-8d6e-8315-952c", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "6dd4-7346-039b-818f", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Psyker (x)", "id": "1737-8683-2439-a8d6", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
+          {"name": "Deny the Witch", "id": "de62-1b0b-cba9-a337", "hidden": false, "targetId": "8c5a-f37c-9230-be38", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Knowledge Seeker",
+            "id": "399b-dd3d-6755-970e",
+            "description": "This unit knows all of the Psychic Powers from the Lore of Tzeentch in Codex Chaos Space Marines.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Ahriman",
+            "id": "37bf-4706-1e41-1882",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "d82c-9d58-3693-2f57-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "d82c-9d58-3693-2f57-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Power Armour",
+                "id": "acec-5b47-8ccf-8f66",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8eb8-a457-ad6c-9266",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "0fb3-07f0-bb20-e22f-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0fb3-07f0-bb20-e22f-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Frag Grenades", "id": "7518-2d75-3634-1109", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
+              {"name": "Krak Grenades", "id": "a2bc-c21a-38fb-0818", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
+              {
+                "name": "Scroll of Power",
+                "id": "c8fe-2a7b-20e9-6c41",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "188c-8f8b-e4ac-69a1",
+                "type": "selectionEntry",
+                "constraints": [{"id": "b6e0-8c68-a244-28d2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              },
+              {
+                "name": "Chaos Sigil",
+                "id": "ecb1-ea97-e8cc-d139",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "3ef1-4a3f-8b3b-a400",
+                "type": "selectionEntry",
+                "constraints": [{"id": "e302-045a-3a77-512d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              },
+              {
+                "name": "Inferno Bolt Pistol",
+                "id": "3bf8-0e15-8835-fdb3",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "bfc9-5c49-9ec8-ac43",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a641-3fc5-c98b-2549-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "a641-3fc5-c98b-2549-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Ahriman",
+                "id": "c64f-3470-72e8-fc91",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "6", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "5", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "4", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "5", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "10", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "3", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Black Staff of Ahriman",
+                "id": "e8d3-ba75-2d36-8fe2",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "30b2-2193-a612-8541-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "30b2-2193-a612-8541-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "The Black Staff of Ahriman",
+                    "id": "93c7-4862-c623-0b19",
+                    "hidden": false,
+                    "typeId": "8fa1-1cd9-5ae1-0e93",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                      {"name": "Strength", "$text": "+1", "typeId": "a10f-8fce-fc56-cafc"},
+                      {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
+                      {"name": "Rules", "$text": "Master-Crafted, Arcing (5+), Force", "typeId": "cc29-b1e7-88e5-c90f"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Rubric of Ahriman",
+            "id": "0c34-37ab-5500-35f2",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "4a91-d6ab-cab3-f8a0-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4a91-d6ab-cab3-f8a0-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "rules": [
+              {
+                "name": "Rubric of Ahriman",
+                "id": "bbb9-1822-9479-59ad",
+                "description": "Friendly Thousand Sons Automata units within 12” may ignore the restrictions on Shooting and Charging the closest enemy unit.",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+        "id": "ff23-3f59-f93b-f366",
+        "hidden": false,
+        "import": true,
+        "page": "17",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "HQ", "id": "a0e7-6f1f-b656-ed00", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
+          {"name": "Primarch", "id": "7c09-ec6a-3aaa-1f48", "hidden": false, "primary": false, "targetId": "256a-69fd-5b7a-de80"},
+          {"name": "Faction: Chaos Space Marines", "id": "1a6a-74c5-eeb3-19cd", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "5595-b06e-ba1e-f48f", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "Character", "id": "2a38-10c4-8437-d242", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"},
+          {"name": "[Thousand Sons]", "id": "bbc6-9984-b214-3718", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Daemon", "id": "1ba0-f70e-0275-ee7d", "hidden": false, "primary": false, "targetId": "0ce8-e702-158f-a98d"},
+          {"name": "Daemon Prince", "id": "66ce-e84f-9ea0-e8e4", "hidden": false, "primary": false, "targetId": "2f32-89f4-934a-3e5f"},
+          {"name": "Psyker", "id": "2047-618a-3b36-aec7", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Tzeentch", "id": "d570-65b3-db81-ef09", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M31", "id": "ed83-d3a1-c270-6a46", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Unique", "id": "1e03-f2fe-201e-fe45", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
+          {
+            "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+            "id": "b0be-57bf-db8d-7d2e",
+            "hidden": false,
+            "primary": false,
+            "targetId": "55cc-7c99-232a-0d85"
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 340}],
+        "entryLinks": [
+          {
+            "name": "Thousand Sons Wargear",
+            "id": "8cff-f8d6-a464-545c",
+            "hidden": false,
+            "import": true,
+            "targetId": "4204-ac16-8a7e-f610",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Arcana Psychic Discipline",
+            "id": "785a-7491-b368-f684",
+            "hidden": false,
+            "import": true,
+            "targetId": "c3b9-71c1-62c9-0058",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Psychic Powers",
+            "id": "acb5-ac56-83b8-fd44",
+            "hidden": true,
+            "import": true,
+            "targetId": "b112-82f8-c4f4-5ade",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {
+                "id": "5fb3-a3e6-0a77-673c-min",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "5fb3-a3e6-0a77-673c-max",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 0
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "cb4e-a20a-ef17-5368", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "bf6b-7727-c7e7-b173", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "c606-c597-372f-8c07", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "92a9-74a8-50ff-11ad", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"field": "5fb3-a3e6-0a77-673c-min", "type": "set", "value": 5},
+                  {"field": "5fb3-a3e6-0a77-673c-max", "type": "set", "value": 5}
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Let the Galaxy Burn", "id": "154c-43a0-4b38-e204", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Psyker (x)", "id": "3fbf-3e9f-65c0-1866", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
+          {"name": "Daemon", "id": "0313-0c36-ebf5-9ae8", "hidden": false, "targetId": "be8b-3155-d9be-22da", "type": "rule"},
+          {"name": "Allegiance: Thousand Sons", "id": "1805-39ae-0e6e-f8c2", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Bulky (x)", "id": "a4d6-331d-e47c-dcd9", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
+          {"name": "Relentless", "id": "4d21-3575-0b8b-02d9", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Regeneration", "id": "1077-5190-2052-4eb1", "hidden": false, "targetId": "a674-ec4a-7fd9-dae6", "type": "rule"},
+          {"name": "Move through Cover", "id": "ee63-9e9e-1390-6db7", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"},
+          {"name": "Battle Hardened", "id": "f022-10d8-6598-60b3", "hidden": false, "targetId": "7b47-5df7-aa9c-4f63", "type": "rule"},
+          {"name": "Stubborn", "id": "6a35-a833-e8ab-453b", "hidden": false, "targetId": "92a5-e1cd-daac-bd41", "type": "rule"},
+          {"name": "Firing Protocols (x)", "id": "e346-c407-37e1-9963", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+          {"name": "Hammer of Wrath (x)", "id": "9196-cff3-913f-cb8a", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+          {"name": "Deep Strike", "id": "758d-6dba-2347-b3d9", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
+          {"name": "Fly", "id": "e0d5-daeb-4d4f-09bd", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Firestorm of Tzeentch",
+            "id": "f2a8-3318-24ed-3a90",
+            "description": "Each time a Psychic Test is passed by this unit, all enemy units within 12” take D6, Strength 5, AP4 Automatic hits.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Primarch of the XV",
+            "id": "fb19-f32a-27b7-6d51",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "44dd-ed2f-daca-0d9e-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "44dd-ed2f-daca-0d9e-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "rules": [
+              {
+                "name": "Primarch of the XV",
+                "id": "09d2-58bc-8ca9-c91d",
+                "description": "Friendly Thousand Sons units that can draw visibility to this unit may use this units Leadership (LD) characteristic. While This unit is alive and, on the Battlefield, all Thousand Sons units may re-roll failed Psychic Tests.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+            "id": "6be0-3b6f-1376-9521",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "f290-3b46-ed54-f030-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "f290-3b46-ed54-f030-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedInfoGroups": [
+      {
+        "name": "Thousand Sons",
+        "id": "16e0-3acc-f8e7-d302",
+        "hidden": false,
+        "rules": [
+          {
+            "name": "Servants of Fate",
+            "id": "3906-2834-d7d8-0ac1",
+            "description": "• All of your units must have the Mark of Tzeentch or Tzeentch Keyword. (This is included in all Thousand Sons exclusive units’ profiles)\n• You may only include allied units that have the Tzeentch Keyword.\n• All units in your army with the Character special rule must have the Psyker (x) special rule.\n• Chaos Lords in your army may not purchase the Master of Possessions or Lord Discordant upgrades.\n•  Chaos Champions in your army may not purchase the Dark Apostle, Master of Executions or Warp Smith upgrades.",
+            "hidden": false,
+            "page": "3",
+            "publicationId": "bf76-c21f-a093-2961"
+          },
+          {
+            "name": "Brotherhood of Sorcerers",
+            "id": "d316-22ee-ce4d-b063",
+            "description": "Thousand Sons units gain the following benefits:\n• The first time a Thousand Sons unit successfully casts a Psychic Power in the Shooting Phase; it gains +1 to any Invulnerable saves it has until the start of its next Shooting Phase (to a max of 3+).\n• Thousand Sons units gain +6” to the range of all Psychic Powers they know. (This is included by default in the Psychic Powers present in this Supplement.)",
+            "hidden": false,
+            "page": "3",
+            "publicationId": "bf76-c21f-a093-2961"
+          }
+        ]
+      }
+    ],
+    "sharedProfiles": [
+      {
+        "name": "Force Kopesh",
+        "id": "8c0f-22af-c90f-5971",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "typeId": "8fa1-1cd9-5ae1-0e93",
+        "typeName": "Melee Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+          {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+          {"name": "Strength", "$text": "User", "typeId": "a10f-8fce-fc56-cafc"},
+          {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
+          {"name": "Rules", "$text": "Force", "typeId": "cc29-b1e7-88e5-c90f"}
+        ]
+      },
+      {
+        "name": "Inferno Bolt Pistol",
+        "id": "f3be-ddff-c946-55cb",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "Inferno Shells", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      },
+      {
+        "name": "Inferno Boltgun",
+        "id": "7c25-8566-e0a7-bfc1",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Rapid Fire", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "Inferno Shells", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      }
+    ],
+    "sharedRules": [
+      {
+        "name": "All is Dust",
+        "id": "48f8-0005-be16-18f0",
+        "description": "A unit with this special rule ignores the restrictions on Automata unit having to Shoot and Charge at the closest enemy units so long as the Aspiring Sorcerer model in the unit is alive or a Thousand Sons unit with the Character special rule is attached. In addition, the unit may only cast Psychic Powers and make attacks with Psychic Weapons while the Aspiring Sorcerer model in the unit is alive. The Psychic Weapons are always considered to be equipped by the Aspiring Sorcerer model only and all measurements and visibility are drawn from the Aspiring Sorcerer model. If the Aspiring Sorcerer model in the unit is slain, the unit can no longer cast Psychic Powers and is no longer considered a Psyker with the Psychic (x) special rule. Infantry type units may join units with this special rule even if they do not have the Automata type. The Automata unit does not have the Firing Protocol (x) special rule normally provided to the Automata type.",
+        "hidden": false,
+        "page": "4",
+        "publicationId": "bf76-c21f-a093-2961"
+      },
+      {"name": "Allegiance: Thousand Sons", "id": "ca4b-9996-9194-87b8", "hidden": false, "page": "3", "publicationId": "bf76-c21f-a093-2961"},
+      {
+        "name": "Inferno Shells",
+        "id": "f564-f852-1fd8-373a",
+        "description": "A unit equipped with a weapon that has this special rule, may perform a Psychic Test in your Shooting Phase instead of Casting a Psychic Power. If the Test is failed, nothing happens. If the Test is passed, all weapons the unit are equipped with that have this special rule are treated as AP3 until the start of your next Shooting Phase.",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961"
+      },
+      {
+        "name": "Soulburn",
+        "id": "049e-19eb-e02c-e281",
+        "description": "A unit equipped with a weapon that has this special rule, may perform a Psychic Test in your Shooting Phase instead of Casting a Psychic Power. If the Test is failed, nothing happens. If the Test is passed, all weapons the unit are equipped with that have this special rule gain the Shred special rule until the start of your next Shooting Phase.",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961"
+      }
+    ],
+    "sharedSelectionEntries": [
+      {
+        "name": "Thousand Sons",
+        "id": "1824-940f-6956-8c75",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Thousand Sons", "id": "9af3-e5c6-8b3d-569f", "hidden": false, "targetId": "16e0-3acc-f8e7-d302", "type": "infoGroup"}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "modifiers": [
+              {"field": "category", "scope": "force", "type": "add", "value": "dc2f-fa44-6c70-a51e"},
+              {"affects": "entries.dc2f-fa44-6c70-a51e", "field": "add-info", "scope": "force", "type": "add", "value": "16e0-3acc-f8e7-d302"},
+              {"field": "category", "scope": "roster", "type": "add", "value": "b73b-d185-5635-38fe"},
+              {"affects": "entries.forces.recursive.b73b-d185-5635-38fe", "field": "category", "scope": "roster", "type": "add", "value": "215e-f384-92fb-cd3e"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scroll of Magic",
+        "id": "f154-a875-22cb-ecfb",
+        "hidden": false,
+        "import": true,
+        "page": "4",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "constraints": [{"id": "de1c-0ce6-8166-937c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "entryLinks": [
+          {
+            "name": "Psychic Powers",
+            "id": "df98-170b-2639-33fc",
+            "hidden": false,
+            "import": true,
+            "targetId": "b112-82f8-c4f4-5ade",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {
+                "id": "9e0c-2be3-3b65-1e97",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "5996-7130-46c6-d3d3", "field": "hidden", "type": "set", "value": false},
+                  {"affects": "c977-11c3-c927-eb49", "field": "hidden", "type": "set", "value": false},
+                  {"affects": "a017-cb3a-2f8a-a6a2", "field": "hidden", "type": "set", "value": false}
+                ]
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Scroll of Magic",
+            "id": "1ca2-a6be-558c-1721",
+            "description": "When this wargear is purchased, the model may immediately purchase 1 Psychic Power or Psychic Weapon from the Lore Tzeentch, Lore of Nurgle or Lore of Slaanesh. The purchased Psychic Power or Psychic Weapon can only be used once per game.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Scroll of Power",
+        "id": "188c-8f8b-e4ac-69a1",
+        "hidden": false,
+        "import": true,
+        "page": "4",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "constraints": [{"id": "c5e8-cc92-94f2-f047", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "rules": [
+          {
+            "name": "Scroll of Power",
+            "id": "6a3d-d457-fdf6-3ad9",
+            "description": "Once per game, a model equipped with this wargear can use this equipment when declaring that it will cast a Psychic Power in the Shooting Phase. The unit can roll an additional D6 for its Psychic test and discard 1 for determining if the test was successfully cast.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Scroll of Dispel",
+        "id": "25e4-7484-507c-60b3",
+        "hidden": false,
+        "import": true,
+        "page": "4",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "constraints": [{"id": "6d5f-0931-5bfe-9e38", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "rules": [
+          {
+            "name": "Scroll of Dispel",
+            "id": "989e-579b-053a-5dd9",
+            "description": "Once per game, when an enemy unit within 24” attempts to make a Psychic test, the unit attempting the test automatically fails and counts as having rolled a Perils of the Warp instead.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Disc of Tzeentch",
+        "id": "df2d-156f-1abc-4943",
+        "hidden": false,
+        "import": true,
+        "page": "4",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "constraints": [{"id": "c2dd-f88a-b696-7401", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [{"affects": "entries.recursive.profiles.Unit", "field": "e165-c63b-1720-081f", "scope": "unit", "type": "set", "value": "12"}],
+        "rules": [
+          {
+            "name": "Disc of Tzeentch",
+            "id": "40c5-2939-d79f-80e2",
+            "description": "A model equipped with this wargear increases its Movement (M) characteristic to 12” and gains the Fly, Hammer of Wrath (1), Relentless, and Deep Strike special rules.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Helfyre Missiles",
+        "id": "6e73-975e-9857-6416",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Helfyre Missiles",
+            "id": "512c-5f37-4552-ae8d",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "4", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "7", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Linked", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Force Kopesh",
+        "id": "58d9-e029-67a6-370a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Force Kopesh", "id": "c5dd-bddc-4e1d-245c", "hidden": false, "targetId": "8c0f-22af-c90f-5971", "type": "profile"}]
+      },
+      {
+        "name": "Inferno Bolt Pistol",
+        "id": "bfc9-5c49-9ec8-ac43",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Inferno Bolt Pistol", "id": "2fd9-8f1b-7bea-6209", "hidden": false, "targetId": "f3be-ddff-c946-55cb", "type": "profile"}]
+      },
+      {
+        "name": "Inferno Boltgun",
+        "id": "c85b-c317-bf5e-f733",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Inferno Boltgun", "id": "3ae7-02ab-5de4-231a", "hidden": false, "targetId": "7c25-8566-e0a7-bfc1", "type": "profile"}]
+      },
+      {
+        "name": "Warpflame Pistol",
+        "id": "88e0-2126-6358-9acc",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Warpflame Pistol",
+            "id": "dbc5-2c67-2b24-2875",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "8", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "3", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Spray, Soulburn", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Warpflamer",
+        "id": "e594-5c24-a184-a653",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Warpflamer",
+            "id": "9c35-d8bf-8410-befb",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "6", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Spray, Soulburn", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Heavy Warpflamer",
+        "id": "d27a-c921-5334-bc50",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Heavy Warpflamer",
+            "id": "02a5-d473-a67d-a29f",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Spray, Soulburn", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inferno Combi-Bolter",
+        "id": "3140-10b5-50ea-f5bc",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Inferno Combi-Bolter",
+            "id": "75ad-1c2a-ba89-368b",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Rapid Fire", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Inferno Shells, Linked", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inferno Heavy Bolter",
+        "id": "bc56-c265-ea3d-22b1",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Inferno Heavy Bolter",
+            "id": "ecc6-111d-2f9c-5c13",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "3", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "36", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Inferno Shells, Pinning", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Inferno Linked Heavy Bolter",
+        "id": "65c8-8845-d178-a45d",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Inferno Linked Heavy Bolter",
+            "id": "dfea-8a7c-8fc3-a19f",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "3", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "36", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Inferno Shells, Linked, Pinning", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Soulreaper Cannon",
+        "id": "af2e-a03b-d864-f209",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Soulreaper Cannon",
+            "id": "8d07-6917-0170-627b",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "6", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "3", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "6", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Inferno Shells, Pinning", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Arcana Psychic Discipline",
+        "id": "c3b9-71c1-62c9-0058",
+        "collapsible": true,
+        "defaultSelectionEntryId": "none",
+        "hidden": false,
+        "page": "6",
+        "publicationId": "bf76-c21f-a093-2961",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "dc2f-fa44-6c70-a51e",
+                    "childName": "[Thousand Sons]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "bf2b-7ae1-7518-e819",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Telekinetic Throw (Psychic Weapon)",
+            "id": "56da-0dfd-e1c1-1bc9",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "3f6f-9642-cfc8-236c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "profiles": [
+              {
+                "name": "Telekinetic Throw",
+                "id": "dd0b-9a64-0e6a-735e",
+                "hidden": false,
+                "typeId": "4425-e2ff-1ce0-83c1",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+                  {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+                  {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+                  {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
+                  {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+                  {"name": "Rules", "$text": "Crushing (5+), Indirect Fire, Psychic Weapon", "typeId": "ba87-19e9-d692-6e30"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Divine Shot (Psychic Power)",
+            "id": "946e-a4ce-0f42-607d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "64be-281e-d025-cd63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 25}],
+            "rules": [
+              {
+                "name": "Divine Shot",
+                "id": "52a9-0e4c-9fe2-1020",
+                "description": "When this power is successfully cast, the Psyker and any attached unit gain the Precision Hits special rule on all Shooting Weapons they are equipped with until the start of your next Shooting Phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Hallucination (Psychic Power)",
+            "id": "04eb-1728-6416-1c9d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "031d-b51a-3aa3-63e3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
+            "rules": [
+              {
+                "name": "Hallucination",
+                "id": "08e2-218c-326d-95b1",
+                "description": "When this power is successfully cast, select a single enemy unit within 12” of the Psyker. The target unit immediately Panics and performs a Fall Back Move. If the unit is still on the battlefield at the start of your next Shooting Phase, the target unit automatically rallies. The target of this Psychic Power cannot flee off the board and if their movement would take them off the board, they instead stop 1” away from the battlefield edge and rally.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Levitation (Psychic Power)",
+            "id": "e6c4-9387-c0d7-592c",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "95a3-66f8-4cb9-d2ed", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}],
+            "rules": [
+              {
+                "name": "Levitation",
+                "id": "ac64-cd52-02e8-c1c2",
+                "description": "When this power is successfully cast, the Psyker and any attached unit gain the Fly special rule until the start of your next Shooting Phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Temporal Manipulation (Psychic Power)",
+            "id": "8d7f-cc37-891a-d6d8",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "419a-f2ba-6ad2-6e86", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "rules": [
+              {
+                "name": "Temporal Manipulation",
+                "id": "c100-53b9-038d-dce3",
+                "description": "When this power is successfully cast, all enemy units within 3” of the Psyker and any attached unit suffer -1 to their Initiative (I) characteristic until the start of your next Shooting Phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Twist of Fate (Psychic Power)",
+            "id": "b1fb-fbc2-ee57-fedc",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "f0ad-c5e5-a26d-7bdf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+            "rules": [
+              {
+                "name": "Twist of Fate",
+                "id": "d100-1918-4bae-b832",
+                "description": "When this power is successfully cast, target 1 enemy unit within 18” of the Psyker. The target unit must re-roll all successful Save rolls (Armor, Cover, Invulnerable) until the start of your next Shooting Phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Tainted battlefield (Psychic Power)",
+            "id": "1484-b357-77f8-545d",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "96ff-176b-989b-9881", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "rules": [
+              {
+                "name": "Tainted battlefield",
+                "id": "9028-9062-ae00-b66f",
+                "description": "When this power is successfully cast, all enemy units within 12” of the Psyker and any attached unit treat all terrain, including open terrain as Difficult Terrain and Dangerous Terrain.",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thousand Sons Rites of War",
+        "id": "0555-bff3-3590-ba9c",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Changekin of Tzeentch",
+            "id": "7db2-ae74-4b03-3d75",
+            "comment": "todo: No units listed from other codices in reference",
+            "hidden": false,
+            "import": true,
+            "page": "13",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "categoryLinks": [{"name": "Changekin of Tzeentch", "id": "bffa-224a-d67a-97d3", "hidden": false, "primary": false, "targetId": "fe0e-a7b4-d559-46e2"}],
+            "modifiers": [
+              {"field": "category", "scope": "force", "type": "add", "value": "fe0e-a7b4-d559-46e2"},
+              {
+                "field": "error",
+                "type": "add",
+                "value": "Your army must include at least 1 unit with the Daemon special rule.",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "7db2-ae74-4b03-3d75",
+                        "childName": "Changekin of Tzeentch",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0ce8-e702-158f-a98d",
+                        "childName": "Daemon",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Sorcerer Coven",
+            "id": "dbc7-22c8-112f-ba35",
+            "hidden": false,
+            "import": true,
+            "page": "11",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "f8ab-0544-96b3-93f0"}]
+          },
+          {
+            "name": "Guard of the Crimson King",
+            "id": "e48e-57e2-8d56-0a67",
+            "hidden": false,
+            "import": true,
+            "page": "12",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "0481-d8fb-9046-d7e0"}]
+          }
+        ]
+      },
+      {
+        "name": "Thousand Sons Warlord Traits",
+        "id": "2512-00cf-4efe-f917",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Undying Form",
+            "id": "fa6e-644c-4ba5-8515",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Undying Form",
+                "id": "2d12-9867-7135-f1ab",
+                "description": "A Warlord with this trait gains the Battle-Hardened and Feel no Pain (5+) special rules. In addition, they can re-roll 1 Invulnerable save per phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Lord of Flux",
+            "id": "e27c-4b6f-9194-3e75",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "rules": [
+              {
+                "name": "Lord of Flux",
+                "id": "5d9c-6b62-238e-71ef",
+                "description": "All terrain within 18” of the Warlord is treated as Dangerous and Difficult Terrain by enemy units. This affects open terrain as well.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Lord of Forbidden Lore",
+            "id": "ffc5-0ebe-31cf-229a",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "entryLinks": [
+              {
+                "name": "Psychic Powers",
+                "id": "cb23-d323-cc38-fa39",
+                "hidden": false,
+                "import": true,
+                "targetId": "b112-82f8-c4f4-5ade",
+                "type": "selectionEntryGroup",
+                "constraints": [
+                  {
+                    "id": "b5a5-fe2f-5136-916b-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 5
+                  },
+                  {
+                    "id": "b5a5-fe2f-5136-916b-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 5
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {"affects": "cb4e-a20a-ef17-5368", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                      {"affects": "bf6b-7727-c7e7-b173", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                      {"affects": "c606-c597-372f-8c07", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                      {"affects": "92a9-74a8-50ff-11ad", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0}
+                    ]
+                  }
+                ]
+              }
+            ],
+            "rules": [
+              {
+                "name": "Lord of Forbidden Lore",
+                "id": "010f-d3d0-6f4c-2c14",
+                "description": "Your Warlord knows all of the Psychic Powers from the Lore of Tzeentch in Codex Chaos Space Marines in addition to powers purchased from the Arcana Psychic Discipline Powers (see Armoury of the 15th).",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thousand Sons Relics",
+        "id": "2f8c-764f-7d4d-f1de",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Coruscator",
+            "id": "48a9-86e5-4d01-c016",
+            "hidden": false,
+            "import": true,
+            "page": "8",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "0694-9fcf-b98b-7c03",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "modifiers": [
+              {
+                "field": "error",
+                "type": "add",
+                "value": "{unit} must have a bolt pistol equipped to take {this}",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "f62c-b668-fe63-7f90",
+                        "childName": "The Stave Abominus",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "bfc9-5c49-9ec8-ac43",
+                        "childName": "Inferno Bolt Pistol",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "ead9-8050-dca8-5b0f",
+                        "childName": "Bolt Pistol",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Coruscator",
+                "id": "5fd9-8594-2bc2-7b4e",
+                "hidden": false,
+                "typeId": "4425-e2ff-1ce0-83c1",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+                  {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+                  {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
+                  {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+                  {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
+                  {"name": "Rules", "$text": "Master-Crafted, Blast (Small), Deflagrate", "typeId": "ba87-19e9-d692-6e30"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "The Athenean Scrolls",
+            "id": "aad6-70ed-37d4-71a0",
+            "hidden": false,
+            "import": true,
+            "page": "7",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "f158-a5e0-4a1f-7394",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "rules": [
+              {
+                "name": "The Athenean Scrolls",
+                "id": "d5a8-fc85-0ece-7a88",
+                "description": "A model equipped with this relic wargear never suffers any modifiers on its Psychic Tests from Deny the Witch special rule and any attacks it makes with Psychic Weapons ignores the Adamantium Will special rule.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Eye of the Warp",
+            "id": "5d46-4bb7-490a-db31",
+            "hidden": false,
+            "import": true,
+            "page": "7",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "223d-a781-219b-99a0",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
+            "rules": [
+              {
+                "name": "Eye of the Warp",
+                "id": "9aaf-2a15-f627-3c55",
+                "description": "Once per turn, the model equipped with this relic may attempt to cast an additional Psychic Power or Psychic Weapon beyond its Psyker (x) allowed value. However, the Psyker suffers a Peril of the Warp on any result of a doubles on the Psychic Test.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "The Chronus Tutorum",
+            "id": "70a3-10a1-83c0-c142",
+            "hidden": false,
+            "import": true,
+            "page": "7",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "7f7a-c532-fdb0-bbcb",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 30}],
+            "rules": [
+              {
+                "name": "The Chronus Tutorum",
+                "id": "ff8a-03ca-7eb9-2ba1",
+                "description": "Once per game, if the model with this wargear is your Warlord, or your Warlord has been slain, this model may become the Warlord and/or exchange its Warlord Trait for a new Warlord Trait (See Thousand Sons Warlord Traits).",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Helm of the Third Eye",
+            "id": "44a5-1e76-7ce8-36a3",
+            "hidden": false,
+            "import": true,
+            "page": "8",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "bbf1-0865-56e0-98f2",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+            "rules": [
+              {
+                "name": "Helm of the Third Eye",
+                "id": "b081-c979-a39a-bfaa",
+                "description": "A model equipped with this Relic Wargear and any attached unit may Set to Overwatch even of they have the Slow & Purposeful special rule.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "The Stave Abominus",
+            "id": "f62c-b668-fe63-7f90",
+            "hidden": false,
+            "import": true,
+            "page": "8",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "91f2-025d-0192-2d37",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "modifiers": [
+              {
+                "field": "error",
+                "type": "add",
+                "value": "{unit} must have a force stave equipped to take {this}",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "f62c-b668-fe63-7f90",
+                        "childName": "The Stave Abominus",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "840b-c47a-0e8d-fa15",
+                        "childName": "Force Stave",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "The Stave Abominus",
+                "id": "efbc-de46-01a6-2a8e",
+                "hidden": false,
+                "typeId": "8fa1-1cd9-5ae1-0e93",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                  {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                  {"name": "Strength", "$text": "+D3", "typeId": "a10f-8fce-fc56-cafc"},
+                  {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
+                  {"name": "Rules", "$text": "Master-Crafted, Force", "typeId": "cc29-b1e7-88e5-c90f"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thousand Sons Wargear",
+        "id": "c644-7486-499b-b4b2",
+        "comment": "model",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Force Kopesh",
+            "id": "a7de-8efd-cefd-3bbe",
+            "hidden": true,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "2c58-7841-0e10-5f26", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "infoLinks": [{"name": "Force Kopesh", "id": "7454-c538-33bf-4c64", "hidden": false, "targetId": "8c0f-22af-c90f-5971", "type": "profile"}],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.84dd-49d6-4915-6b09.profiles.Melee Weapons", "field": "cc29-b1e7-88e5-c90f", "scope": "model", "type": "set", "value": "Force"},
+                  {"affects": "entries.recursive.84dd-49d6-4915-6b09", "field": "name", "scope": "model", "type": "set", "value": "Force Kopesh"},
+                  {"affects": "entries.recursive.896e-0836-daec-f0a8", "field": "name", "scope": "model", "type": "set", "value": "Force Kopesh"},
+                  {"affects": "entries.recursive.896e-0836-daec-f0a8.profiles.Melee Weapons", "field": "name", "scope": "model", "type": "set", "value": "Force Kopesh"},
+                  {"affects": "entries.recursive.84dd-49d6-4915-6b09.profiles.Melee Weapons", "field": "name", "scope": "model", "type": "set", "value": "Force Kopesh"},
+                  {"affects": "entries.recursive.84dd-49d6-4915-6b09.profiles.Melee Weapons", "field": "65af-3e5a-1d24-5a74", "scope": "model", "type": "set", "value": "2"},
+                  {"affects": "entries.recursive.896e-0836-daec-f0a8.profiles.Melee Weapons", "field": "65af-3e5a-1d24-5a74", "scope": "model", "type": "set", "value": "2"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inferno Boltgun",
+            "id": "de1f-95e3-f042-3858",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 3}],
+            "infoLinks": [
+              {
+                "name": "Inferno Boltgun",
+                "id": "b3ff-28e9-c132-9c9a",
+                "hidden": false,
+                "targetId": "7c25-8566-e0a7-bfc1",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "de1f-95e3-f042-3858",
+                        "childName": "Inferno Bolt Pistol",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {
+                    "affects": "entries.recursive.469c-f449-1e9e-1d6f.profiles.Ranged Weapons",
+                    "field": "ba87-19e9-d692-6e30",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Inferno Shells"
+                  },
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f", "field": "name", "scope": "model", "type": "prepend", "value": "Inferno"},
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f.profiles.Ranged Weapons", "field": "name", "scope": "model", "type": "prepend", "value": "Inferno"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "469c-f449-1e9e-1d6f",
+                    "childName": "Boltgun",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Inferno Bolt Pistol",
+            "id": "cb0b-9d46-ac7f-df0f",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 3}],
+            "infoLinks": [
+              {
+                "name": "Inferno Bolt Pistol",
+                "id": "2b32-de80-9aa2-0166",
+                "hidden": false,
+                "targetId": "f3be-ddff-c946-55cb",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "cb0b-9d46-ac7f-df0f",
+                        "childName": "Inferno Bolt Pistol",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {
+                    "affects": "entries.recursive.ead9-8050-dca8-5b0f.profiles.Ranged Weapons",
+                    "field": "ba87-19e9-d692-6e30",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Inferno Shells"
+                  },
+                  {"affects": "entries.recursive.ead9-8050-dca8-5b0f", "field": "name", "scope": "model", "type": "prepend", "value": "Inferno"},
+                  {"affects": "entries.recursive.ead9-8050-dca8-5b0f.profiles.Ranged Weapons", "field": "name", "scope": "model", "type": "prepend", "value": "Inferno"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "ead9-8050-dca8-5b0f",
+                    "childName": "Bolt Pistol",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Thousand Sons Wargear",
+        "id": "4204-ac16-8a7e-f610",
+        "comment": "unit",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Scroll of Magic",
+            "id": "be13-260a-f00b-8f1e",
+            "hidden": false,
+            "import": true,
+            "targetId": "f154-a875-22cb-ecfb",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf2b-7ae1-7518-e819",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Scroll of Power",
+            "id": "840a-b18c-e346-54f1",
+            "hidden": false,
+            "import": true,
+            "targetId": "188c-8f8b-e4ac-69a1",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf2b-7ae1-7518-e819",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Disc of Tzeentch",
+            "id": "649f-9f6c-13b9-fc3c",
+            "hidden": false,
+            "import": true,
+            "targetId": "df2d-156f-1abc-4943",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf2b-7ae1-7518-e819",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Scroll of Dispel",
+            "id": "c817-1a26-6520-666b",
+            "hidden": false,
+            "import": true,
+            "targetId": "25e4-7484-507c-60b3",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf2b-7ae1-7518-e819",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
