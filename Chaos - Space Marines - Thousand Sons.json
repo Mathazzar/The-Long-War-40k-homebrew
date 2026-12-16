@@ -15,13 +15,47 @@
       {"name": "Sorcerer Coven", "id": "f8ab-0544-96b3-93f0", "hidden": false},
       {"name": "Guard of the Crimson King", "id": "0481-d8fb-9046-d7e0", "hidden": false},
       {"name": "Changekin of Tzeentch", "id": "fe0e-a7b4-d559-46e2", "hidden": false},
-      {"name": "Ahriman", "id": "b2bf-2a25-06e2-b9ad", "hidden": false},
-      {"name": "Magnus the Red, Daemon Primarch of the Thousand Sons", "id": "55cc-7c99-232a-0d85", "hidden": false},
+      {
+        "name": "Ahriman",
+        "id": "b2bf-2a25-06e2-b9ad",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "4882-3ded-80fa-03b5",
+            "automatic": false,
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+        "id": "55cc-7c99-232a-0d85",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "90ae-70cf-9da3-454f",
+            "automatic": false,
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      },
       {
         "name": "TZ",
         "id": "215e-f384-92fb-cd3e",
         "comment": "todo: going insane trying to get comparisons in condition groups to work, and even more insane with categories not doing anything when attatched to a force/roster when querying from roster scope",
-        "hidden": false,
+        "hidden": true,
         "constraints": [
           {
             "id": "f719-80c5-4dce-365e",
@@ -69,431 +103,104 @@
             ]
           }
         ]
-      }
-    ],
-    "publications": [{"name": "Long War - Codex Supplement Thousand Sons", "id": "bf76-c21f-a093-2961", "hidden": false, "publisher": "5.0"}],
-    "selectionEntries": [
+      },
       {
-        "name": "Ahriman",
-        "id": "cd33-981f-c133-d6ad",
+        "name": "Rubric Marines",
+        "id": "5767-3788-080e-abbe",
         "hidden": false,
-        "import": true,
-        "page": "16",
-        "publicationId": "bf76-c21f-a093-2961",
-        "type": "unit",
-        "categoryLinks": [
-          {"name": "HQ", "id": "e425-3a56-3bc4-cb0c", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
-          {"name": "Infantry", "id": "1565-0c6f-55a4-fdec", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
-          {"name": "Faction: Chaos Space Marines", "id": "cb51-0ddd-0231-134d", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
-          {"name": "Chaos", "id": "7bcd-2ea0-beae-c872", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
-          {"name": "[Thousand Sons]", "id": "76a6-049d-9b55-8e8e", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
-          {"name": "Psyker", "id": "7f8a-8149-5087-a75a", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
-          {"name": "M31", "id": "0c34-9686-bbf8-3bc6", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
-          {"name": "Tzeentch", "id": "97bf-58c3-2ca2-efb3", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
-          {"name": "Unique", "id": "c4c2-3255-3a72-819a", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
-          {"name": "Ahriman", "id": "e713-8435-4b27-4cc3", "hidden": false, "primary": false, "targetId": "b2bf-2a25-06e2-b9ad"},
-          {"name": "Character", "id": "e749-090e-47bd-e247", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"}
-        ],
-        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 140}],
-        "entryLinks": [
-          {
-            "name": "Arcana Psychic Discipline",
-            "id": "2893-543f-d0f8-875f",
-            "hidden": false,
-            "import": true,
-            "targetId": "c3b9-71c1-62c9-0058",
-            "type": "selectionEntryGroup"
-          },
-          {
-            "name": "Thousand Sons Wargear",
-            "id": "1b69-21c7-c436-417b",
-            "hidden": false,
-            "import": true,
-            "targetId": "4204-ac16-8a7e-f610",
-            "type": "selectionEntryGroup",
-            "modifiers": [{"affects": "188c-8f8b-e4ac-69a1", "field": "hidden", "type": "set", "value": true}]
-          },
-          {
-            "name": "Psychic Powers",
-            "id": "7aaa-c975-2fc2-adc5",
-            "hidden": false,
-            "import": true,
-            "targetId": "b112-82f8-c4f4-5ade",
-            "type": "selectionEntryGroup",
-            "constraints": [
-              {
-                "id": "12cd-15d7-b463-2d5b-min",
-                "automatic": true,
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 5
-              },
-              {
-                "id": "12cd-15d7-b463-2d5b-max",
-                "automatic": true,
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 5
-              }
-            ],
-            "modifierGroups": [
-              {
-                "type": "and",
-                "modifiers": [
-                  {"affects": "cb4e-a20a-ef17-5368", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
-                  {"affects": "bf6b-7727-c7e7-b173", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
-                  {"affects": "c606-c597-372f-8c07", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
-                  {"affects": "92a9-74a8-50ff-11ad", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0}
-                ]
-              }
-            ]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Allegiance: Thousand Sons", "id": "ff38-8d6e-8315-952c", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
-          {"name": "Let the Galaxy Burn", "id": "6dd4-7346-039b-818f", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
-          {"name": "Psyker (x)", "id": "1737-8683-2439-a8d6", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
-          {"name": "Deny the Witch", "id": "de62-1b0b-cba9-a337", "hidden": false, "targetId": "8c5a-f37c-9230-be38", "type": "rule"}
-        ],
+        "constraints": [{"id": "b1b9-bf6d-41f0-7ac0", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
-            "field": "hidden",
+            "field": "b1b9-bf6d-41f0-7ac0",
             "type": "set",
-            "value": true,
+            "value": 2,
             "conditions": [
               {
-                "childId": "dc2f-fa44-6c70-a51e",
-                "childName": "[Thousand Sons]",
+                "childId": "f8ab-0544-96b3-93f0",
+                "childName": "Sorcerer Coven",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "notInstanceOf",
+                "type": "instanceOf",
                 "value": 1
-              }
-            ]
-          }
-        ],
-        "rules": [
-          {
-            "name": "Knowledge Seeker",
-            "id": "399b-dd3d-6755-970e",
-            "description": "This unit knows all of the Psychic Powers from the Lore of Tzeentch in Codex Chaos Space Marines.",
-            "hidden": false
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Ahriman",
-            "id": "37bf-4706-1e41-1882",
-            "defaultAmount": "1",
-            "hidden": false,
-            "import": true,
-            "type": "model",
-            "constraints": [
-              {"id": "d82c-9d58-3693-2f57-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "d82c-9d58-3693-2f57-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
-            "entryLinks": [
-              {
-                "name": "Power Armour",
-                "id": "acec-5b47-8ccf-8f66",
-                "defaultAmount": "1",
-                "hidden": false,
-                "import": true,
-                "targetId": "8eb8-a457-ad6c-9266",
-                "type": "selectionEntry",
-                "constraints": [
-                  {"id": "0fb3-07f0-bb20-e22f-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "0fb3-07f0-bb20-e22f-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                ]
-              },
-              {"name": "Frag Grenades", "id": "7518-2d75-3634-1109", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
-              {"name": "Krak Grenades", "id": "a2bc-c21a-38fb-0818", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
-              {
-                "name": "Scroll of Power",
-                "id": "c8fe-2a7b-20e9-6c41",
-                "defaultAmount": "1",
-                "hidden": false,
-                "import": true,
-                "targetId": "188c-8f8b-e4ac-69a1",
-                "type": "selectionEntry",
-                "constraints": [{"id": "b6e0-8c68-a244-28d2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
-              },
-              {
-                "name": "Chaos Sigil",
-                "id": "ecb1-ea97-e8cc-d139",
-                "defaultAmount": "1",
-                "hidden": false,
-                "import": true,
-                "targetId": "3ef1-4a3f-8b3b-a400",
-                "type": "selectionEntry",
-                "constraints": [{"id": "e302-045a-3a77-512d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
-              },
-              {
-                "name": "Inferno Bolt Pistol",
-                "id": "3bf8-0e15-8835-fdb3",
-                "defaultAmount": "1",
-                "hidden": false,
-                "import": true,
-                "targetId": "bfc9-5c49-9ec8-ac43",
-                "type": "selectionEntry",
-                "constraints": [
-                  {"id": "a641-3fc5-c98b-2549-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "a641-3fc5-c98b-2549-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                ]
-              }
-            ],
-            "profiles": [
-              {
-                "name": "Ahriman",
-                "id": "c64f-3470-72e8-fc91",
-                "hidden": false,
-                "typeId": "8460-92c9-82af-a787",
-                "typeName": "Unit",
-                "characteristics": [
-                  {"name": "M", "$text": "6", "typeId": "e165-c63b-1720-081f"},
-                  {"name": "WS", "$text": "6", "typeId": "bc69-d61f-afa3-0ebd"},
-                  {"name": "BS", "$text": "5", "typeId": "f7cb-9e55-a62c-25ed"},
-                  {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
-                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
-                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
-                  {"name": "A", "$text": "4", "typeId": "a07e-368b-351c-bc54"},
-                  {"name": "I", "$text": "5", "typeId": "6bc7-a391-2ba3-44f9"},
-                  {"name": "LD", "$text": "10", "typeId": "bc55-c58d-b53a-233c"},
-                  {"name": "Sv", "$text": "3", "typeId": "c9ff-af68-092c-c4b3"}
-                ]
-              }
-            ],
-            "selectionEntries": [
-              {
-                "name": "Black Staff of Ahriman",
-                "id": "e8d3-ba75-2d36-8fe2",
-                "defaultAmount": "1",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {"id": "30b2-2193-a612-8541-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "30b2-2193-a612-8541-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                ],
-                "profiles": [
-                  {
-                    "name": "The Black Staff of Ahriman",
-                    "id": "93c7-4862-c623-0b19",
-                    "hidden": false,
-                    "typeId": "8fa1-1cd9-5ae1-0e93",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
-                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
-                      {"name": "Strength", "$text": "+1", "typeId": "a10f-8fce-fc56-cafc"},
-                      {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
-                      {"name": "Rules", "$text": "Master-Crafted, Arcing (5+), Force", "typeId": "cc29-b1e7-88e5-c90f"}
-                    ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Rubric of Ahriman",
-            "id": "0c34-37ab-5500-35f2",
-            "defaultAmount": "1",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [
-              {"id": "4a91-d6ab-cab3-f8a0-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "4a91-d6ab-cab3-f8a0-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
-            "rules": [
-              {
-                "name": "Rubric of Ahriman",
-                "id": "bbb9-1822-9479-59ad",
-                "description": "Friendly Thousand Sons Automata units within 12” may ignore the restrictions on Shooting and Charging the closest enemy unit.",
-                "hidden": false
               }
             ]
           }
         ]
       },
       {
-        "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
-        "id": "ff23-3f59-f93b-f366",
+        "name": "Scarab Occult",
+        "id": "a638-ce82-322e-f4df",
         "hidden": false,
-        "import": true,
-        "page": "17",
-        "publicationId": "bf76-c21f-a093-2961",
-        "type": "unit",
-        "categoryLinks": [
-          {"name": "HQ", "id": "a0e7-6f1f-b656-ed00", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
-          {"name": "Primarch", "id": "7c09-ec6a-3aaa-1f48", "hidden": false, "primary": false, "targetId": "256a-69fd-5b7a-de80"},
-          {"name": "Faction: Chaos Space Marines", "id": "1a6a-74c5-eeb3-19cd", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
-          {"name": "Chaos", "id": "5595-b06e-ba1e-f48f", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
-          {"name": "Character", "id": "2a38-10c4-8437-d242", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"},
-          {"name": "[Thousand Sons]", "id": "bbc6-9984-b214-3718", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
-          {"name": "Daemon", "id": "1ba0-f70e-0275-ee7d", "hidden": false, "primary": false, "targetId": "0ce8-e702-158f-a98d"},
-          {"name": "Daemon Prince", "id": "66ce-e84f-9ea0-e8e4", "hidden": false, "primary": false, "targetId": "2f32-89f4-934a-3e5f"},
-          {"name": "Psyker", "id": "2047-618a-3b36-aec7", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
-          {"name": "Tzeentch", "id": "d570-65b3-db81-ef09", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
-          {"name": "M31", "id": "ed83-d3a1-c270-6a46", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
-          {"name": "Unique", "id": "1e03-f2fe-201e-fe45", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
-          {
-            "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
-            "id": "b0be-57bf-db8d-7d2e",
-            "hidden": false,
-            "primary": false,
-            "targetId": "55cc-7c99-232a-0d85"
-          }
-        ],
-        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 340}],
-        "entryLinks": [
-          {
-            "name": "Thousand Sons Wargear",
-            "id": "8cff-f8d6-a464-545c",
-            "hidden": false,
-            "import": true,
-            "targetId": "4204-ac16-8a7e-f610",
-            "type": "selectionEntryGroup"
-          },
-          {
-            "name": "Arcana Psychic Discipline",
-            "id": "785a-7491-b368-f684",
-            "hidden": false,
-            "import": true,
-            "targetId": "c3b9-71c1-62c9-0058",
-            "type": "selectionEntryGroup"
-          },
-          {
-            "name": "Psychic Powers",
-            "id": "acb5-ac56-83b8-fd44",
-            "hidden": true,
-            "import": true,
-            "targetId": "b112-82f8-c4f4-5ade",
-            "type": "selectionEntryGroup",
-            "constraints": [
-              {
-                "id": "5fb3-a3e6-0a77-673c-min",
-                "automatic": true,
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 0
-              },
-              {
-                "id": "5fb3-a3e6-0a77-673c-max",
-                "automatic": true,
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "max",
-                "value": 0
-              }
-            ],
-            "modifierGroups": [
-              {
-                "type": "and",
-                "modifiers": [
-                  {"affects": "cb4e-a20a-ef17-5368", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
-                  {"affects": "bf6b-7727-c7e7-b173", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
-                  {"affects": "c606-c597-372f-8c07", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
-                  {"affects": "92a9-74a8-50ff-11ad", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
-                  {"field": "5fb3-a3e6-0a77-673c-min", "type": "set", "value": 5},
-                  {"field": "5fb3-a3e6-0a77-673c-max", "type": "set", "value": 5}
-                ]
-              }
-            ]
-          }
-        ],
-        "infoLinks": [
-          {"name": "Let the Galaxy Burn", "id": "154c-43a0-4b38-e204", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
-          {"name": "Psyker (x)", "id": "3fbf-3e9f-65c0-1866", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
-          {"name": "Daemon", "id": "0313-0c36-ebf5-9ae8", "hidden": false, "targetId": "be8b-3155-d9be-22da", "type": "rule"},
-          {"name": "Allegiance: Thousand Sons", "id": "1805-39ae-0e6e-f8c2", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
-          {"name": "Bulky (x)", "id": "a4d6-331d-e47c-dcd9", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
-          {"name": "Relentless", "id": "4d21-3575-0b8b-02d9", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
-          {"name": "Regeneration", "id": "1077-5190-2052-4eb1", "hidden": false, "targetId": "a674-ec4a-7fd9-dae6", "type": "rule"},
-          {"name": "Move through Cover", "id": "ee63-9e9e-1390-6db7", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"},
-          {"name": "Battle Hardened", "id": "f022-10d8-6598-60b3", "hidden": false, "targetId": "7b47-5df7-aa9c-4f63", "type": "rule"},
-          {"name": "Stubborn", "id": "6a35-a833-e8ab-453b", "hidden": false, "targetId": "92a5-e1cd-daac-bd41", "type": "rule"},
-          {"name": "Firing Protocols (x)", "id": "e346-c407-37e1-9963", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
-          {"name": "Hammer of Wrath (x)", "id": "9196-cff3-913f-cb8a", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
-          {"name": "Deep Strike", "id": "758d-6dba-2347-b3d9", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
-          {"name": "Fly", "id": "e0d5-daeb-4d4f-09bd", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"}
-        ],
+        "constraints": [{"id": "323d-4d70-2a59-6fe5", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
-            "field": "hidden",
+            "field": "323d-4d70-2a59-6fe5",
             "type": "set",
-            "value": true,
+            "value": 2,
             "conditions": [
               {
-                "childId": "dc2f-fa44-6c70-a51e",
-                "childName": "[Thousand Sons]",
+                "childId": "0481-d8fb-9046-d7e0",
+                "childName": "Guard of the Crimson King",
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "notInstanceOf",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
           }
-        ],
-        "rules": [
+        ]
+      },
+      {"name": "Khenetai Occult", "id": "7eba-9c52-20c3-ad64", "hidden": false},
+      {
+        "name": "Sorcerer Disciples",
+        "id": "1ca8-e333-1e27-bad9",
+        "hidden": false,
+        "constraints": [{"id": "3ade-2bf6-299b-d244", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
           {
-            "name": "Firestorm of Tzeentch",
-            "id": "f2a8-3318-24ed-3a90",
-            "description": "Each time a Psychic Test is passed by this unit, all enemy units within 12” take D6, Strength 5, AP4 Automatic hits.",
-            "hidden": false
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Primarch of the XV",
-            "id": "fb19-f32a-27b7-6d51",
-            "defaultAmount": "1",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [
-              {"id": "44dd-ed2f-daca-0d9e-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "44dd-ed2f-daca-0d9e-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-            ],
-            "rules": [
+            "field": "3ade-2bf6-299b-d244",
+            "type": "set",
+            "value": 1,
+            "conditions": [
               {
-                "name": "Primarch of the XV",
-                "id": "09d2-58bc-8ca9-c91d",
-                "description": "Friendly Thousand Sons units that can draw visibility to this unit may use this units Leadership (LD) characteristic. While This unit is alive and, on the Battlefield, all Thousand Sons units may re-roll failed Psychic Tests.",
-                "hidden": false
+                "childId": "f8ab-0544-96b3-93f0",
+                "childName": "Sorcerer Coven",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
-            ]
-          },
-          {
-            "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
-            "id": "6be0-3b6f-1376-9521",
-            "defaultAmount": "1",
-            "hidden": false,
-            "import": true,
-            "type": "model",
-            "constraints": [
-              {"id": "f290-3b46-ed54-f030-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "f290-3b46-ed54-f030-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ]
           }
         ]
-      }
+      },
+      {"name": "Sekhetar Automata", "id": "4bcd-2191-b3ae-4567", "hidden": false},
+      {"name": "Castellax-Achae Automata", "id": "ca11-e29f-be55-2084", "hidden": false}
     ],
+    "entryLinks": [
+      {"name": "Ahriman", "id": "4cf3-3eb2-81b9-2d71", "hidden": false, "targetId": "cd33-981f-c133-d6ad", "type": "selectionEntry"},
+      {"name": "Sorcerer Disciples", "id": "c59f-ebc9-fd86-5d0d", "hidden": false, "targetId": "f378-98c4-e93d-5bb4", "type": "selectionEntry"},
+      {"name": "Castellax-Achae Automata", "id": "4a63-6ea4-ecf3-907b", "hidden": false, "targetId": "7cf4-70d6-96e0-26f2", "type": "selectionEntry"},
+      {"name": "Khenetai Occult", "id": "1614-0ce9-53f3-b602", "hidden": false, "targetId": "aece-aadd-1f5b-7f0c", "type": "selectionEntry"},
+      {
+        "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+        "id": "bc7e-f53c-5a16-5149",
+        "hidden": false,
+        "targetId": "ff23-3f59-f93b-f366",
+        "type": "selectionEntry"
+      },
+      {"name": "Sekhetar Automata", "id": "f16b-43a1-c53f-d054", "hidden": false, "targetId": "f758-e34c-4816-b15d", "type": "selectionEntry"},
+      {"name": "Rubric Marines", "id": "2a26-d55c-5097-cbff", "hidden": false, "targetId": "b70c-4660-4395-dda4", "type": "selectionEntry"},
+      {"name": "Scarab Occult", "id": "639d-6b4b-8707-c47a", "hidden": false, "targetId": "5668-cf89-f237-5d9e", "type": "selectionEntry"},
+      {"name": "Osirin Contemptor Dreadnought", "id": "12bd-7c8c-cf47-d61b", "hidden": false, "targetId": "cb23-b211-bdc3-ebc7", "type": "selectionEntry"}
+    ],
+    "publications": [{"name": "Long War - Codex Supplement Thousand Sons", "id": "bf76-c21f-a093-2961", "hidden": false, "publisher": "5.0"}],
     "sharedInfoGroups": [
       {
         "name": "Thousand Sons",
@@ -951,6 +658,2629 @@
               {"name": "Strength", "$text": "3", "typeId": "4e85-0d56-33e2-acca"},
               {"name": "AP", "$text": "6", "typeId": "1fa3-547b-b56c-c34e"},
               {"name": "Rules", "$text": "Inferno Shells, Pinning", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rubric Marine",
+        "id": "c98d-e5b1-c04b-8831",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "entryLinks": [
+          {"name": "Frag Grenades", "id": "0a4e-ff94-b091-b506", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
+          {"name": "Krak Grenades", "id": "d8dc-55d2-bcef-bdde", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
+          {
+            "name": "The Mark of Tzeentch",
+            "id": "4160-e91a-c96d-753e",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "8cbd-930e-704b-b337",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "6fa7-ed8d-4735-d6df-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "6fa7-ed8d-4735-d6df-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Close Combat Weapons",
+            "id": "7bfa-b1e2-48cf-a320",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "ba4d-218f-3817-c775",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "f80e-a0ba-1510-e8ea-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "f80e-a0ba-1510-e8ea-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Power Armour",
+            "id": "3d5a-e780-9170-2b76",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "8eb8-a457-ad6c-9266",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "ec74-53cd-2b1f-b14b-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "ec74-53cd-2b1f-b14b-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Icon of Chaos",
+            "id": "337f-cc00-561a-568e",
+            "hidden": false,
+            "import": true,
+            "targetId": "d2d9-063a-0bbb-bab0",
+            "type": "selectionEntry",
+            "constraints": [{"id": "496f-1120-c7f8-69b4", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Rubric Marine",
+            "id": "293d-5d21-274a-3069",
+            "hidden": false,
+            "typeId": "8460-92c9-82af-a787",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "5", "typeId": "e165-c63b-1720-081f"},
+              {"name": "WS", "$text": "4", "typeId": "bc69-d61f-afa3-0ebd"},
+              {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+              {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+              {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+              {"name": "W", "$text": "1", "typeId": "85c9-0630-c2cc-126e"},
+              {"name": "A", "$text": "1", "typeId": "a07e-368b-351c-bc54"},
+              {"name": "I", "$text": "2", "typeId": "6bc7-a391-2ba3-44f9"},
+              {"name": "LD", "$text": "5", "typeId": "bc55-c58d-b53a-233c"},
+              {"name": "Sv", "$text": "3", "typeId": "c9ff-af68-092c-c4b3"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khenetai Occult",
+        "id": "b48f-d780-f12e-5af8",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "entryLinks": [
+          {
+            "name": "Force Kopesh",
+            "id": "e976-5c99-7cb1-a470",
+            "defaultAmount": "2",
+            "hidden": false,
+            "import": true,
+            "targetId": "58d9-e029-67a6-370a",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "8000-6093-9e52-bbf4-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "8000-6093-9e52-bbf4-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+            ]
+          },
+          {
+            "name": "Power Armour",
+            "id": "a774-1ba7-95e6-9fa0",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "8eb8-a457-ad6c-9266",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "af0c-739d-46ac-b9a8-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "af0c-739d-46ac-b9a8-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "The Mark of Tzeentch",
+            "id": "f352-7967-700e-7d25",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "8cbd-930e-704b-b337",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "ce49-7836-86bd-f485-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "ce49-7836-86bd-f485-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Khenetai Occult",
+            "id": "6ffa-79cb-29fb-c3a4",
+            "hidden": false,
+            "typeId": "8460-92c9-82af-a787",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "6", "typeId": "e165-c63b-1720-081f"},
+              {"name": "WS", "$text": "5", "typeId": "bc69-d61f-afa3-0ebd"},
+              {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+              {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+              {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+              {"name": "W", "$text": "2", "typeId": "85c9-0630-c2cc-126e"},
+              {"name": "A", "$text": "2", "typeId": "a07e-368b-351c-bc54"},
+              {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+              {"name": "LD", "$text": "8", "typeId": "bc55-c58d-b53a-233c"},
+              {"name": "Sv", "$text": "3", "typeId": "c9ff-af68-092c-c4b3"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sorcerer Disciples",
+        "id": "f378-98c4-e93d-5bb4",
+        "hidden": false,
+        "import": true,
+        "page": "21",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "a5b2-93e1-efe9-404c", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Infantry", "id": "35d8-6f90-f53d-eb82", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Faction: Chaos Space Marines", "id": "873b-d8e1-e2cc-0a5b", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "73af-daa3-a987-5f50", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Thousand Sons]", "id": "874e-84db-9093-2190", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Psyker", "id": "2ea5-2af9-be2e-7980", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Tzeentch", "id": "d9bf-dc3f-fbcd-9704", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M32", "id": "fbcf-56d7-8170-6032", "hidden": false, "primary": false, "targetId": "478e-5376-d2b5-13e8"},
+          {"name": "Sorcerer Disciples", "id": "2a6e-0523-001f-e000", "hidden": false, "primary": false, "targetId": "1ca8-e333-1e27-bad9"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Force Organization: Troop",
+            "id": "2512-90c9-1f6e-1eb5",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "infoLinks": [{"name": "Support Squad", "id": "8396-e110-48d1-6a47", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "f8ab-0544-96b3-93f0",
+                    "childName": "Sorcerer Coven",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Allegiance: Thousand Sons", "id": "4799-8b86-4e1f-c200", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Psyker (x)", "id": "2d63-cb12-23d8-f6af", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Sorcerer Disciples",
+            "id": "dfb9-2d28-cea7-7c73",
+            "defaultAmount": "5",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "e1f7-82db-40c2-a46e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 5},
+              {"id": "af8b-d248-c779-393c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 10}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 12}],
+            "entryLinks": [
+              {
+                "name": "Close Combat Weapons",
+                "id": "79ca-a369-c256-6723",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "ba4d-218f-3817-c775",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "661b-df42-1086-247a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "661b-df42-1086-247a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Sorcerer Disciples",
+                "id": "90df-5a27-a3d2-196d",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "2", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "2", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "3", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "3", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "1", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "1", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "3", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "6", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Stub Pistols",
+                "id": "1ab8-061f-8453-94de",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "962d-a27b-6601-d657-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "962d-a27b-6601-d657-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Stub Pistols",
+                    "id": "ddb5-0fef-a844-d533",
+                    "hidden": false,
+                    "typeId": "4425-e2ff-1ce0-83c1",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+                      {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+                      {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
+                      {"name": "Strength", "$text": "3", "typeId": "4e85-0d56-33e2-acca"},
+                      {"name": "AP", "$text": "6", "typeId": "1fa3-547b-b56c-c34e"},
+                      {"name": "Rules", "$text": "", "typeId": "ba87-19e9-d692-6e30"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sekhetar Automata",
+        "id": "f758-e34c-4816-b15d",
+        "hidden": false,
+        "import": true,
+        "page": "22",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "5242-bc8a-b976-6b0e", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Automata", "id": "6759-5c69-ffc0-7712", "hidden": false, "primary": false, "targetId": "0fec-1996-2577-4109"},
+          {"name": "Faction: Chaos Space Marines", "id": "04f6-f2c1-dae4-aad4", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "20f7-dbe3-5ec9-3263", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Thousand Sons]", "id": "c267-bc1b-017f-9bdb", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Tzeentch", "id": "6e08-bd80-733f-8f77", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M32", "id": "da3e-6e52-8e0e-ddbc", "hidden": false, "primary": false, "targetId": "478e-5376-d2b5-13e8"},
+          {"name": "Sekhetar Automata", "id": "1bec-f7cd-315f-fa6e", "hidden": false, "primary": false, "targetId": "4bcd-2191-b3ae-4567"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 31}],
+        "infoLinks": [
+          {"name": "Relentless", "id": "8659-5e39-da15-0b2a", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Allegiance: Thousand Sons", "id": "4264-f726-cb4a-60d5", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Slow and purposeful", "id": "3873-8a2e-e35d-ebb5", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"},
+          {"name": "Firing Protocols (x)", "id": "f017-2d23-4a54-2212", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+          {"name": "Move through Cover", "id": "ebc4-b1d1-ee13-e6bd", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Runes of Obfuscation",
+            "id": "bebd-04df-16f4-9496",
+            "description": "If a unit with this special rule is not joined by a unit with the Character special rule during deployment, it gains the Infiltrate special rule.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Sekhetar Automata",
+            "id": "272e-a153-8f5a-f8e7",
+            "defaultAmount": "2",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "bc98-3cdf-0696-39f3", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "fac7-2789-8429-fc28", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 4}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 67}],
+            "entryLinks": [
+              {
+                "name": "Helfyre Missiles",
+                "id": "92ca-b40e-41a3-2d34",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "6e73-975e-9857-6416",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "327b-193d-44ab-8c4a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "327b-193d-44ab-8c4a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Dreadnought Plate", "id": "a566-45d1-7b30-f03a", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"},
+              {
+                "name": "The Mark of Tzeentch",
+                "id": "61fb-ea60-65b7-ed7b",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8cbd-930e-704b-b337",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "b922-e91a-53f5-70b9-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "b922-e91a-53f5-70b9-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Heavy Warpflamer",
+                "id": "cd52-d347-d30c-d0f3",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "d27a-c921-5334-bc50",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "9ea9-20e0-2eeb-83c0-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "9ea9-20e0-2eeb-83c0-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Sekhetar Automata",
+                "id": "53ab-ad56-3566-4a03",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "3", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "3", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "5", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "6", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "3", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "3", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "2", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "5", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Lightning Claw",
+                "id": "07d1-4de9-bb9f-1354",
+                "collapsible": true,
+                "defaultSelectionEntryId": "3f7c-cb7a-daca-2af2",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "1a43-0252-857d-b570-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "1a43-0252-857d-b570-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Meltagun",
+                    "id": "78fe-8719-020f-15d6",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "6186-a63d-2245-c4bb",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+                  },
+                  {"name": "Lightning Claws", "id": "3f7c-cb7a-daca-2af2", "hidden": false, "import": true, "targetId": "7387-4d1b-e3e4-b301", "type": "selectionEntry"}
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Scarab Occult",
+        "id": "5668-cf89-f237-5d9e",
+        "hidden": false,
+        "import": true,
+        "page": "19",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "4a40-aebb-8732-ccfb", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Automata", "id": "efc4-add3-e563-f46d", "hidden": false, "primary": false, "targetId": "0fec-1996-2577-4109"},
+          {"name": "Faction: Chaos Space Marines", "id": "52c9-6cbb-d53d-78fe", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "7958-a737-276a-6938", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Thousand Sons]", "id": "c67f-d0ee-f0e6-c6ad", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Scarab Occult", "id": "4c6c-e41b-db6d-d878", "hidden": false, "primary": false, "targetId": "a638-ce82-322e-f4df"},
+          {"name": "Psyker", "id": "288a-764e-bca6-ab44", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Vetrans", "id": "2870-273a-26e9-7c88", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
+          {"name": "Terminator", "id": "713c-0d96-dad9-b09b", "hidden": false, "primary": false, "targetId": "b2b5-3d4c-75aa-f071"},
+          {"name": "Tzeentch", "id": "11cf-1223-39ee-76ba", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M31", "id": "391c-219c-8503-4dc3", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 72}],
+        "entryLinks": [
+          {
+            "name": "Force Organization: Troop",
+            "id": "5a6a-53a4-5de4-52b8",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "0481-d8fb-9046-d7e0",
+                    "childName": "Guard of the Crimson King",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "All is Dust", "id": "780d-b7b3-9d2e-197f", "hidden": false, "targetId": "48f8-0005-be16-18f0", "type": "rule"},
+          {"name": "Allegiance: Thousand Sons", "id": "ba0e-adf6-9d1c-33fe", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "ef29-76a4-0a9c-ef84", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Move through Cover", "id": "1921-e25f-6320-26ca", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"},
+          {"name": "Psyker (x)", "id": "d85c-9abd-e3a0-1e17", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
+          {"name": "Relentless", "id": "bf24-bb61-6265-c565", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Slow and purposeful", "id": "fbdf-a1db-51f3-2b89", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Scarab Terminator",
+            "id": "996e-448f-b370-222b",
+            "defaultAmount": "4",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "8133-6076-9e3d-64bf", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 4},
+              {"id": "0649-3680-2496-9718", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 52}],
+            "entryLinks": [
+              {
+                "name": "The Mark of Tzeentch",
+                "id": "3ec2-14d9-90b5-bd65",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8cbd-930e-704b-b337",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6302-ee1c-c0c9-9d68-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "6302-ee1c-c0c9-9d68-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Tartaros Terminator Armour",
+                "id": "3b4e-5f52-face-ec7c",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "7990-b949-e314-74dc",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "996d-7bf7-6474-4ff6-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "996d-7bf7-6474-4ff6-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Force Kopesh",
+                "id": "5742-b9b7-2488-46d7",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "58d9-e029-67a6-370a",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "d96a-e7df-d01b-7a71-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d96a-e7df-d01b-7a71-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Helfyre Missiles",
+                "id": "0a19-8a10-546b-3978",
+                "hidden": false,
+                "import": true,
+                "targetId": "6e73-975e-9857-6416",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "606c-9aaf-75ef-8fe2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+                  {"id": "2679-2277-ed20-c679", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}
+                ],
+                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                "modifiers": [
+                  {
+                    "field": "2679-2277-ed20-c679",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "996e-448f-b370-222b",
+                        "childName": "Scarab Terminator",
+                        "field": "selections",
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "value": 4
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Scarab Terminator",
+                "id": "913c-a474-1836-2159",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "4", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "2", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "2", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "5", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Wisping Bolts",
+                "id": "8821-2988-6bfa-29b1",
+                "comment": "todo: No profile provided in reference",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "326c-caaa-4ec3-4498-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "326c-caaa-4ec3-4498-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Inferno Combi-Bolter",
+                "id": "d348-9d2e-c8eb-1fe8",
+                "collapsible": true,
+                "defaultSelectionEntryId": "383b-ccc5-2088-41e7",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "9a70-c734-4156-cbcb-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9a70-c734-4156-cbcb-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Heavy Warpflamer",
+                    "id": "bb81-c788-69eb-5292",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d27a-c921-5334-bc50",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "8972-0bc5-46fe-5339", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+                    "modifiers": [
+                      {
+                        "field": "8972-0bc5-46fe-5339",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "996e-448f-b370-222b",
+                            "childName": "Scarab Terminator",
+                            "field": "selections",
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "field": "8972-0bc5-46fe-5339",
+                        "type": "decrement",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "af2e-a03b-d864-f209",
+                            "childName": "Soulreaper Cannon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {"name": "Inferno Combi-Bolter", "id": "383b-ccc5-2088-41e7", "hidden": false, "import": true, "targetId": "3140-10b5-50ea-f5bc", "type": "selectionEntry"},
+                  {
+                    "name": "Soulreaper Cannon",
+                    "id": "db79-07fe-1b7e-f354",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "af2e-a03b-d864-f209",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "16d2-163c-1825-72b0", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                    "modifiers": [
+                      {
+                        "field": "16d2-163c-1825-72b0",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "996e-448f-b370-222b",
+                            "childName": "Scarab Terminator",
+                            "field": "selections",
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "field": "16d2-163c-1825-72b0",
+                        "type": "decrement",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "d27a-c921-5334-bc50",
+                            "childName": "Heavy Warpflamer",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Aspiring Sorcerer",
+            "id": "c80b-a8a0-c414-1e35",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "adff-9a4b-4885-2fb2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "adff-9a4b-4885-2fb2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Tartaros Terminator Armour",
+                "id": "e92e-0cde-ba7f-20ca",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "7990-b949-e314-74dc",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "388b-e892-c89a-a48e-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "388b-e892-c89a-a48e-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "The Mark of Tzeentch",
+                "id": "06ed-107c-6ce8-d687",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8cbd-930e-704b-b337",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "3493-d7ab-30c0-bc2a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3493-d7ab-30c0-bc2a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Inferno Combi-Bolter",
+                "id": "87e6-b63a-a3d1-508e",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "3140-10b5-50ea-f5bc",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "f647-823d-6361-1905-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f647-823d-6361-1905-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Inferno Bolt Pistol", "id": "34bf-92a7-8a94-0054", "hidden": false, "import": true, "targetId": "8ccf-d666-ab62-a31b", "type": "selectionEntryGroup"},
+              {
+                "name": "Force Sword",
+                "id": "a717-9af0-e74b-285d",
+                "hidden": false,
+                "import": true,
+                "targetId": "52dc-c1e0-dd8d-ad95",
+                "type": "selectionEntryGroup",
+                "entryLinks": [
+                  {
+                    "name": "Force Kopesh",
+                    "id": "d697-b6a9-43bf-953b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "58d9-e029-67a6-370a",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Aspiring Sorcerer",
+                "id": "6ec6-5aae-4217-b2be",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "4", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "2", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "3", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "8", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Sekhmet Terminators",
+            "id": "106d-66ab-d7c6-2732",
+            "hidden": false,
+            "import": true,
+            "page": "12",
+            "publicationId": "bf76-c21f-a093-2961",
+            "type": "upgrade",
+            "constraints": [{"id": "c871-d5de-9407-6ce8", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "0481-d8fb-9046-d7e0",
+                    "childName": "Guard of the Crimson King",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {"affects": "entries.recursive.profiles.Unit", "field": "bc69-d61f-afa3-0ebd", "scope": "unit", "type": "increment", "value": 1}
+            ],
+            "rules": [
+              {
+                "name": "Sekhmet Terminators",
+                "id": "b33f-d65f-1bf6-1803",
+                "description": "The chosen unit gains +1 to their Weapon Skill (WS) characteristic.",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rubric Marines",
+        "id": "b70c-4660-4395-dda4",
+        "hidden": false,
+        "import": true,
+        "page": "18",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Troop", "id": "1b8c-a2e7-9757-95e0", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
+          {"name": "Automata", "id": "1ed5-9407-5a82-6a2a", "hidden": false, "primary": false, "targetId": "0fec-1996-2577-4109"},
+          {"name": "Faction: Chaos Space Marines", "id": "83cb-9c46-2b99-1508", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "df73-3619-ee90-16f5", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Thousand Sons]", "id": "f525-f450-15af-0f47", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Rubric Marines", "id": "6dc5-b69e-dfc4-9b4d", "hidden": false, "primary": false, "targetId": "5767-3788-080e-abbe"},
+          {"name": "Psyker", "id": "444a-b9cf-097e-9be4", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Tzeentch", "id": "2d2c-3335-187e-353c", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M31", "id": "838f-6289-0e21-7d60", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 38}],
+        "entryLinks": [
+          {
+            "name": "Rubric Marine",
+            "id": "e792-09db-ff06-7f7f",
+            "defaultAmount": "4",
+            "hidden": false,
+            "targetId": "c98d-e5b1-c04b-8831",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "2d06-cc23-cd97-507c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 4},
+              {"id": "b46f-2781-6ce6-ac61", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 14}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 18}],
+            "entryLinks": [
+              {
+                "name": "Inferno Bolt Pistol",
+                "id": "ba11-7d8f-a739-5b30",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "bfc9-5c49-9ec8-ac43",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "f717-31a1-2fcd-10d3-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f717-31a1-2fcd-10d3-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Inferno Boltgun",
+                "id": "4a1e-375c-330c-918b",
+                "collapsible": true,
+                "defaultSelectionEntryId": "79ff-1291-f406-f915",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "66dd-a5aa-900e-9c83-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "66dd-a5aa-900e-9c83-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Soulreaper Cannon",
+                    "id": "d244-5869-0a81-00ec",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "af2e-a03b-d864-f209",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "1e03-7992-781e-b85a", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                    "modifiers": [
+                      {
+                        "field": "1e03-7992-781e-b85a",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "c98d-e5b1-c04b-8831",
+                            "childName": "Rubric Marine",
+                            "field": "selections",
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 4
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {"name": "Inferno Boltgun", "id": "4de0-9a14-4f46-4e58", "hidden": false, "import": true, "targetId": "c85b-c317-bf5e-f733", "type": "selectionEntry"},
+                  {
+                    "name": "Warpflamer",
+                    "id": "6b55-e26a-b4aa-43c2",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e594-5c24-a184-a653",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Rubric Marine",
+            "id": "38b8-a340-eec2-9b70",
+            "comment": "Aspiring Sorcerer",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "c98d-e5b1-c04b-8831",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "a62f-ff96-5abb-2a9c-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "a62f-ff96-5abb-2a9c-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {"name": "Force Sword", "id": "fbf5-63b4-145d-b977", "hidden": false, "targetId": "52dc-c1e0-dd8d-ad95", "type": "selectionEntryGroup"},
+              {"name": "Inferno Bolt Pistol", "id": "f583-1315-5d7e-ab62", "hidden": false, "targetId": "8ccf-d666-ab62-a31b", "type": "selectionEntryGroup"}
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "profiles.Unit", "field": "6bc7-a391-2ba3-44f9", "scope": "model", "type": "increment", "value": 2},
+                  {"field": "name", "scope": "model", "type": "set", "value": "Aspiring Sorcerer"},
+                  {"affects": "profiles.Unit", "field": "name", "scope": "model", "type": "set", "value": "Aspiring Sorcerer"},
+                  {"affects": "profiles.Unit", "field": "a07e-368b-351c-bc54", "scope": "model", "type": "increment", "value": 1},
+                  {"affects": "profiles.Unit", "field": "bc55-c58d-b53a-233c", "scope": "model", "type": "increment", "value": 1}
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Allegiance: Thousand Sons", "id": "7a67-ead1-f78b-34e1", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "5dfe-fbd4-db90-4739", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "All is Dust", "id": "3e76-1b1a-6d29-d139", "hidden": false, "targetId": "48f8-0005-be16-18f0", "type": "rule"},
+          {
+            "name": "Support Squad",
+            "id": "450a-e98a-1dce-4083",
+            "hidden": false,
+            "targetId": "b206-387f-6a4e-2a67",
+            "type": "rule",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "dc2f-fa44-6c70-a51e",
+                    "childName": "[Thousand Sons]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "Psyker (x)", "id": "dd4b-4600-85f8-4479", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
+          {"name": "Relentless", "id": "1ecb-ba81-df38-8e42", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Slow and purposeful", "id": "9db0-6be9-fb68-d467", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"},
+          {"name": "Move through Cover", "id": "2c75-3da6-667e-d181", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"}
+        ]
+      },
+      {
+        "name": "Osirin Contemptor Dreadnought",
+        "id": "cb23-b211-bdc3-ebc7",
+        "hidden": false,
+        "import": true,
+        "page": "24",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "18f8-f436-915f-2814", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Walker", "id": "4a09-43b0-0df0-a1f4", "hidden": false, "primary": false, "targetId": "38cd-8c36-35cb-d825"},
+          {"name": "Faction: Chaos Space Marines", "id": "228b-2230-9aee-f334", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "4f6c-52a9-6ef6-49f8", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "Vetrans", "id": "7f42-3f50-508a-4ded", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
+          {"name": "Dreadnought", "id": "a854-26dc-6fa2-c0e2", "hidden": false, "primary": false, "targetId": "66b5-9c89-b1b9-fdff"},
+          {"name": "Psyker", "id": "2f46-97d9-78bd-36dc", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Tzeentch", "id": "f8e5-81b6-ab30-352b", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M31", "id": "1aa8-c95a-3f65-362e", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"}
+        ],
+        "constraints": [{"id": "3e2d-3a08-62db-c04d", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 135}],
+        "infoLinks": [
+          {"name": "Feel no Pain", "id": "6fe8-d266-3d9e-b81b", "hidden": false, "targetId": "7f66-39f3-991c-573c", "type": "rule"},
+          {"name": "Firing Protocols (x)", "id": "f8e6-efe4-dbca-5329", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+          {"name": "Hammer of Wrath (x)", "id": "f21c-613d-5fa7-37ce", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+          {"name": "Relentless", "id": "666f-4d15-ce9f-d40d", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Allegiance: Thousand Sons", "id": "b3f5-be23-b4f4-8e1e", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "8e86-41ab-c670-b0ab", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Psyker (x)", "id": "b30e-cda2-3812-b920", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Osirin Contemptor Dreadnought",
+            "id": "505c-fb13-3d95-c354",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "853a-0027-4a1b-a946-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "853a-0027-4a1b-a946-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "The Mark of Tzeentch",
+                "id": "edc1-9e08-2dff-b51e",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8cbd-930e-704b-b337",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "d8ad-d2dc-7b77-f774-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d8ad-d2dc-7b77-f774-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Atomantic Shielding", "id": "b216-63ee-2e20-4d00", "hidden": false, "import": true, "targetId": "22bf-68df-6ed4-225d", "type": "selectionEntry"},
+              {"name": "Dreadnought Plate", "id": "c542-c761-543f-8189", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"},
+              {
+                "name": "Havoc Launcher",
+                "id": "4850-6328-5956-2abc",
+                "hidden": false,
+                "import": true,
+                "targetId": "8c6f-6b61-8f08-04c2",
+                "type": "selectionEntry",
+                "constraints": [{"id": "35f8-619e-5990-2351", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Osirin Contemptor Dreadnought",
+                "id": "a6ed-9098-0d70-58ba",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "8", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "5", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "5", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "6", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "7", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "3", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "8", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Force Blade",
+                "id": "9694-492e-b2dc-99dd",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "3328-45ce-3695-d6b1-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3328-45ce-3695-d6b1-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Force Blade",
+                    "id": "833f-dbf6-1519-49e0",
+                    "hidden": false,
+                    "typeId": "8fa1-1cd9-5ae1-0e93",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                      {"name": "Strength", "$text": "+4", "typeId": "a10f-8fce-fc56-cafc"},
+                      {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
+                      {"name": "Rules", "$text": "Force, Reach, Sweeping (2)", "typeId": "cc29-b1e7-88e5-c90f"}
+                    ]
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Dreadnought Close Combat weapons & Inferno Combi Bolter",
+                "id": "eb75-07a4-92c6-3955",
+                "collapsible": true,
+                "defaultSelectionEntryId": "77dd-8371-7dee-abcd",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "5675-e59e-f728-4733-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "5675-e59e-f728-4733-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Linked Las Cannon",
+                    "id": "b2e9-a308-380d-303b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "446b-047d-0872-5352",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+                  },
+                  {"name": "Assault Cannon", "id": "cb89-3288-7cd1-e418", "hidden": false, "import": true, "targetId": "9788-7711-3998-b9c4", "type": "selectionEntry"},
+                  {
+                    "name": "Multi-Melta",
+                    "id": "ec29-2843-9d9d-27a9",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "90c9-36e3-ba67-2cfc",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+                  },
+                  {"name": "Missile Launcher", "id": "7de1-eb3d-782d-05d2", "hidden": false, "import": true, "targetId": "6bc7-dc8c-099c-61ce", "type": "selectionEntry"},
+                  {"name": "Plasma Cannon", "id": "ca1a-338b-d731-f6b2", "hidden": false, "import": true, "targetId": "a976-9c82-b60a-5fc0", "type": "selectionEntry"},
+                  {"name": "Linked Autocannon", "id": "a7dd-ffb7-a1a4-58b7", "hidden": false, "import": true, "targetId": "5739-d53f-fe33-f250", "type": "selectionEntry"},
+                  {
+                    "name": "Inferno Linked Heavy Bolter",
+                    "id": "be20-82e2-4261-bf9f",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "65c8-8845-d178-a45d",
+                    "type": "selectionEntry"
+                  },
+                  {"name": "Heavy Warpflamer", "id": "5c3f-acc8-9d5a-1fd2", "hidden": false, "import": true, "targetId": "d27a-c921-5334-bc50", "type": "selectionEntry"}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Chainfist & Inferno Combi Bolter",
+                    "id": "c9ca-9dca-b6fb-62bf",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                    "entryLinks": [
+                      {
+                        "name": "Inferno Combi-Bolter",
+                        "id": "14e1-ab7d-5def-9dc4",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3140-10b5-50ea-f5bc",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "82e4-ed9c-52f8-a37e-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "82e4-ed9c-52f8-a37e-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "4797-5397-112b-0ff9",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "3794-6cd4-3dd6-261c-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "3794-6cd4-3dd6-261c-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dreadnought Close Combat weapons & Grav Gun",
+                    "id": "bc98-b2dd-d1ca-868c",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                    "entryLinks": [
+                      {
+                        "name": "Grav Gun",
+                        "id": "0675-e32f-68f4-a9af",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c4da-fd1d-a542-d279",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "088c-e633-c502-1c09-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "088c-e633-c502-1c09-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "a5b5-080a-4c93-2903",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "6aba-5f53-e546-f7ae-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "6aba-5f53-e546-f7ae-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dreadnought Close Combat weapons & Warpflamer",
+                    "id": "e88e-7568-4707-afac",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+                    "entryLinks": [
+                      {
+                        "name": "Warpflamer",
+                        "id": "d793-1584-b423-911b",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e594-5c24-a184-a653",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "1029-6d5a-d4a2-93cc-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "1029-6d5a-d4a2-93cc-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "b8a3-2da6-d150-c833",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "176b-5044-52aa-1192-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "176b-5044-52aa-1192-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Chainfist & Warpflamer",
+                    "id": "24f4-3636-3cd2-060a",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                    "entryLinks": [
+                      {
+                        "name": "Warpflamer",
+                        "id": "8ed0-9b21-1026-1f29",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e594-5c24-a184-a653",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "aaa3-6d1a-3216-8dc3-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "aaa3-6d1a-3216-8dc3-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "6f58-0fb0-e006-d7d4",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "fbe7-87e9-9660-7059-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "fbe7-87e9-9660-7059-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dreadnought Close Combat weapons & Inferno Combi Bolter",
+                    "id": "77dd-8371-7dee-abcd",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Inferno Combi-Bolter",
+                        "id": "73fd-c002-c987-f6d1",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "3140-10b5-50ea-f5bc",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "0ed0-4c72-c540-5fbb-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "0ed0-4c72-c540-5fbb-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "6776-8082-a866-c0cb",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "6bd5-77ea-6a65-242f-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "6bd5-77ea-6a65-242f-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dreadnought Close Combat weapons & Plasma Blaster",
+                    "id": "53b7-0991-2ebd-7ba3",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                    "entryLinks": [
+                      {
+                        "name": "Plasma Blastgun",
+                        "id": "867f-4fc4-ada9-f3c0",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "ed92-6665-51e6-5ffd",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "6423-d62d-fa8f-2dc2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "6423-d62d-fa8f-2dc2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "197f-179d-e0e3-d84c",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "4e4d-9c73-336e-357a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "4e4d-9c73-336e-357a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dreadnought Close Combat weapons & Heavy Flamer",
+                    "id": "2bb6-eb49-0c93-5429",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+                    "entryLinks": [
+                      {
+                        "name": "Heavy Flamer",
+                        "id": "f063-8067-680b-2094",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "4b58-2b09-3805-2dab",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "0013-df89-b557-bac6-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "0013-df89-b557-bac6-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "3def-48f6-eb5d-9a57",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "6a22-e26a-c4cd-2147-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "6a22-e26a-c4cd-2147-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Dreadnought Close Combat weapons & Melta Gun",
+                    "id": "0af3-2d01-b9d2-f28b",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                    "entryLinks": [
+                      {
+                        "name": "Meltagun",
+                        "id": "5737-e09b-bc54-fc63",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "6186-a63d-2245-c4bb",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "4982-5e47-bc99-307c-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "4982-5e47-bc99-307c-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      },
+                      {
+                        "name": "Dreadnought Close Combat weapon",
+                        "id": "d810-17b7-b45c-988a",
+                        "defaultAmount": "1",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "d8c2-346b-04dd-3d87",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "25af-2739-c1b9-d8ee-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                          {"id": "25af-2739-c1b9-d8ee-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+        "id": "ff23-3f59-f93b-f366",
+        "hidden": false,
+        "import": true,
+        "page": "17",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "HQ", "id": "a0e7-6f1f-b656-ed00", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
+          {"name": "Primarch", "id": "7c09-ec6a-3aaa-1f48", "hidden": false, "primary": false, "targetId": "256a-69fd-5b7a-de80"},
+          {"name": "Faction: Chaos Space Marines", "id": "1a6a-74c5-eeb3-19cd", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "5595-b06e-ba1e-f48f", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "Character", "id": "2a38-10c4-8437-d242", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"},
+          {"name": "[Thousand Sons]", "id": "bbc6-9984-b214-3718", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Daemon", "id": "1ba0-f70e-0275-ee7d", "hidden": false, "primary": false, "targetId": "0ce8-e702-158f-a98d"},
+          {"name": "Daemon Prince", "id": "66ce-e84f-9ea0-e8e4", "hidden": false, "primary": false, "targetId": "2f32-89f4-934a-3e5f"},
+          {"name": "Psyker", "id": "2047-618a-3b36-aec7", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Tzeentch", "id": "d570-65b3-db81-ef09", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M31", "id": "ed83-d3a1-c270-6a46", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Unique", "id": "1e03-f2fe-201e-fe45", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
+          {
+            "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+            "id": "b0be-57bf-db8d-7d2e",
+            "hidden": false,
+            "primary": false,
+            "targetId": "55cc-7c99-232a-0d85"
+          }
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 340}],
+        "entryLinks": [
+          {
+            "name": "Thousand Sons Wargear",
+            "id": "8cff-f8d6-a464-545c",
+            "hidden": false,
+            "import": true,
+            "targetId": "4204-ac16-8a7e-f610",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Arcana Psychic Discipline",
+            "id": "785a-7491-b368-f684",
+            "hidden": false,
+            "import": true,
+            "targetId": "c3b9-71c1-62c9-0058",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Psychic Powers",
+            "id": "acb5-ac56-83b8-fd44",
+            "hidden": false,
+            "import": true,
+            "targetId": "b112-82f8-c4f4-5ade",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {
+                "id": "5fb3-a3e6-0a77-673c-min",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "5fb3-a3e6-0a77-673c-max",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 0
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "0481-d8fb-9046-d7e0",
+                    "childName": "Guard of the Crimson King",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Let the Galaxy Burn", "id": "154c-43a0-4b38-e204", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Psyker (x)", "id": "3fbf-3e9f-65c0-1866", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
+          {"name": "Daemon", "id": "0313-0c36-ebf5-9ae8", "hidden": false, "targetId": "be8b-3155-d9be-22da", "type": "rule"},
+          {"name": "Master of Damnation", "id": "1805-39ae-0e6e-f8c2", "hidden": false, "targetId": "815f-4e15-905f-ddb8", "type": "rule"},
+          {"name": "Bulky (x)", "id": "a4d6-331d-e47c-dcd9", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
+          {"name": "Relentless", "id": "4d21-3575-0b8b-02d9", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Regeneration", "id": "1077-5190-2052-4eb1", "hidden": false, "targetId": "a674-ec4a-7fd9-dae6", "type": "rule"},
+          {"name": "Move through Cover", "id": "ee63-9e9e-1390-6db7", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"},
+          {"name": "Battle Hardened", "id": "f022-10d8-6598-60b3", "hidden": false, "targetId": "7b47-5df7-aa9c-4f63", "type": "rule"},
+          {"name": "Stubborn", "id": "6a35-a833-e8ab-453b", "hidden": false, "targetId": "92a5-e1cd-daac-bd41", "type": "rule"},
+          {"name": "Firing Protocols (x)", "id": "e346-c407-37e1-9963", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+          {"name": "Hammer of Wrath (x)", "id": "9196-cff3-913f-cb8a", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+          {"name": "Deep Strike", "id": "758d-6dba-2347-b3d9", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
+          {"name": "Fly", "id": "e0d5-daeb-4d4f-09bd", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"},
+          {"name": "Allegiance: Thousand Sons", "id": "f256-c0a3-c37f-a65d", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Firestorm of Tzeentch",
+            "id": "f2a8-3318-24ed-3a90",
+            "description": "Each time a Psychic Test is passed by this unit, all enemy units within 12” take D6, Strength 5, AP4 Automatic hits.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Primarch of the XV",
+            "id": "fb19-f32a-27b7-6d51",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "142a-88fe-2d04-83e2-min",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "142a-88fe-2d04-83e2-max",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 0
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "142a-88fe-2d04-83e2-min",
+                "type": "set",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "142a-88fe-2d04-83e2-max",
+                "type": "set",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "rules": [
+              {
+                "name": "Primarch of the XV",
+                "id": "09d2-58bc-8ca9-c91d",
+                "description": "Friendly Thousand Sons units that can draw visibility to this unit may use this units Leadership (LD) characteristic. While This unit is alive and, on the Battlefield, all Thousand Sons units may re-roll failed Psychic Tests.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+            "id": "6be0-3b6f-1376-9521",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "f290-3b46-ed54-f030-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "f290-3b46-ed54-f030-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "The Mark of Tzeentch",
+                "id": "4ab2-8105-dd0f-15d8",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8cbd-930e-704b-b337",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "d0b1-b71c-081c-daf3-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d0b1-b71c-081c-daf3-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Wings", "id": "12e4-0314-43d4-5e38", "hidden": false, "import": true, "targetId": "32f6-d80e-0d93-0348", "type": "selectionEntry"}
+            ],
+            "profiles": [
+              {
+                "name": "Magnus the Red, Daemon Primarch of the Thousand Sons",
+                "id": "3477-807c-0ee6-b4db",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "13", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "6", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "6", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "8", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "7", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "6", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "5", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "6", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "10", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Gaze of Magnus",
+                "id": "e6e2-4a4e-3837-2c7b",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "page": "",
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "f54b-8785-141f-ba73-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f54b-8785-141f-ba73-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Gaze of Magnus",
+                    "id": "bf6e-cfee-37bf-8b69",
+                    "hidden": false,
+                    "typeId": "4425-e2ff-1ce0-83c1",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+                      {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+                      {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
+                      {"name": "Strength", "$text": "7", "typeId": "4e85-0d56-33e2-acca"},
+                      {"name": "AP", "$text": "2", "typeId": "1fa3-547b-b56c-c34e"},
+                      {"name": "Rules", "$text": "Psychic Weapon", "typeId": "ba87-19e9-d692-6e30"}
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "The Crown of the Crimson King",
+                    "id": "79b9-7194-6c57-f1e3",
+                    "description": "This wargear confers a 3+ Invulnerable save (The benefit from the Mark of Tzeentch is included in this). The unit equipped with this wargear does not suffer Perils of the Warp.",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "Crown of the Crimson King",
+                "id": "8e1c-4ffe-29ef-5ce6",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "page": "",
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "7d0e-1549-085f-1774-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7d0e-1549-085f-1774-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "rules": [
+                  {
+                    "name": "The Crown of the Crimson King",
+                    "id": "3f90-02a9-d328-73d9",
+                    "description": "This wargear confers a 3+ Invulnerable save (The benefit from the Mark of Tzeentch is included in this). The unit equipped with this wargear does not suffer Perils of the Warp.",
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "name": "The Blade of Magnus",
+                "id": "356c-2a27-d80b-fd2c",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "page": "",
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "a948-ac21-4236-126a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "a948-ac21-4236-126a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "The Blade of Magnus",
+                    "id": "2917-d9bf-3b0b-d4b9",
+                    "hidden": false,
+                    "typeId": "8fa1-1cd9-5ae1-0e93",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                      {"name": "Strength", "$text": "+1", "typeId": "a10f-8fce-fc56-cafc"},
+                      {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
+                      {"name": "Rules", "$text": "Master-Crafted, Reach, Force", "typeId": "cc29-b1e7-88e5-c90f"}
+                    ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "The Crown of the Crimson King",
+                    "id": "8f27-858e-e662-02b5",
+                    "description": "This wargear confers a 3+ Invulnerable save (The benefit from the Mark of Tzeentch is included in this). The unit equipped with this wargear does not suffer Perils of the Warp.",
+                    "hidden": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Khenetai Occult",
+        "id": "aece-aadd-1f5b-7f0c",
+        "hidden": false,
+        "import": true,
+        "page": "20",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "cbcf-f666-9740-daf4", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Faction: Chaos Space Marines", "id": "0539-582e-4ac0-9087", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "a12a-019b-da10-262e", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Thousand Sons]", "id": "3869-223a-99f7-9c19", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Khenetai Occult", "id": "86ad-7b9a-cf99-066a", "hidden": false, "primary": false, "targetId": "7eba-9c52-20c3-ad64"},
+          {"name": "Psyker", "id": "51f5-7f07-cdc3-f301", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Vetrans", "id": "48f7-57b7-f023-6d30", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
+          {"name": "Tzeentch", "id": "7b8e-c3e5-11d1-836e", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "M31", "id": "dddd-4388-91f3-3497", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Infantry", "id": "b80b-7c74-1dcd-cf79", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 59}],
+        "entryLinks": [
+          {
+            "name": "Khenetai Occult",
+            "id": "5b9a-1f60-0606-003b",
+            "defaultAmount": "2",
+            "hidden": false,
+            "targetId": "b48f-d780-f12e-5af8",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "615a-5bc2-be5c-ccb4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "52c0-932c-b988-fa29", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 5}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 53}]
+          },
+          {
+            "name": "Khenetai Occult",
+            "id": "3554-ed0a-19af-5fe3",
+            "comment": "Aspiring Sorcerer",
+            "hidden": false,
+            "import": true,
+            "targetId": "b48f-d780-f12e-5af8",
+            "type": "selectionEntry",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "profiles.Unit", "field": "a07e-368b-351c-bc54", "scope": "model", "type": "increment", "value": 1},
+                  {"field": "name", "scope": "model", "type": "set", "value": "Aspiring Sorcerer"},
+                  {"affects": "profiles.Unit", "field": "name", "scope": "model", "type": "set", "value": "Aspiring Sorcerer"}
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Allegiance: Thousand Sons", "id": "ff04-97f5-bc58-05e7", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "9f60-82f8-1201-289b", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Psyker (x)", "id": "dcfd-fb76-9690-30b4", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Castellax-Achae Automata",
+        "id": "7cf4-70d6-96e0-26f2",
+        "hidden": false,
+        "import": true,
+        "page": "23",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "1a98-7d32-b61e-b7a4", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Imperium", "id": "e291-cb5c-818e-51bc", "hidden": false, "primary": false, "targetId": "cc80-3e62-5e73-265e"},
+          {"name": "Faction: Adeptus Mechanicus", "id": "cc8b-89e9-d4fd-d53b", "hidden": false, "primary": false, "targetId": "73bf-b6f9-8a0c-5137"},
+          {"name": "M31", "id": "9396-a04f-5695-6ab8", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Castellax-Achae Automata", "id": "62d4-15b3-fafe-a046", "hidden": false, "primary": false, "targetId": "ca11-e29f-be55-2084"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 35}],
+        "infoLinks": [
+          {"name": "Hammer of Wrath (x)", "id": "234d-29c2-1be8-13a6", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+          {"name": "Firing Protocols (x)", "id": "9382-11e5-f2c5-7917", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+          {"name": "Move through Cover", "id": "f56f-c2a4-8cfa-681f", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"},
+          {"name": "Relentless", "id": "49a7-9de3-85bc-bda1", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Slow and purposeful", "id": "66cb-5beb-e58b-96e2", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"},
+          {"name": "Allegiance: Thousand Sons", "id": "8974-c9d2-27dc-9527", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Psychic Anchor Point",
+            "id": "f2fe-b431-928a-b71f",
+            "description": "When a friendly Psyker unit within 12” suffers a Perils of the Warp, any wounds inflicted to the Psyker or Instant Death result which would be suffered by the Psyker, may instead be allocated to this unit.",
+            "hidden": false
+          },
+          {
+            "name": "Psi-Control Matrix",
+            "id": "4a69-1959-2c54-5d27",
+            "description": "A friendly Thousand Sons Pyker unit in the Shooting and Charge Phase can opt to control this unit. A unit that does so may not cast any Psychic Powers that Phase. However, this unit ignores the targeting restrictions for Shooting and Charging until the end of a Phase in which they are controlled.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Castellax-Achae Automata",
+            "id": "f977-4dad-4193-6708",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "3e17-fe1e-c698-c7c9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "d60f-df8b-deb0-ced8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 95}],
+            "entryLinks": [
+              {
+                "name": "Lightning Claws",
+                "id": "11f0-6e11-14bf-295c",
+                "defaultAmount": "2",
+                "hidden": false,
+                "import": true,
+                "targetId": "7387-4d1b-e3e4-b301",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "e7f2-6a3d-f59f-74d6-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "e7f2-6a3d-f59f-74d6-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ]
+              },
+              {
+                "name": "The Mark of Tzeentch",
+                "id": "519d-f58e-b853-f0da",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8cbd-930e-704b-b337",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "4743-6897-f5dc-cfe6-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "4743-6897-f5dc-cfe6-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Heavy Battlehide", "id": "fad8-7b93-3038-c9f1", "hidden": false, "import": true, "targetId": "24e1-6008-e627-88be", "type": "selectionEntry"},
+              {"name": "Atomantic Shielding", "id": "4edf-d92b-1cf4-bd75", "hidden": false, "import": true, "targetId": "22bf-68df-6ed4-225d", "type": "selectionEntry"}
+            ],
+            "profiles": [
+              {
+                "name": "Castellax-Achae Automata",
+                "id": "3aea-323e-4d73-071a",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "3", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "3", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "7", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "6", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "3", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "3", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "5", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Bolt Cannon",
+                "id": "ae5e-db87-2541-9c14",
+                "defaultSelectionEntryId": "ae0b-c4c6-9791-3696",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "9968-858c-3dfe-2ac0-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "9968-858c-3dfe-2ac0-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Multi-Melta",
+                    "id": "1c42-11aa-264a-95f5",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "90c9-36e3-ba67-2cfc",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}]
+                  },
+                  {"name": "Bolt Cannon", "id": "ae0b-c4c6-9791-3696", "hidden": false, "import": true, "targetId": "2a10-3fc0-ad18-2114", "type": "selectionEntry"}
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "Aether Flame Cannon",
+                    "id": "d8ee-c7a5-29d7-5b49",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                    "profiles": [
+                      {
+                        "name": "Aether Flame Cannon",
+                        "id": "2a27-dbdb-fc9a-9bb2",
+                        "hidden": false,
+                        "typeId": "4425-e2ff-1ce0-83c1",
+                        "typeName": "Ranged Weapons",
+                        "characteristics": [
+                          {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+                          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+                          {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
+                          {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
+                          {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+                          {"name": "Rules", "$text": "Spray, Shred", "typeId": "ba87-19e9-d692-6e30"}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "2 Inferno Boltguns",
+                "id": "932f-9eaa-bfc7-edd6",
+                "defaultSelectionEntryId": "6c63-b933-06ab-3ae3",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "45bc-28b3-3556-323e-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "45bc-28b3-3556-323e-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "selectionEntries": [
+                  {
+                    "name": "2 Warpflamers",
+                    "id": "55f2-08e5-5e45-2afa",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                    "entryLinks": [
+                      {
+                        "name": "Warpflamer",
+                        "id": "91da-cd93-009f-d8b7",
+                        "defaultAmount": "2",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "e594-5c24-a184-a653",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "31a9-ebe0-6cd6-dbc7-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "31a9-ebe0-6cd6-dbc7-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "2 Inferno Boltguns",
+                    "id": "6c63-b933-06ab-3ae3",
+                    "hidden": false,
+                    "import": true,
+                    "type": "upgrade",
+                    "entryLinks": [
+                      {
+                        "name": "Inferno Boltgun",
+                        "id": "0d14-278d-78c7-0701",
+                        "defaultAmount": "2",
+                        "exportable": false,
+                        "hidden": false,
+                        "import": true,
+                        "targetId": "c85b-c317-bf5e-f733",
+                        "type": "selectionEntry",
+                        "constraints": [
+                          {"id": "f727-a507-b8db-d864-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                          {"id": "f727-a507-b8db-d864-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ahriman",
+        "id": "cd33-981f-c133-d6ad",
+        "hidden": false,
+        "import": true,
+        "page": "16",
+        "publicationId": "bf76-c21f-a093-2961",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "HQ", "id": "e425-3a56-3bc4-cb0c", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
+          {"name": "Infantry", "id": "1565-0c6f-55a4-fdec", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Faction: Chaos Space Marines", "id": "cb51-0ddd-0231-134d", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "7bcd-2ea0-beae-c872", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Thousand Sons]", "id": "76a6-049d-9b55-8e8e", "hidden": false, "primary": false, "targetId": "dc2f-fa44-6c70-a51e"},
+          {"name": "Psyker", "id": "7f8a-8149-5087-a75a", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "M31", "id": "0c34-9686-bbf8-3bc6", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Tzeentch", "id": "97bf-58c3-2ca2-efb3", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "Unique", "id": "c4c2-3255-3a72-819a", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
+          {"name": "Ahriman", "id": "e713-8435-4b27-4cc3", "hidden": false, "primary": false, "targetId": "b2bf-2a25-06e2-b9ad"},
+          {"name": "Character", "id": "e749-090e-47bd-e247", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 140}],
+        "entryLinks": [
+          {
+            "name": "Arcana Psychic Discipline",
+            "id": "2893-543f-d0f8-875f",
+            "hidden": false,
+            "import": true,
+            "targetId": "c3b9-71c1-62c9-0058",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Thousand Sons Wargear",
+            "id": "1b69-21c7-c436-417b",
+            "hidden": false,
+            "import": true,
+            "targetId": "4204-ac16-8a7e-f610",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "188c-8f8b-e4ac-69a1", "field": "hidden", "type": "set", "value": true}]
+          },
+          {
+            "name": "Psychic Powers",
+            "id": "7aaa-c975-2fc2-adc5",
+            "hidden": false,
+            "import": true,
+            "targetId": "b112-82f8-c4f4-5ade",
+            "type": "selectionEntryGroup",
+            "constraints": [
+              {
+                "id": "12cd-15d7-b463-2d5b-min",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 5
+              },
+              {
+                "id": "12cd-15d7-b463-2d5b-max",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 5
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "cb4e-a20a-ef17-5368", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "bf6b-7727-c7e7-b173", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "c606-c597-372f-8c07", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0},
+                  {"affects": "92a9-74a8-50ff-11ad", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0}
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Allegiance: Thousand Sons", "id": "ff38-8d6e-8315-952c", "hidden": false, "targetId": "ca4b-9996-9194-87b8", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "6dd4-7346-039b-818f", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Psyker (x)", "id": "1737-8683-2439-a8d6", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
+          {"name": "Deny the Witch", "id": "de62-1b0b-cba9-a337", "hidden": false, "targetId": "8c5a-f37c-9230-be38", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "dc2f-fa44-6c70-a51e",
+                    "childName": "[Thousand Sons]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0481-d8fb-9046-d7e0",
+                    "childName": "Guard of the Crimson King",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Knowledge Seeker",
+            "id": "399b-dd3d-6755-970e",
+            "description": "This unit knows all of the Psychic Powers from the Lore of Tzeentch in Codex Chaos Space Marines.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Ahriman",
+            "id": "37bf-4706-1e41-1882",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "d82c-9d58-3693-2f57-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "d82c-9d58-3693-2f57-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Power Armour",
+                "id": "acec-5b47-8ccf-8f66",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8eb8-a457-ad6c-9266",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "0fb3-07f0-bb20-e22f-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0fb3-07f0-bb20-e22f-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Frag Grenades", "id": "7518-2d75-3634-1109", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
+              {"name": "Krak Grenades", "id": "a2bc-c21a-38fb-0818", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
+              {
+                "name": "Scroll of Power",
+                "id": "c8fe-2a7b-20e9-6c41",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "188c-8f8b-e4ac-69a1",
+                "type": "selectionEntry",
+                "constraints": [{"id": "b6e0-8c68-a244-28d2", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              },
+              {
+                "name": "Chaos Sigil",
+                "id": "ecb1-ea97-e8cc-d139",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "3ef1-4a3f-8b3b-a400",
+                "type": "selectionEntry",
+                "constraints": [{"id": "e302-045a-3a77-512d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              },
+              {
+                "name": "Inferno Bolt Pistol",
+                "id": "3bf8-0e15-8835-fdb3",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "bfc9-5c49-9ec8-ac43",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "a641-3fc5-c98b-2549-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "a641-3fc5-c98b-2549-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Ahriman",
+                "id": "c64f-3470-72e8-fc91",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "6", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "5", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "4", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "5", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "10", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "3", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Black Staff of Ahriman",
+                "id": "e8d3-ba75-2d36-8fe2",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "30b2-2193-a612-8541-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "30b2-2193-a612-8541-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "The Black Staff of Ahriman",
+                    "id": "93c7-4862-c623-0b19",
+                    "hidden": false,
+                    "typeId": "8fa1-1cd9-5ae1-0e93",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                      {"name": "Strength", "$text": "+1", "typeId": "a10f-8fce-fc56-cafc"},
+                      {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
+                      {"name": "Rules", "$text": "Master-Crafted, Arcing (5+), Force", "typeId": "cc29-b1e7-88e5-c90f"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Rubric of Ahriman",
+            "id": "0c34-37ab-5500-35f2",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "4a91-d6ab-cab3-f8a0-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4a91-d6ab-cab3-f8a0-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "rules": [
+              {
+                "name": "Rubric of Ahriman",
+                "id": "bbb9-1822-9479-59ad",
+                "description": "Friendly Thousand Sons Automata units within 12” may ignore the restrictions on Shooting and Charging the closest enemy unit.",
+                "hidden": false
+              }
             ]
           }
         ]
@@ -1677,7 +4007,7 @@
         ],
         "selectionEntries": [
           {
-            "name": "Force Kopesh",
+            "name": "Force Kopesh.",
             "id": "a7de-8efd-cefd-3bbe",
             "hidden": true,
             "import": true,
@@ -1982,6 +4312,104 @@
                 "value": 1
               }
             ]
+          }
+        ]
+      },
+      {
+        "name": "Inferno Bolt Pistol",
+        "id": "8ccf-d666-ab62-a31b",
+        "defaultSelectionEntryId": "f142-f8e8-d11c-7184",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "c780-e6a8-ba96-cda3-min",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "c780-e6a8-ba96-cda3-max",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Warpflame Pistol",
+            "id": "fdfb-09e1-6693-7c49",
+            "hidden": false,
+            "import": true,
+            "targetId": "88e0-2126-6358-9acc",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+          },
+          {"name": "Inferno Bolt Pistol", "id": "f142-f8e8-d11c-7184", "hidden": false, "import": true, "targetId": "bfc9-5c49-9ec8-ac43", "type": "selectionEntry"},
+          {
+            "name": "Plasma Pistol",
+            "id": "43b8-16df-7ff3-0fb6",
+            "hidden": false,
+            "import": true,
+            "targetId": "3407-02d2-18aa-4a22",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+          }
+        ]
+      },
+      {
+        "name": "Force Sword",
+        "id": "52dc-c1e0-dd8d-ad95",
+        "defaultSelectionEntryId": "b8fc-704a-e16e-3873",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "55d0-57e1-4977-6d5c-min",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "55d0-57e1-4977-6d5c-max",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "entryLinks": [
+          {
+            "name": "Force Stave",
+            "id": "8545-f1c4-eb7b-234f",
+            "hidden": false,
+            "import": true,
+            "targetId": "840b-c47a-0e8d-fa15",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+          },
+          {"name": "Force Sword", "id": "b8fc-704a-e16e-3873", "hidden": false, "import": true, "targetId": "896e-0836-daec-f0a8", "type": "selectionEntry"},
+          {
+            "name": "Force Axe",
+            "id": "4ffe-afb3-dcce-5286",
+            "hidden": false,
+            "import": true,
+            "targetId": "3a5f-68dd-68b7-f2f4",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
           }
         ]
       }
