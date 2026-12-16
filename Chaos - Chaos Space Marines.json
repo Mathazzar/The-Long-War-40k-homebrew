@@ -20,7 +20,8 @@
       },
       {"name": "Chaos - Space Marines - Alpha Legion", "id": "f39a-d3a0-3566-a73f", "importRootEntries": true, "targetId": "a2f3-9d52-2271-0619", "type": "catalogue"},
       {"name": "Chaos - Space Marines - Death Guard", "id": "a6f8-af48-8ea7-fd10", "importRootEntries": true, "targetId": "36e8-32a0-eeb9-16b4", "type": "catalogue"},
-      {"name": "Chaos - Space Marines - Iron Warriors", "id": "249a-3c33-332c-9523", "targetId": "fc79-e94d-f046-b005", "type": "catalogue"}
+      {"name": "Chaos - Space Marines - Iron Warriors", "id": "249a-3c33-332c-9523", "targetId": "fc79-e94d-f046-b005", "type": "catalogue"},
+      {"name": "Chaos - Space Marines - Night Lords", "id": "c77d-46d2-bf6a-c038", "targetId": "8ad7-ba4b-1016-84bd", "type": "catalogue"}
     ],
     "categoryEntries": [
       {
@@ -287,33 +288,32 @@
             "field": "3517-1497-7c93-939d",
             "type": "set",
             "value": 1,
-            "conditions": [
+            "conditionGroups": [
               {
-                "childId": "d30a-7af9-6214-cb17",
-                "childName": "Olympic Grand Company",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "force",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 1
-              }
-            ]
-          },
-          {
-            "field": "8cb6-d298-09c6-604f",
-            "type": "set",
-            "value": 2,
-            "conditions": [
-              {
-                "childId": "d30a-7af9-6214-cb17",
-                "childName": "Olympic Grand Company",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "force",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 1
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "f939-6907-2fed-604f",
+                    "childName": "Remnants of Old Nostromo",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d30a-7af9-6214-cb17",
+                    "childName": "Olympic Grand Company",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -1234,7 +1234,115 @@
         "type": "selectionEntry"
       },
       {"name": "Bastion", "id": "1534-8f2d-9b9e-94d7", "hidden": false, "import": true, "targetId": "cd5d-a545-6b2d-f39b", "type": "selectionEntry"},
-      {"name": "Aegis Defence Line", "id": "f039-5fee-633b-d3cc", "hidden": false, "import": true, "targetId": "8d8f-f524-7907-b59f", "type": "selectionEntry"}
+      {"name": "Aegis Defence Line", "id": "f039-5fee-633b-d3cc", "hidden": false, "import": true, "targetId": "8d8f-f524-7907-b59f", "type": "selectionEntry"},
+      {
+        "name": "Night Raptors",
+        "id": "09f9-ec6e-97ba-780c",
+        "hidden": false,
+        "import": true,
+        "targetId": "f983-d38c-a39d-d855",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Ravager", "id": "191b-5dc6-95d6-d2cd", "hidden": false, "primary": false, "targetId": "5d40-aa85-32aa-62e3"}]
+      },
+      {
+        "name": "Krieg Acerbus",
+        "id": "bf72-ced2-cb54-30d6",
+        "hidden": false,
+        "import": true,
+        "targetId": "01f5-0bd4-8fdc-ad42",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "LoD", "id": "7ce9-330e-f039-d23a", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "e451-5ffd-9280-1851",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "ee4d-9e35-254a-452d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "d2e2-014c-6302-4c7e", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Vandred Anrathi, the Exalted",
+        "id": "7f1c-a0da-ded9-da46",
+        "hidden": false,
+        "import": true,
+        "targetId": "5a2b-eae3-a271-1a07",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "LoD", "id": "374d-f0e1-e0f0-11fb", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"},
+          {"name": "Chaos Lord", "id": "876f-a9cd-7970-9cbf", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "6fcc-6c64-3885-bd9f",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "115b-a455-c038-aa37", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "2cd8-2eda-07a4-31d2", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Talos Valcoran, The Soul Hunter",
+        "id": "bc90-2dc7-5e69-ebd0",
+        "hidden": false,
+        "import": true,
+        "targetId": "e391-9c3e-2c64-7ffe",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "LoD", "id": "79e0-6eec-75ad-fa43", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"},
+          {"name": "Chaos Lord", "id": "6d2b-2fb1-5ed1-b176", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "c10d-e381-fc1f-0f07",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "d34e-e241-244b-6c4a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "3451-f844-a6c0-7adc", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Decimus, Prophet of the 8th Legion",
+        "id": "e20d-9eba-12db-0825",
+        "hidden": false,
+        "import": true,
+        "targetId": "22e1-18ae-c275-4dd1",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "LoD", "id": "701e-9780-5b80-1fb8", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"},
+          {"name": "Chaos Lord", "id": "48d2-7ab4-1ea4-1c4a", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "03bb-5ca1-0f39-7e8f",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "4cd1-881c-9c6e-ad09", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "fca8-fd2b-3012-0579", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {"name": "Contekar Terminators", "id": "2447-0b36-dc2e-5ddb", "hidden": false, "import": true, "targetId": "7c2c-0596-9805-3c89", "type": "selectionEntry"},
+      {"name": "Atramentar Terminators", "id": "de5d-ff4d-2282-20ac", "hidden": false, "import": true, "targetId": "78d7-1d6a-3081-b584", "type": "selectionEntry"}
     ],
     "publications": [{"name": "The Long War - Codex Chaos Space Marines", "id": "cd32-7680-79bc-f6c6", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -1464,6 +1572,14 @@
                     ]
                   }
                 ]
+              },
+              {
+                "name": "Night Lords Rites of War",
+                "id": "8a6a-a123-3efd-52d8",
+                "hidden": false,
+                "import": true,
+                "targetId": "a0ca-3466-be30-c2ea",
+                "type": "selectionEntryGroup"
               }
             ],
             "modifierGroups": [
@@ -1709,7 +1825,8 @@
               {"name": "Emperor’s Children", "id": "25f8-4236-ed81-730b", "hidden": false, "import": true, "targetId": "550b-045a-7e81-e4c4", "type": "selectionEntry"},
               {"name": "Alpha Legion", "id": "d6ec-ccd8-c157-333c", "hidden": false, "import": true, "targetId": "b248-5255-3c18-a6e2", "type": "selectionEntry"},
               {"name": "Death Guard", "id": "46b7-a124-12f8-7f48", "hidden": false, "import": true, "targetId": "a4fb-0dde-40ec-5c98", "type": "selectionEntry"},
-              {"name": "Iron Warriors", "id": "bca6-818b-e7cd-0b20", "hidden": false, "import": true, "targetId": "ae1b-53ba-965c-18ad", "type": "selectionEntry"}
+              {"name": "Iron Warriors", "id": "bca6-818b-e7cd-0b20", "hidden": false, "import": true, "targetId": "ae1b-53ba-965c-18ad", "type": "selectionEntry"},
+              {"name": "Night Lords", "id": "9f14-1da1-a01f-f728", "hidden": false, "import": true, "targetId": "b76f-c70a-adce-b0a2", "type": "selectionEntry"}
             ],
             "selectionEntries": [
               {
@@ -11808,6 +11925,30 @@
           {"name": "Let the Galaxy Burn", "id": "cd2e-2b89-b030-b85f", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "dafc-c1f3-7aa1-3004", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "6308-215c-b611-3886",
+                    "childName": "[Night Lords]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Mutilators",
@@ -14482,6 +14623,33 @@
             "import": true,
             "targetId": "c7db-35a2-6769-0f88",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Force Organization: Dedicated Transport",
+            "id": "64bc-b126-fcd6-9688",
+            "hidden": false,
+            "import": true,
+            "targetId": "ba61-a73f-f059-cf58",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "7bad-8490-a01e-d50d",
+                    "childName": "The First Claw",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "infoLinks": [
@@ -15286,6 +15454,30 @@
           {"name": "Hammer of Wrath (x)", "id": "cad7-2086-fdcc-20b2", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Deep Strike", "id": "e9a9-8b6a-f791-e039", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
           {"name": "Fly", "id": "354a-fc55-128b-af45", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "6308-215c-b611-3886",
+                    "childName": "[Night Lords]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -16787,6 +16979,16 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "6308-215c-b611-3886",
+                    "childName": "[Night Lords]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -17072,6 +17274,30 @@
           {"name": "Let the Galaxy Burn", "id": "9408-35ae-291f-27cc", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "37c1-8cf9-153f-f46a", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "Bulky (x)", "id": "1bc5-d4f1-4d4d-27d6", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "6308-215c-b611-3886",
+                    "childName": "[Night Lords]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -21099,6 +21325,32 @@
                 ]
               }
             ]
+          },
+          {
+            "name": "Night Lords",
+            "id": "097c-e271-037d-efed",
+            "hidden": false,
+            "targetId": "03ea-1c65-9096-544b",
+            "type": "infoGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6308-215c-b611-3886",
+                    "childName": "[Night Lords]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ]
       }
@@ -21463,56 +21715,6 @@
               {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
               {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
               {"name": "Rules", "$text": "Blast (Large), Barrage (3)", "typeId": "ba87-19e9-d692-6e30"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Headsmen Axe",
-        "id": "4a15-c3bb-9415-cfac",
-        "hidden": false,
-        "import": true,
-        "page": "16",
-        "publicationId": "cd32-7680-79bc-f6c6",
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Headsmen Axe",
-            "id": "0e55-d8af-b2b8-51aa",
-            "hidden": false,
-            "typeId": "8fa1-1cd9-5ae1-0e93",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
-              {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
-              {"name": "Strength", "$text": "+2", "typeId": "a10f-8fce-fc56-cafc"},
-              {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
-              {"name": "Rules", "$text": "Two-Handed, Unwieldy, Precision Hits", "typeId": "cc29-b1e7-88e5-c90f"}
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Chain Glaive",
-        "id": "844e-1c32-6ece-f797",
-        "hidden": false,
-        "import": true,
-        "page": "17",
-        "publicationId": "cd32-7680-79bc-f6c6",
-        "type": "upgrade",
-        "profiles": [
-          {
-            "name": "Chain Glaive",
-            "id": "7d9d-3db9-8d85-b174",
-            "hidden": false,
-            "typeId": "8fa1-1cd9-5ae1-0e93",
-            "typeName": "Melee Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
-              {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
-              {"name": "Strength", "$text": "+1", "typeId": "a10f-8fce-fc56-cafc"},
-              {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
-              {"name": "Rules", "$text": "Reach, Shred", "typeId": "cc29-b1e7-88e5-c90f"}
             ]
           }
         ]
@@ -25111,6 +25313,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "6308-215c-b611-3886",
+                        "childName": "[Night Lords]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -25128,7 +25340,8 @@
           },
           {"name": "Alpha Legion Relics", "id": "3146-9630-c14a-33eb", "hidden": false, "import": true, "targetId": "f769-ae85-46f6-5ea3", "type": "selectionEntryGroup"},
           {"name": "Death Guard Relics", "id": "ae14-adab-bf0d-c530", "hidden": false, "import": true, "targetId": "2b01-3a57-3773-7631", "type": "selectionEntryGroup"},
-          {"name": "Iron Warriors Relics", "id": "28b1-2397-ec0f-1170", "hidden": false, "import": true, "targetId": "01b0-0031-b5d4-5672", "type": "selectionEntryGroup"}
+          {"name": "Iron Warriors Relics", "id": "28b1-2397-ec0f-1170", "hidden": false, "import": true, "targetId": "01b0-0031-b5d4-5672", "type": "selectionEntryGroup"},
+          {"name": "Night Lords Relics", "id": "3f3c-038a-6eca-0142", "hidden": false, "import": true, "targetId": "e4b3-acc8-2bad-4331", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -25192,6 +25405,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "6308-215c-b611-3886",
+                        "childName": "[Night Lords]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -25230,6 +25453,14 @@
             "import": true,
             "targetId": "b5e1-3cf2-a822-d23c",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Night Lords Warlord Traits",
+            "id": "0748-9dd6-803b-2fde",
+            "hidden": false,
+            "import": true,
+            "targetId": "8f86-6d62-063e-00a9",
+            "type": "selectionEntryGroup"
           }
         ]
       },
@@ -25255,6 +25486,90 @@
             "import": true,
             "targetId": "00ef-8219-f53f-f5e2",
             "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Night Lords Wargear",
+            "id": "01ce-0784-9758-250d",
+            "hidden": false,
+            "import": true,
+            "targetId": "4cc0-719f-57be-4fb7",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {
+                    "affects": "bd60-f2a4-6de0-9e08",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "9130-73a6-26f6-e7b4",
+                        "childName": "Chaos Lord",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "affects": "edad-6ed1-3eba-6771",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "1cd5-ce60-9296-43c9",
+                            "childName": "Contemptor Dreadnought",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "f939-6907-2fed-604f",
+                            "childName": "Remnants of Old Nostromo",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "force",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "affects": "bd60-f2a4-6de0-9e08",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "9790-8c96-9b84-3b23",
+                        "childName": "Inductii",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -25515,6 +25830,55 @@
                       }
                     ]
                   }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Night Lords Wargear",
+            "id": "3a72-e4b6-47c4-0a98",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ccf-7738-a6ec-1cc5",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "16e2-f582-924c-6c4e",
+                    "childName": "Chaos Champion",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {"affects": "82e8-d9cd-5da1-7de3", "field": "hidden", "type": "set", "value": false},
+                  {"affects": "5305-c172-4757-897f", "field": "hidden", "type": "set", "value": false}
+                ]
+              },
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "3e5b-c056-7d36-01f9",
+                    "childName": "Chaos Lord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {"affects": "82e8-d9cd-5da1-7de3", "field": "hidden", "type": "set", "value": false},
+                  {"affects": "5305-c172-4757-897f", "field": "hidden", "type": "set", "value": false},
+                  {"affects": "4520-ec94-1b4e-603a", "field": "hidden", "type": "set", "value": false}
                 ]
               }
             ]
