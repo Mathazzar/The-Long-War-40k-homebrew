@@ -29,7 +29,8 @@
         "targetId": "f12e-b916-9757-1289",
         "type": "catalogue"
       },
-      {"name": "Chaos - Space Marines - Word Bearers", "id": "397f-0080-3a5f-fe0e", "importRootEntries": true, "targetId": "ba94-fcae-98ba-440a", "type": "catalogue"}
+      {"name": "Chaos - Space Marines - Word Bearers", "id": "397f-0080-3a5f-fe0e", "importRootEntries": true, "targetId": "ba94-fcae-98ba-440a", "type": "catalogue"},
+      {"name": "Chaos - Space Marines - World Eaters", "id": "2c8b-cb3b-3203-f688", "importRootEntries": true, "targetId": "81aa-1505-51ae-98b4", "type": "catalogue"}
     ],
     "categoryEntries": [
       {
@@ -1991,6 +1992,14 @@
                 "import": true,
                 "targetId": "5bc4-414f-d594-bcc2",
                 "type": "selectionEntryGroup"
+              },
+              {
+                "name": "World Eaters Rites of War",
+                "id": "4021-5683-c00e-1a1c",
+                "hidden": false,
+                "import": true,
+                "targetId": "e3ab-cfae-13a6-6c02",
+                "type": "selectionEntryGroup"
               }
             ],
             "modifierGroups": [
@@ -2300,7 +2309,8 @@
               {"name": "Iron Warriors", "id": "bca6-818b-e7cd-0b20", "hidden": false, "import": true, "targetId": "ae1b-53ba-965c-18ad", "type": "selectionEntry"},
               {"name": "Night Lords", "id": "9f14-1da1-a01f-f728", "hidden": false, "import": true, "targetId": "b76f-c70a-adce-b0a2", "type": "selectionEntry"},
               {"name": "Thousand Sons", "id": "9aad-a7ff-135a-320e", "hidden": false, "import": true, "targetId": "1824-940f-6956-8c75", "type": "selectionEntry"},
-              {"name": "Word Bearers", "id": "5fe1-1263-a6b0-ff23", "hidden": false, "import": true, "targetId": "71d6-cd2a-f9a5-7ebd", "type": "selectionEntry"}
+              {"name": "Word Bearers", "id": "5fe1-1263-a6b0-ff23", "hidden": false, "import": true, "targetId": "71d6-cd2a-f9a5-7ebd", "type": "selectionEntry"},
+              {"name": "World Eaters", "id": "1be8-56e2-058b-9915", "hidden": false, "import": true, "targetId": "a032-a9c8-3871-a532", "type": "selectionEntry"}
             ],
             "selectionEntries": [
               {
@@ -2930,6 +2940,25 @@
                             ],
                             "modifiers": [
                               {"affects": "6029-ff30-bd91-9976", "field": "hidden", "type": "set", "value": true},
+                              {"affects": "298e-3a20-908d-ee52", "field": "hidden", "type": "set", "value": true}
+                            ]
+                          },
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "d6d6-4cc1-45e4-a22e",
+                                "childName": "Butcher Horde",
+                                "field": "selections",
+                                "includeChildSelections": false,
+                                "scope": "force",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              }
+                            ],
+                            "modifiers": [
+                              {"affects": "8d5c-b442-42df-c25b", "field": "hidden", "type": "set", "value": true},
                               {"affects": "298e-3a20-908d-ee52", "field": "hidden", "type": "set", "value": true}
                             ]
                           }
@@ -4376,7 +4405,34 @@
                   }
                 ]
               },
-              {"name": "Mobility", "id": "de0b-7018-6ecd-112d", "hidden": false, "import": true, "targetId": "3619-2523-ce26-47d8", "type": "selectionEntryGroup"},
+              {
+                "name": "Mobility",
+                "id": "de0b-7018-6ecd-112d",
+                "hidden": false,
+                "import": true,
+                "targetId": "3619-2523-ce26-47d8",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "affects": "fa9d-896e-a495-babb",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "d6d6-4cc1-45e4-a22e",
+                        "childName": "Butcher Horde",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
               {"name": "Mark of Chaos", "id": "6d22-a20f-21c2-9dd2", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"},
               {
                 "name": "Bionics",
@@ -4980,7 +5036,15 @@
                     "targetId": "e46a-3580-eb7d-a36b",
                     "type": "selectionEntryGroup"
                   },
-                  {"name": "Vor Negreth", "id": "38f4-cad3-79d5-1b8c", "hidden": false, "import": true, "targetId": "b801-ef1b-0735-017d", "type": "selectionEntry"}
+                  {"name": "Vor Negreth", "id": "38f4-cad3-79d5-1b8c", "hidden": false, "import": true, "targetId": "b801-ef1b-0735-017d", "type": "selectionEntry"},
+                  {
+                    "name": "World Eaters Chaos Champion Upgrades",
+                    "id": "2d51-5cb4-1d65-be9b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "213f-345e-3cc7-2baa",
+                    "type": "selectionEntryGroup"
+                  }
                 ],
                 "modifiers": [
                   {
@@ -7791,6 +7855,16 @@
                   {
                     "childId": "dc2f-fa44-6c70-a51e",
                     "childName": "[Thousand Sons]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "5a75-d198-c576-2cb3",
+                    "childName": "[World Eaters]",
                     "field": "selections",
                     "includeChildSelections": false,
                     "scope": "force",
@@ -15008,6 +15082,30 @@
           {"name": "Outflank", "id": "a6fc-1e75-1a0a-07dc", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Fleet", "id": "feb8-df75-1cc3-3843", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "rules": [
           {
             "name": "Sky Predator",
@@ -15115,6 +15213,30 @@
           {"name": "Let the Galaxy Burn", "id": "7581-7c47-45cd-1b54", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Outflank", "id": "2c44-0422-0047-33c8", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Relentless", "id": "8b39-93b9-7fb9-b94e", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -15257,6 +15379,30 @@
           {"name": "Let the Galaxy Burn", "id": "6732-e227-e232-8dc2", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Outflank", "id": "407f-a603-8a03-d983", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Relentless", "id": "8d43-e738-2c17-9012", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "rules": [
           {
@@ -15789,6 +15935,16 @@
                   {
                     "childId": "dc2f-fa44-6c70-a51e",
                     "childName": "[Thousand Sons]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
                     "field": "selections",
                     "includeChildSelections": false,
                     "scope": "force",
@@ -17329,6 +17485,16 @@
                     "shared": true,
                     "type": "instanceOf",
                     "value": 1
+                  },
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -17563,6 +17729,30 @@
           {"name": "Hammer of Wrath (x)", "id": "5a8c-6c9c-ef2d-388a", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Firing Protocols (x)", "id": "9129-80d4-06d6-f7c0", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
           {"name": "Fade & Fire", "id": "5e27-f0bd-67ad-4f54", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -19025,6 +19215,30 @@
           {"name": "Let the Galaxy Burn", "id": "3c27-1416-22fe-b01a", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "ff34-ac88-5779-7da9", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Predator MBT",
@@ -19309,6 +19523,30 @@
           {"name": "Let the Galaxy Burn", "id": "cdcc-2d0a-57a9-b329", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "d908-7daf-a070-3532", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Vindicator Siege Tank",
@@ -19472,6 +19710,30 @@
           {"name": "Let the Galaxy Burn", "id": "105c-2752-c8f6-d9ac", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "87ea-7208-2d52-e469", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "Fade & Fire", "id": "b388-848f-194c-4ef8", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -19996,6 +20258,30 @@
           {"name": "Fleet", "id": "4dd5-841e-1065-8c77", "hidden": false, "targetId": "41f3-3618-66a0-61af", "type": "rule"},
           {"name": "Fly", "id": "0d2e-eaaa-17ac-0fac", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Fire Raptor Gunship",
@@ -20198,6 +20484,30 @@
           {"name": "Hammer of Wrath (x)", "id": "c2d8-946b-6231-23bf", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Let the Galaxy Burn", "id": "c37e-9efc-2a63-6f36", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Vindicator Laser Destroyer",
@@ -20334,6 +20644,30 @@
           {"name": "Let the Galaxy Burn", "id": "f5c8-42e5-1ea6-d2e8", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Outflank", "id": "164f-eadd-7f3c-9edb", "hidden": false, "targetId": "afef-1361-8dda-9d33", "type": "rule"},
           {"name": "Relentless", "id": "3a96-7c84-483a-a83b", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -20569,6 +20903,30 @@
           {"name": "Let the Galaxy Burn", "id": "f052-4695-a749-7c90", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Super Heavy (x)", "id": "8d92-b631-5865-e02a", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Relentless", "id": "632a-245a-0d31-30af", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -21135,6 +21493,30 @@
           {"name": "Machine Spirit", "id": "31e3-d50e-6eda-bdaa", "hidden": false, "targetId": "90e4-fe1e-9971-6663", "type": "rule"},
           {"name": "Relentless", "id": "2c99-a8ce-17c9-7239", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
         ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Cerberus",
@@ -21250,6 +21632,30 @@
           {"name": "Hammer of Wrath (x)", "id": "7430-e5be-7bee-6600", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Let the Galaxy Burn", "id": "4cb5-05c8-4415-0de3", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "6db6-632e-e350-fd22", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -21368,6 +21774,30 @@
           {"name": "Hammer of Wrath (x)", "id": "8b73-b965-48d0-54bf", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
           {"name": "Let the Galaxy Burn", "id": "954a-edb9-a476-68ab", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
           {"name": "Relentless", "id": "3b3f-cef0-d2d5-8a57", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -21634,6 +22064,30 @@
           {"name": "Machine Spirit", "id": "adf2-6142-5bb5-7699", "hidden": false, "targetId": "90e4-fe1e-9971-6663", "type": "rule"},
           {"name": "Relentless", "id": "962d-69a7-4647-4c7a", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "Fade & Fire", "id": "29d0-f902-7c8a-f6cb", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "d6d6-4cc1-45e4-a22e",
+                    "childName": "Butcher Horde",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -22355,6 +22809,32 @@
                   {
                     "childId": "efad-eae5-01a9-5f40",
                     "childName": "[Word Bearers]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "World Eaters",
+            "id": "f815-1519-7646-fdb9",
+            "hidden": false,
+            "targetId": "23eb-5f18-681a-9ca3",
+            "type": "infoGroup",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "5a75-d198-c576-2cb3",
+                    "childName": "[World Eaters]",
                     "field": "selections",
                     "includeChildSelections": false,
                     "scope": "force",
@@ -26331,6 +26811,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "5a75-d198-c576-2cb3",
+                        "childName": "[World Eaters]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -26351,7 +26841,8 @@
           {"name": "Iron Warriors Relics", "id": "28b1-2397-ec0f-1170", "hidden": false, "import": true, "targetId": "01b0-0031-b5d4-5672", "type": "selectionEntryGroup"},
           {"name": "Night Lords Relics", "id": "3f3c-038a-6eca-0142", "hidden": false, "import": true, "targetId": "e4b3-acc8-2bad-4331", "type": "selectionEntryGroup"},
           {"name": "Thousand Sons Relics", "id": "38c2-008b-f385-e9f7", "hidden": false, "import": true, "targetId": "2f8c-764f-7d4d-f1de", "type": "selectionEntryGroup"},
-          {"name": "Word Bearers Relics", "id": "89fd-e74e-e706-c96c", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+          {"name": "Word Bearers Relics", "id": "89fd-e74e-e706-c96c", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"},
+          {"name": "World Eaters Relics", "id": "6e32-25f8-4071-dad1", "hidden": false, "import": true, "targetId": "a981-642a-95cc-40d1", "type": "selectionEntryGroup"}
         ]
       },
       {
@@ -26445,6 +26936,16 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "5a75-d198-c576-2cb3",
+                        "childName": "[World Eaters]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
                       }
                     ]
                   }
@@ -26506,6 +27007,14 @@
             "hidden": false,
             "import": true,
             "targetId": "68bf-065d-ca7c-16dd",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "World Eaters Warlord Traits",
+            "id": "c138-b67e-ad57-b414",
+            "hidden": false,
+            "import": true,
+            "targetId": "3fa3-2d5b-bc2b-6f6e",
             "type": "selectionEntryGroup"
           }
         ]
@@ -27172,6 +27681,84 @@
                         "scope": "model",
                         "shared": true,
                         "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "World Eaters Wargear",
+            "id": "1111-fce9-2bb4-dc37",
+            "hidden": false,
+            "import": true,
+            "targetId": "c91b-ae99-52a4-7ba2",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "16e2-f582-924c-6c4e",
+                        "childName": "Chaos Champion",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "3e5b-c056-7d36-01f9",
+                        "childName": "Chaos Lord",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "modifiers": [
+                  {
+                    "affects": "e25f-09a5-c20e-7259",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "6dff-d1d6-7194-b1d0",
+                        "childName": "Power Axe",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "affects": "590a-d9a7-1724-cdba",
+                    "field": "hidden",
+                    "type": "set",
+                    "value": false,
+                    "conditions": [
+                      {
+                        "childId": "e38e-0c5b-3e05-b098",
+                        "childName": "Power Fist",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "model",
+                        "shared": true,
+                        "type": "atLeast",
                         "value": 1
                       }
                     ]
