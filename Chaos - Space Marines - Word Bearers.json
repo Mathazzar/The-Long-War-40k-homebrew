@@ -1,0 +1,4843 @@
+{
+  "catalogue": {
+    "name": "Chaos - Space Marines - Word Bearers",
+    "id": "ba94-fcae-98ba-440a",
+    "battleScribeVersion": "2.03",
+    "gameSystemId": "sys-a003-176c-de1f-4eba",
+    "gameSystemRevision": 24,
+    "library": true,
+    "publicationId": "37eb-0fd8-e0a6-560a",
+    "revision": 1,
+    "type": "catalogue",
+    "catalogueLinks": [
+      {"name": "Chaos - shared rules", "id": "be4f-7e12-41b3-b436", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
+      {"name": "Chaos - Chaos Daemons", "id": "1d2e-2c41-eedf-1964", "targetId": "d9aa-9c91-9dd0-6ef3", "type": "catalogue"}
+    ],
+    "categoryEntries": [
+      {"name": "[Word Bearers]", "id": "efad-eae5-01a9-5f40", "hidden": false},
+      {"name": "The Malefic Tome", "id": "f5e7-a3c8-3598-a35f", "hidden": true},
+      {"name": "Iconoclast Host", "id": "ba44-2a50-02cf-efb9", "hidden": false},
+      {
+        "name": "High Apostle Erebus",
+        "id": "e4a4-8056-fbd4-a6c8",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "d98e-1f3d-25f8-2cc5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      },
+      {
+        "name": "Black Cardinal Kor Phaeron",
+        "id": "a6ba-ab6f-b00b-c1c6",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "d113-4a16-7bab-1ed9",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ]
+      },
+      {"name": "Anointed", "id": "0447-f480-dbcf-1631", "hidden": false},
+      {"name": "Possessed Dreadnought", "id": "3d52-ec1d-5aad-fd93", "hidden": false},
+      {
+        "name": "Ashen Circle",
+        "id": "b641-b454-e76e-e18f",
+        "hidden": false,
+        "constraints": [{"id": "8a1b-0810-1048-3e91", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "8a1b-0810-1048-3e91",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "ba44-2a50-02cf-efb9",
+                "childName": "Iconoclast Host",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "TMT",
+        "id": "6d5f-66d5-448f-a419",
+        "hidden": true,
+        "constraints": [{"id": "1f35-343a-0280-1cbf", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}]
+      }
+    ],
+    "entryLinks": [
+      {
+        "name": "Nexus of Power",
+        "id": "a0ec-bd90-fdfa-540f",
+        "hidden": false,
+        "import": true,
+        "targetId": "ba4c-3178-5377-d916",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "40c1-cc77-df6e-58da", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daemon Prince",
+        "id": "8be6-29ce-ba2f-8f27",
+        "hidden": false,
+        "import": true,
+        "targetId": "828b-c729-39f5-88c4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "265d-4016-d810-c19e", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "58c9-c406-0551-966f",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "ba67-8477-7481-c9b1",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "ba3b-ac85-6fb4-9f94",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "2ee4-3d45-487b-9785",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "b2e3-eefe-24f0-f721",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "6285-aca7-b1ec-a40e", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bloodthirster",
+        "id": "44b4-f36b-c011-4482",
+        "hidden": false,
+        "import": true,
+        "targetId": "2cd2-3676-90fb-1ef4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "ef30-80f5-c1e2-a3aa", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "df51-f0b1-d47b-6dcd",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "0a15-7511-a322-5661",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "b964-08b9-4b77-d2cf",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "7cfc-abf4-a09b-eb5e",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "9686-fcca-7f52-2298",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "4708-4542-a0dc-5812", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Great Unclean One",
+        "id": "bf2f-bc9e-5297-affd",
+        "hidden": false,
+        "import": true,
+        "targetId": "5944-0401-1ea2-7ba5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "8b1e-6b9e-4dc0-3d2f", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "6292-8d00-af90-cd2c",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "0682-7469-4842-668d",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "c61d-d721-aa95-2d1f",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "d293-9d88-1daf-70b1",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "4c2d-89a0-3b46-0f7b",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "f24f-581a-a298-3930", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Keeper of Secrets",
+        "id": "bb51-e013-11a3-2732",
+        "hidden": false,
+        "import": true,
+        "targetId": "7a1b-5b0b-9c08-93a8",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "7816-6ea7-ac58-17eb", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "0641-0753-4585-d44a",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "89c6-3aa8-b304-2a1f",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "bed1-1cca-de5f-b1c8",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "5806-2f4e-c6e4-3064",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "7869-0bb7-7e4c-e1f7",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "d728-5ee9-2b1f-b4fc", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Lord of Change",
+        "id": "249c-4213-473e-ebd7",
+        "hidden": false,
+        "import": true,
+        "targetId": "e23d-3219-7e80-7a5a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "d715-af36-604b-4dfe", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "eedc-fa85-994e-208a",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "f829-c56f-5357-c5f7",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "59d6-82a3-ccc5-91f2",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "a123-5c46-abd8-f52b",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "e78e-3e71-18b6-aa3c",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "e8b8-c9d7-c4e1-2bee", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herald of Khorne",
+        "id": "7863-724e-c8f1-84f2",
+        "hidden": false,
+        "import": true,
+        "targetId": "d160-10ac-7916-42e9",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "cc19-e44a-ecfb-dd60", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "0c40-465d-5a54-bf67",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "8400-2499-4dd1-fc33",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "7328-2f02-ad4a-1c20",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "dfe1-b1d4-71e1-ca4e",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "0c0e-0931-8b9a-e97d",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "9428-c831-258b-8304", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herald of Nurgle",
+        "id": "6e41-8621-061b-9b5e",
+        "hidden": false,
+        "import": true,
+        "targetId": "078d-5848-620d-cb1a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "1a89-37b2-9f42-2fbf", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "dd09-6b81-25bb-a19e",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "9cc3-e7a1-acd4-40f3",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "e0d7-65cf-068e-552b",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "ac6f-c57e-11be-d87d",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "8d87-3fcc-5f22-c9fa",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "5bb4-6681-5818-bd37", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herald of Slaanesh",
+        "id": "c6f9-6c88-6d56-74be",
+        "hidden": false,
+        "import": true,
+        "targetId": "9b67-633e-f276-8443",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "e4f7-d164-0afb-2bc6", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "69e8-1808-a886-7dfd",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "12cb-9b2f-adc6-33cc",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "4ecc-06f3-88ee-d7cd",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "f595-1c27-3776-cd65",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "3c58-a0d0-5334-3f59",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "c6dc-76d7-466d-b4cd", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Herald of Tzeentch",
+        "id": "df87-3d39-d1e3-9816",
+        "hidden": false,
+        "import": true,
+        "targetId": "ddc6-e4e9-9ad9-cfac",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "bcff-588b-0acb-b540", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Warlord Traits",
+            "id": "ed60-c98a-961c-8051",
+            "defaultSelectionEntryId": "none",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "eb7a-d84b-0ce8-47b5",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Word Bearers Warlord Traits",
+                "id": "d4c0-d259-d932-6a27",
+                "hidden": false,
+                "import": true,
+                "targetId": "68bf-065d-ca7c-16dd",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "544d-0eb3-a4ab-4540",
+                    "childName": "Warlord",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Relic",
+            "id": "b2a9-1feb-2000-302e",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "6395-40e7-933e-4cc2",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {"name": "Word Bearers Relics", "id": "8f80-5dfd-0791-565c", "hidden": false, "import": true, "targetId": "683a-4d26-38a4-b9ed", "type": "selectionEntryGroup"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skarbrand",
+        "id": "30b7-9063-d029-05ac",
+        "hidden": false,
+        "import": true,
+        "targetId": "b0d2-7424-ce2d-ca5c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "0be1-46bc-9967-b154", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Rotigus Rainfather",
+        "id": "4e36-6e0b-9ac7-52ec",
+        "hidden": false,
+        "import": true,
+        "targetId": "49db-2579-ba8f-d359",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "3e68-5fc0-6548-bc5b", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shelaxi Hellbane",
+        "id": "ca83-4beb-f122-0feb",
+        "hidden": false,
+        "import": true,
+        "targetId": "7bfe-4252-a852-3027",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "0a3f-de79-308d-d863", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Kairos Fateweaver",
+        "id": "1c34-cb86-4a73-3929",
+        "hidden": false,
+        "import": true,
+        "targetId": "9780-90e5-2e56-8594",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "671f-0b3e-061e-0b1e", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Be’lakor",
+        "id": "f818-eb5c-6f7b-6172",
+        "hidden": false,
+        "import": true,
+        "targetId": "8f58-a32e-59cf-fe15",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "fa84-8167-5a62-9f72", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Samus",
+        "id": "6a2b-e137-b463-4682",
+        "hidden": false,
+        "import": true,
+        "targetId": "f989-a83d-c8af-2c79",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "3503-2791-9af0-ffa5", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Uraka the Warfiend",
+        "id": "8b37-8335-6e73-e4b0",
+        "hidden": false,
+        "import": true,
+        "targetId": "b689-773b-43d1-19a2",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "9aca-f7eb-40fc-b989", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cor’bax Utterblight",
+        "id": "6192-684f-dd27-5164",
+        "hidden": false,
+        "import": true,
+        "targetId": "dc43-8674-40d8-672a",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "90e7-26cc-b5df-dbb8", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skulltaker",
+        "id": "25bd-0e48-4398-bc26",
+        "hidden": false,
+        "import": true,
+        "targetId": "75d9-9b58-f718-0d9d",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "c79c-647f-3bbd-d4b5", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Epidemius",
+        "id": "c6c8-5623-2ef3-b9cf",
+        "hidden": false,
+        "import": true,
+        "targetId": "a99e-c034-0955-564c",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "7601-fa9a-9de6-a5ec", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Masque of Slaanesh",
+        "id": "aec5-65cc-40c9-fd35",
+        "hidden": false,
+        "import": true,
+        "targetId": "ada4-fdbc-b132-b6b5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "6143-11bd-7e45-b79f", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "The Changeling",
+        "id": "25b7-34cd-dedb-b6ab",
+        "hidden": false,
+        "import": true,
+        "targetId": "5f2a-37e6-7a34-7bd1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "9be2-c7f8-5073-e6e6", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Chaos Furies",
+        "id": "c8d2-d613-9abd-47f2",
+        "hidden": false,
+        "import": true,
+        "targetId": "5290-658e-ac3d-8357",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "9585-f4b5-9e28-35b9", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bloodletters",
+        "id": "27e4-0220-ed75-c209",
+        "hidden": false,
+        "import": true,
+        "targetId": "2d97-0658-56a8-bfa3",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "db36-9049-9697-7f3f", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plaguebearers",
+        "id": "2566-583d-27a1-a297",
+        "hidden": false,
+        "import": true,
+        "targetId": "b92d-a534-8158-09e0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "010f-bc5f-b419-481f", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nurglings",
+        "id": "e3dc-9e07-107d-8d70",
+        "hidden": false,
+        "import": true,
+        "targetId": "bd80-8311-1053-2a8e",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "16bd-ec93-578c-efe4", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daemonettes",
+        "id": "e948-1447-fca5-890b",
+        "hidden": false,
+        "import": true,
+        "targetId": "b380-ccb2-5f1f-1809",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "ec0b-9667-1182-e362", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Pink Horrors",
+        "id": "ebd3-205f-844d-f114",
+        "hidden": false,
+        "import": true,
+        "targetId": "f593-cac5-747e-a2ba",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "71b8-7f95-cf48-73c3", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daemon Brutes",
+        "id": "e7c2-3288-1d94-63af",
+        "hidden": false,
+        "import": true,
+        "targetId": "8ff3-88e9-28f5-6757",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "872e-c4f8-a4e3-78c0", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bloodcrushers",
+        "id": "3181-23cb-6448-8bfd",
+        "hidden": false,
+        "import": true,
+        "targetId": "3459-2d97-abc1-7faf",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "b63f-55ae-efae-2d7f", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plague Drones",
+        "id": "f3d4-f817-48d3-da8d",
+        "hidden": false,
+        "import": true,
+        "targetId": "64f0-36c3-71e3-1df5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "88a5-d563-9cf9-b2b4", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seekers of Slaanesh",
+        "id": "66f7-16a8-d3cc-58c0",
+        "hidden": false,
+        "import": true,
+        "targetId": "0a29-b841-d7dc-8b50",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "c5d7-7d83-93f1-ef6a", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Contorted Epitome",
+        "id": "5755-696d-fd86-e41d",
+        "hidden": false,
+        "import": true,
+        "targetId": "1536-cbb7-1f21-e13b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "45e0-dc34-93db-e0fc", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Flamers of Tzeentch",
+        "id": "765c-ae52-df51-bc40",
+        "hidden": false,
+        "import": true,
+        "targetId": "d028-d062-7886-d27b",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "2d35-4e15-0837-c503", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Karanak",
+        "id": "aaae-6fb5-c793-9f06",
+        "hidden": false,
+        "import": true,
+        "targetId": "6b87-ecab-1968-ece1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "ff47-7dbf-9e9d-642e", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Horticulus Slimux",
+        "id": "357c-ad2c-b4d7-2b20",
+        "hidden": false,
+        "import": true,
+        "targetId": "439e-af56-cc8f-deec",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "a9b0-38eb-51a6-e2f8", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Blue Scribes",
+        "id": "3a28-3525-ca50-a6ba",
+        "hidden": false,
+        "import": true,
+        "targetId": "1fef-f3e6-6ebe-ffe1",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "1052-5e85-84d5-18f0", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Flesh Hounds",
+        "id": "c6c4-c297-7776-27cc",
+        "hidden": false,
+        "import": true,
+        "targetId": "a402-b08b-d337-b6d6",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "00cc-3f7f-14c2-653d", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Beasts of Nurgle",
+        "id": "76fd-ade9-7ca7-ea01",
+        "hidden": false,
+        "import": true,
+        "targetId": "558b-2cee-683a-d580",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "0520-bf67-fecd-fcde", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Fiends of Slaanesh",
+        "id": "c62b-9918-de8f-a125",
+        "hidden": false,
+        "import": true,
+        "targetId": "0565-10b4-0500-81b4",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "6302-0290-8e5d-15de", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Seeker Chariot",
+        "id": "e1c4-85ca-7def-181e",
+        "hidden": false,
+        "import": true,
+        "targetId": "e1c9-3a53-1b26-9caa",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "6681-e51f-82a9-a2c2", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Screamers of Tzeentch",
+        "id": "da2e-556c-0fbc-d2f4",
+        "hidden": false,
+        "import": true,
+        "targetId": "db34-b378-741b-62d0",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "b963-a35a-04f4-c7ef", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Soul Grinder",
+        "id": "7a6e-e4af-ac93-c824",
+        "hidden": false,
+        "import": true,
+        "targetId": "0dd8-134b-02ae-faaf",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "8ffd-abba-ab46-4062", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skull Cannon",
+        "id": "5201-6392-c358-8852",
+        "hidden": false,
+        "import": true,
+        "targetId": "ed8f-b514-b986-51e7",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "4c37-2707-a10f-4e0e", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hellflayer Chariot",
+        "id": "be1f-287f-3cd8-969a",
+        "hidden": false,
+        "import": true,
+        "targetId": "6133-1e6e-8878-a1cb",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "679a-c516-f2da-6dbd", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Burning Chariot",
+        "id": "2268-e43e-ce62-9c55",
+        "hidden": false,
+        "import": true,
+        "targetId": "75d3-3998-29af-1a92",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "TMT", "id": "a588-b48c-ed42-0f78", "hidden": false, "primary": false, "targetId": "6d5f-66d5-448f-a419"}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "f5e7-a3c8-3598-a35f",
+                "childName": "The Malefic Tome",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "publications": [{"name": "Long War - Codex Supplement Word Bearers", "id": "37eb-0fd8-e0a6-560a", "hidden": false, "publisher": "5.0"}],
+    "sharedInfoGroups": [
+      {
+        "name": "Word Bearers",
+        "id": "2460-0974-785f-b966",
+        "hidden": false,
+        "rules": [
+          {
+            "name": "First in Devotion",
+            "id": "8ee3-be21-2452-8421",
+            "description": "Word Bearers units in your army must have a Mark of Chaos.",
+            "hidden": false,
+            "page": "3",
+            "publicationId": "37eb-0fd8-e0a6-560a"
+          },
+          {
+            "name": "Warriors of Faith",
+            "id": "2e59-5022-4397-c8d6",
+            "description": "A Word Bearers army gains the following benefits:\n• All Word Bearers units gain the Zealot special rule.\n• All Word Bearers units roll 3D6 for all Leadership Tests and take the two lowest results.\n• Word Bearers units Leadership (LD) characteristic may not be reduced below 6 as a result of any modifiers.",
+            "hidden": false,
+            "page": "3",
+            "publicationId": "37eb-0fd8-e0a6-560a"
+          }
+        ]
+      }
+    ],
+    "sharedProfiles": [
+      {
+        "name": "Tainted Power Sword",
+        "id": "3297-a954-5a77-9f74",
+        "hidden": false,
+        "page": "4",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "typeId": "8fa1-1cd9-5ae1-0e93",
+        "typeName": "Melee Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+          {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+          {"name": "Strength", "$text": "User", "typeId": "a10f-8fce-fc56-cafc"},
+          {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
+          {"name": "Rules", "$text": "Murderous Strike (6+)", "typeId": "cc29-b1e7-88e5-c90f"}
+        ]
+      },
+      {
+        "name": "Tainted Power Maul",
+        "id": "2593-cbf0-98a8-c68c",
+        "hidden": false,
+        "page": "4",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "typeId": "8fa1-1cd9-5ae1-0e93",
+        "typeName": "Melee Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+          {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+          {"name": "Strength", "$text": "+2", "typeId": "a10f-8fce-fc56-cafc"},
+          {"name": "AP", "$text": "3", "typeId": "65af-3e5a-1d24-5a74"},
+          {"name": "Rules", "$text": "Concussive,Murderous Strike (6+)", "typeId": "cc29-b1e7-88e5-c90f"}
+        ]
+      },
+      {
+        "name": "Warp Fire Pistol",
+        "id": "9e2c-3b33-0d86-d159",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "Pinning", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      },
+      {
+        "name": "Warp Fire Gun",
+        "id": "1060-50d1-3d51-67f3",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Rapid Fire", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "Pinning", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      },
+      {
+        "name": "Warp Fire Blaster",
+        "id": "13d0-bb48-5f71-22ff",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "2", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "Pinning", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      },
+      {
+        "name": "Warp Fire Cannon",
+        "id": "2983-a058-c77e-77fd",
+        "hidden": false,
+        "page": "5",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "36", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "Blast (Small), Pinning", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      }
+    ],
+    "sharedRules": [{"name": "Allegiance: Word Bearers", "id": "8c5a-83ed-e52c-67c8", "hidden": false, "page": "3", "publicationId": "37eb-0fd8-e0a6-560a"}],
+    "sharedSelectionEntries": [
+      {
+        "name": "Word Bearers",
+        "id": "71d6-cd2a-f9a5-7ebd",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Word Bearers", "id": "ea3b-6b52-bfad-dc17", "hidden": false, "targetId": "2460-0974-785f-b966", "type": "infoGroup"}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "modifiers": [
+              {"field": "category", "scope": "force", "type": "add", "value": "efad-eae5-01a9-5f40"},
+              {"affects": "entries.efad-eae5-01a9-5f40", "field": "add-info", "scope": "force", "type": "add", "value": "2460-0974-785f-b966"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Vor Negreth",
+        "id": "b801-ef1b-0735-017d",
+        "hidden": false,
+        "import": true,
+        "page": "4",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "upgrade",
+        "constraints": [{"id": "280b-17cb-27b3-24ed", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+        "entryLinks": [
+          {
+            "name": "Narthecium",
+            "id": "acc8-a489-a34f-e2a3",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "f239-97a0-fdf2-e8c2",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "b9c8-1d93-2e71-68ee-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "b9c8-1d93-2e71-68ee-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "280b-17cb-27b3-24ed",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "ba44-2a50-02cf-efb9",
+                "childName": "Iconoclast Host",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Vor Negreth",
+            "id": "7ba1-227a-4498-f56e",
+            "description": "A Chaos Champion with this upgrade gains a Narthecium which grants the equipped model and its attached unit the Feel no Pain (5+) special rule. The upgraded model also gains the Preferred Enemy (Space Marines).",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Hexagramatic Wards",
+        "id": "4b8e-0e3c-05dc-d73f",
+        "hidden": false,
+        "import": true,
+        "page": "4",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "upgrade",
+        "constraints": [{"id": "1a3b-f737-2569-6ffc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "rules": [
+          {
+            "name": "Hexagramatic Wards",
+            "id": "de54-59fb-fd25-2ed2",
+            "description": "A model with this wargear gains the Indomitable Spirit (5+) special rule.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Axe-Rake",
+        "id": "a2c2-a278-c91c-ca66",
+        "hidden": false,
+        "import": true,
+        "page": "5",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Axe-Rake",
+            "id": "6788-68b2-8f2a-fc1b",
+            "hidden": false,
+            "typeId": "8fa1-1cd9-5ae1-0e93",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+              {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+              {"name": "Strength", "$text": "+1", "typeId": "a10f-8fce-fc56-cafc"},
+              {"name": "AP", "$text": "5", "typeId": "65af-3e5a-1d24-5a74"},
+              {"name": "Rules", "$text": "Shred, Rending (6+)", "typeId": "cc29-b1e7-88e5-c90f"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Tainted Power Sword",
+        "id": "d1ad-ea61-bfa1-c8d1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Tainted Power Sword", "id": "fc83-462c-5660-3d84", "hidden": false, "targetId": "3297-a954-5a77-9f74", "type": "profile"}]
+      },
+      {
+        "name": "Tainted Power Maul",
+        "id": "8b4e-bacb-587d-3f34",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Tainted Power Maul", "id": "1cef-ca8e-38a9-a8a8", "hidden": false, "targetId": "2593-cbf0-98a8-c68c", "type": "profile"}]
+      },
+      {
+        "name": "Warp Fire Pistol",
+        "id": "b18e-93b6-bd7a-6786",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Warp Fire Pistol", "id": "2731-221f-4e1d-9c05", "hidden": false, "targetId": "9e2c-3b33-0d86-d159", "type": "profile"}]
+      },
+      {
+        "name": "Warp Fire Gun",
+        "id": "b5f6-8d3b-bae9-f75e",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Warp Fire Gun", "id": "c2f2-f5a3-2b78-5108", "hidden": false, "targetId": "1060-50d1-3d51-67f3", "type": "profile"}]
+      },
+      {
+        "name": "Warp Fire Blaster",
+        "id": "b4c9-13d9-459d-46fb",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Warp Fire Blaster", "id": "8fb3-153d-216f-f720", "hidden": false, "targetId": "13d0-bb48-5f71-22ff", "type": "profile"}]
+      },
+      {
+        "name": "Warp Fire Cannon",
+        "id": "25e6-41fc-77ba-64a1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "infoLinks": [{"name": "Warp Fire Cannon", "id": "c47d-b023-9a5a-7801", "hidden": false, "targetId": "2983-a058-c77e-77fd", "type": "profile"}]
+      },
+      {
+        "name": "Latent Powers",
+        "id": "7ef2-5be5-9c0d-8e45",
+        "hidden": false,
+        "import": true,
+        "page": "9",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "upgrade",
+        "modifiers": [{"field": "category", "scope": "unit", "type": "add", "value": "4e4d-1694-c7c7-88b1"}],
+        "rules": [
+          {
+            "name": "Latent Powers",
+            "id": "f165-282d-7f04-7399",
+            "description": "A Warlord with this Warlord trait gains the Psyker (x) special rule. If the Warlord already has the Psyker (x) special rule, increase the value of (x) by 1.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "The Voice of Lorgar",
+        "id": "430f-51bc-d75d-0b67",
+        "hidden": false,
+        "import": true,
+        "page": "9",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "upgrade",
+        "rules": [
+          {
+            "name": "The Voice of Lorgar",
+            "id": "3fc3-59dc-4069-0f51",
+            "description": "All friendly units within 18” of a model with this Warlord trait count as scoring 1 additional Wound for the purposes of Combat Resolution. In addition, friendly units within 18” of a model with this Warlord Trait may re-roll Pinning and Panic tests.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Unbreakable Devotion",
+        "id": "deb6-e3e8-4ed3-61b9",
+        "hidden": false,
+        "import": true,
+        "page": "9",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "upgrade",
+        "rules": [
+          {
+            "name": "Unbreakable Devotion",
+            "id": "2172-5273-a783-c4e2",
+            "description": "A Warlord with this trait gains the Indomitable Spirit (3+) special rule. In addition, the Warlord automatically passes all Pinning and Panic tests.",
+            "hidden": false
+          }
+        ]
+      },
+      {
+        "name": "Ashen Circle",
+        "id": "f821-5b00-4bba-cdc5",
+        "hidden": false,
+        "import": true,
+        "type": "model",
+        "entryLinks": [
+          {
+            "name": "Axe-Rake",
+            "id": "71e1-23b3-fa38-ff61",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "a2c2-a278-c91c-ca66",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "eae9-2639-49bc-0f20-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "eae9-2639-49bc-0f20-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Chaos Runes",
+            "id": "c4ca-5b5a-c68f-6e88",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "eb0b-0cfe-0bbd-8eac",
+            "type": "selectionEntry",
+            "constraints": [{"id": "3b39-8b34-d7a9-bb46", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          },
+          {
+            "name": "Hexagramatic Wards",
+            "id": "b665-7aba-46c0-3abc",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "4b8e-0e3c-05dc-d73f",
+            "type": "selectionEntry",
+            "constraints": [{"id": "0223-a11a-7b4f-7299", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          },
+          {
+            "name": "Jump Pack",
+            "id": "b4b0-2f5a-f0e1-e75a",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "6029-ff30-bd91-9976",
+            "type": "selectionEntry",
+            "constraints": [{"id": "2e7a-2227-d24c-76dc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          },
+          {
+            "name": "Power Armour",
+            "id": "19d6-5e5a-f5ea-8b69",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "8eb8-a457-ad6c-9266",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "1d5a-8c96-adc3-d59b-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1d5a-8c96-adc3-d59b-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Hand Flamer",
+            "id": "6198-b870-aba9-bfb1",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "be5e-26aa-f44a-412c",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "efc9-c85b-b935-a45a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "efc9-c85b-b935-a45a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          }
+        ],
+        "profiles": [
+          {
+            "name": "Ashen Circle",
+            "id": "5f04-3ad3-41ab-fd33",
+            "hidden": false,
+            "typeId": "8460-92c9-82af-a787",
+            "typeName": "Unit",
+            "characteristics": [
+              {"name": "M", "$text": "12", "typeId": "e165-c63b-1720-081f"},
+              {"name": "WS", "$text": "4", "typeId": "bc69-d61f-afa3-0ebd"},
+              {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+              {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+              {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+              {"name": "W", "$text": "2", "typeId": "85c9-0630-c2cc-126e"},
+              {"name": "A", "$text": "2", "typeId": "a07e-368b-351c-bc54"},
+              {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+              {"name": "LD", "$text": "8", "typeId": "bc55-c58d-b53a-233c"},
+              {"name": "Sv", "$text": "3", "typeId": "c9ff-af68-092c-c4b3"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Anointed",
+        "id": "3082-e870-46d2-b1ed",
+        "hidden": false,
+        "import": true,
+        "page": "16",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "31bd-55b6-d019-f75c", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Infantry", "id": "d88e-a098-afce-8ca8", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Faction: Chaos Space Marines", "id": "e912-9e7f-8694-fc23", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "eedd-66dd-ac80-168f", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Word Bearers]", "id": "e9ea-51f3-7de9-ccf3", "hidden": false, "primary": false, "targetId": "efad-eae5-01a9-5f40"},
+          {"name": "Vetrans", "id": "0fd5-f2a9-15fe-a57e", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
+          {"name": "Terminator", "id": "f911-f590-f614-c673", "hidden": false, "primary": false, "targetId": "b2b5-3d4c-75aa-f071"},
+          {"name": "M31", "id": "b4e1-6330-e661-3c58", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Anointed", "id": "d896-b791-5536-afb8", "hidden": false, "primary": false, "targetId": "0447-f480-dbcf-1631"},
+          {"name": "Daemon", "id": "6698-5239-2ceb-18a0", "hidden": false, "primary": false, "targetId": "0ce8-e702-158f-a98d"}
+        ],
+        "constraints": [{"id": "9887-7f7e-7684-fddf", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 55}],
+        "entryLinks": [
+          {
+            "name": "Prayers to the Dark Gods",
+            "id": "f800-a53a-811e-42f7",
+            "hidden": false,
+            "import": true,
+            "targetId": "4d66-041c-4443-36d3",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "Mark of Chaos",
+            "id": "3cd2-a2bc-ffe2-423b",
+            "hidden": false,
+            "import": true,
+            "targetId": "315a-a494-99c4-d7f0",
+            "type": "selectionEntryGroup",
+            "constraints": [{"id": "0216-3acf-8136-e45e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Deep Strike", "id": "0c35-d4b0-3e4d-e5ba", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"},
+          {"name": "Bulky (x)", "id": "6b6c-e2dd-f8bf-af19", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "e657-dce7-e9f2-e2d7", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Priest (x)", "id": "429f-49f4-dfca-fe66", "hidden": false, "targetId": "beb9-b346-8f52-63fe", "type": "rule"},
+          {"name": "Allegiance: Word Bearers", "id": "90c7-a707-7d8b-cb39", "hidden": false, "targetId": "8c5a-83ed-e52c-67c8", "type": "rule"},
+          {"name": "Daemon", "id": "c46d-4e41-aa1a-c36e", "hidden": false, "targetId": "be8b-3155-d9be-22da", "type": "rule"},
+          {"name": "Relentless", "id": "14b1-f91c-7130-3bf5", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Chosen of Chaos",
+            "id": "edb1-903b-afcd-834e",
+            "description": "Each Anointed unit in your army always makes a roll on the Chaos Boon chart at the beginning of the battle. This does not count towards the number of Chaos Boons your army may have.",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Anointed",
+            "id": "7897-56e5-fc30-fa47",
+            "defaultAmount": "5",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "44db-f3cf-e23c-0afb", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 5},
+              {"id": "4e14-adee-8fca-5fc0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 10}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 41}],
+            "entryLinks": [
+              {
+                "name": "Hexagramatic Wards",
+                "id": "ae04-ebf3-f6aa-54a4",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "4b8e-0e3c-05dc-d73f",
+                "type": "selectionEntry",
+                "constraints": [{"id": "54fd-f67d-5870-7e05", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              },
+              {
+                "name": "Indomitus Terminator Armour",
+                "id": "76f2-5969-a9da-3ea8",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "5048-d77b-37d4-15b9",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "cb4b-2f72-f49a-d34d-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "cb4b-2f72-f49a-d34d-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Anointed",
+                "id": "5720-0423-b0df-eee6",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "7", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "5", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "5", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "2", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "2", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "9", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Combi-Bolter",
+                "id": "82f0-f21a-cfac-9247",
+                "collapsible": true,
+                "defaultSelectionEntryId": "6e76-2028-432b-eba8",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "4681-bc51-c891-cac7-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "4681-bc51-c891-cac7-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Warp Fire Cannon",
+                    "id": "2fb4-97ff-154d-be95",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "25e6-41fc-77ba-64a1",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "a970-fcb4-a0da-45cc", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 23}],
+                    "modifiers": [
+                      {
+                        "field": "a970-fcb4-a0da-45cc",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
+                      },
+                      {
+                        "field": "a970-fcb4-a0da-45cc",
+                        "type": "decrement",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "4b58-2b09-3805-2dab",
+                            "childName": "Heavy Flamer",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "9c2e-1997-f72b-5b1e",
+                            "childName": "Reaper Autocannon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "b4c9-13d9-459d-46fb",
+                            "childName": "Warp Fire Blaster",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {"name": "Combi Bolter", "id": "6e76-2028-432b-eba8", "hidden": false, "import": true, "targetId": "b729-3d1e-1672-516b", "type": "selectionEntry"},
+                  {
+                    "name": "Heavy Flamer",
+                    "id": "4d4b-8d2c-a4ae-fda1",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4b58-2b09-3805-2dab",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "c91d-da5e-c366-913b", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+                    "modifiers": [
+                      {
+                        "field": "c91d-da5e-c366-913b",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
+                      },
+                      {
+                        "field": "c91d-da5e-c366-913b",
+                        "type": "decrement",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "9333-0141-297a-c04a",
+                            "childName": "Warp Fire Cannon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "9c2e-1997-f72b-5b1e",
+                            "childName": "Reaper Autocannon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "b4c9-13d9-459d-46fb",
+                            "childName": "Warp Fire Blaster",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Reaper Autocannon",
+                    "id": "560d-354e-8517-203b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "9c2e-1997-f72b-5b1e",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "99ac-96f4-59ae-cb44", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+                    "modifiers": [
+                      {
+                        "field": "99ac-96f4-59ae-cb44",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
+                      },
+                      {
+                        "field": "99ac-96f4-59ae-cb44",
+                        "type": "decrement",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "9333-0141-297a-c04a",
+                            "childName": "Warp Fire Cannon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "4b58-2b09-3805-2dab",
+                            "childName": "Heavy Flamer",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "b4c9-13d9-459d-46fb",
+                            "childName": "Warp Fire Blaster",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Warp Fire Blaster",
+                    "id": "412c-199e-02ce-6e5b",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "b4c9-13d9-459d-46fb",
+                    "type": "selectionEntry",
+                    "constraints": [{"id": "60ca-c71b-196f-c2b4", "field": "selections", "includeChildSelections": true, "scope": "unit", "shared": true, "type": "max", "value": 0}],
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 13}],
+                    "modifiers": [
+                      {
+                        "field": "60ca-c71b-196f-c2b4",
+                        "type": "increment",
+                        "value": 1,
+                        "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 5}]
+                      },
+                      {
+                        "field": "60ca-c71b-196f-c2b4",
+                        "type": "decrement",
+                        "value": 1,
+                        "repeats": [
+                          {
+                            "childId": "9333-0141-297a-c04a",
+                            "childName": "Warp Fire Cannon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "4b58-2b09-3805-2dab",
+                            "childName": "Heavy Flamer",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          },
+                          {
+                            "childId": "9c2e-1997-f72b-5b1e",
+                            "childName": "Reaper Autocannon",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "repeats": 1,
+                            "roundUp": false,
+                            "scope": "unit",
+                            "shared": true,
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "name": "Lightning Claws",
+                    "id": "5899-c8e4-2181-5a89",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "7387-4d1b-e3e4-b301",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                    "modifiers": [
+                      {
+                        "field": "error",
+                        "type": "add",
+                        "value": "{model} must exchange its power maul for {this} to exchange its combi bolter for {this}",
+                        "conditions": [
+                          {
+                            "childId": "7387-4d1b-e3e4-b301",
+                            "childName": "Lightning Claws",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "model",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 2
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Tainted Power Maul",
+                "id": "5d37-0965-60d1-2e2f",
+                "collapsible": true,
+                "defaultSelectionEntryId": "f5f1-9d93-10e3-410a",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "a837-c8ed-3549-dcf9-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "a837-c8ed-3549-dcf9-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Chainfist",
+                    "id": "edd0-b2f8-3b3b-3c6e",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d8ec-e3b8-112b-1e9d",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+                  },
+                  {"name": "Tainted Power Maul", "id": "f5f1-9d93-10e3-410a", "hidden": false, "import": true, "targetId": "8b4e-bacb-587d-3f34", "type": "selectionEntry"},
+                  {"name": "Tainted Power Sword", "id": "3e7e-dd37-a004-62cb", "hidden": false, "import": true, "targetId": "d1ad-ea61-bfa1-c8d1", "type": "selectionEntry"},
+                  {"name": "Power Axe", "id": "589d-dcdb-b8f4-cb64", "hidden": false, "import": true, "targetId": "6dff-d1d6-7194-b1d0", "type": "selectionEntry"},
+                  {"name": "Lightning Claws", "id": "3b21-a989-c4b8-af77", "hidden": false, "import": true, "targetId": "7387-4d1b-e3e4-b301", "type": "selectionEntry"},
+                  {
+                    "name": "Power Fist",
+                    "id": "c51e-4929-a998-8ef8",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "e38e-0c5b-3e05-b098",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
+                  },
+                  {
+                    "name": "Thunder Hammer",
+                    "id": "8108-cf3a-5bdb-7041",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "4e5d-8e80-1671-f1f9",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ashen Circle",
+        "id": "d470-3db9-8b8b-a423",
+        "hidden": false,
+        "import": true,
+        "page": "18",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Fast", "id": "0110-243d-0091-4f4b", "hidden": false, "primary": true, "targetId": "d22f-83a4-1032-2783"},
+          {"name": "Infantry", "id": "5772-cde3-4302-3c36", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Faction: Chaos Space Marines", "id": "fb81-0035-a805-c368", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "2c24-4888-392e-c057", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "[Word Bearers]", "id": "6469-9007-aec4-3bd5", "hidden": false, "primary": false, "targetId": "efad-eae5-01a9-5f40"},
+          {"name": "Vetrans", "id": "2951-3cc8-75a3-2d23", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
+          {"name": "M31", "id": "58af-2797-fe50-404b", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Ashen Circle", "id": "58b5-09b5-6711-7917", "hidden": false, "primary": false, "targetId": "b641-b454-e76e-e18f"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 37}],
+        "entryLinks": [
+          {
+            "name": "Ashen Circle",
+            "id": "eb16-dbff-7b3a-5830",
+            "defaultAmount": "5",
+            "hidden": false,
+            "targetId": "f821-5b00-4bba-cdc5",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "3885-a9ba-50de-d797", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 5},
+              {"id": "b336-ae07-433b-5c45", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 10}
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 37}]
+          },
+          {
+            "name": "Mark of Chaos",
+            "id": "5a4a-2482-5464-68cf",
+            "hidden": false,
+            "import": true,
+            "targetId": "315a-a494-99c4-d7f0",
+            "type": "selectionEntryGroup",
+            "constraints": [{"id": "177e-eab9-03cb-a0d6", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          },
+          {
+            "name": "Ashen Circle",
+            "id": "d0a7-73e1-c4bb-7145",
+            "comment": "Aspiring Champion",
+            "defaultAmount": "1",
+            "hidden": false,
+            "targetId": "f821-5b00-4bba-cdc5",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "6c1f-21b2-f791-64df-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "6c1f-21b2-f791-64df-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "profiles.Unit", "field": "bc55-c58d-b53a-233c", "scope": "model", "type": "increment", "value": 1},
+                  {"field": "name", "scope": "model", "type": "set", "value": "Aspiring Champion"},
+                  {"affects": "profiles.Unit", "field": "name", "scope": "model", "type": "set", "value": "Aspiring Champion"},
+                  {"affects": "profiles.Unit", "field": "a07e-368b-351c-bc54", "scope": "model", "type": "increment", "value": 1}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Force Organization: Troop",
+            "id": "e530-d32e-6658-232f",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "ba44-2a50-02cf-efb9",
+                    "childName": "Iconoclast Host",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Bulky (x)", "id": "dc95-0b6d-f184-ccf5", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "d27c-593c-a2ae-59f5", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Hammer of Wrath (x)", "id": "7acc-1d70-9e9a-298c", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+          {"name": "Allegiance: Word Bearers", "id": "d443-d3b6-faa6-cbfe", "hidden": false, "targetId": "8c5a-83ed-e52c-67c8", "type": "rule"},
+          {"name": "Fly", "id": "1cef-daca-3634-e858", "hidden": false, "targetId": "6848-5598-edc5-a56f", "type": "rule"},
+          {"name": "Deep Strike", "id": "4dbb-deab-2a57-d252", "hidden": false, "targetId": "f6e5-a558-a82c-5982", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Black Cardinal Kor Phaeron",
+        "id": "b624-5c4c-0681-c6df",
+        "hidden": false,
+        "import": true,
+        "page": "15",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "HQ", "id": "071c-c3d6-dd66-7ea6", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
+          {"name": "Infantry", "id": "8ada-8aad-0449-a017", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Faction: Chaos Space Marines", "id": "6b78-9ec0-e604-7cb5", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "f5eb-8398-cd69-c010", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "Character", "id": "e1f3-fdbb-32a8-b05b", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"},
+          {"name": "[Word Bearers]", "id": "56ac-986d-99c0-8a24", "hidden": false, "primary": false, "targetId": "efad-eae5-01a9-5f40"},
+          {"name": "Priest", "id": "a303-b7b2-3c4e-ad23", "hidden": false, "primary": false, "targetId": "f41c-295d-a9b1-b72c"},
+          {"name": "M31", "id": "966e-0f80-b005-e298", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Unique", "id": "d726-d616-58da-041f", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
+          {"name": "Black Cardinal Kor Phaeron", "id": "5517-603b-37ef-52ef", "hidden": false, "primary": false, "targetId": "a6ba-ab6f-b00b-c1c6"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 120}],
+        "entryLinks": [
+          {
+            "name": "Prayers to the Dark Gods",
+            "id": "af96-c099-99da-fe13",
+            "hidden": false,
+            "import": true,
+            "targetId": "4d66-041c-4443-36d3",
+            "type": "selectionEntryGroup"
+          },
+          {
+            "name": "The Voice of Lorgar",
+            "id": "f964-f759-9e2a-fe52",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "430f-51bc-d75d-0b67",
+            "type": "selectionEntry",
+            "constraints": [
+              {"id": "461a-5fba-5692-8e53-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "461a-5fba-5692-8e53-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ]
+          },
+          {
+            "name": "Hexagramatic Wards",
+            "id": "561c-3727-0bc6-0df1",
+            "hidden": false,
+            "import": true,
+            "targetId": "4b8e-0e3c-05dc-d73f",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Allegiance: Word Bearers", "id": "e93e-3470-12d9-df6c", "hidden": false, "targetId": "8c5a-83ed-e52c-67c8", "type": "rule"},
+          {"name": "Adamantine Will", "id": "3bff-d507-ff28-a843", "hidden": false, "targetId": "1f0e-f701-bd3a-3894", "type": "rule"},
+          {"name": "Hatred (x)", "id": "d079-c42a-7002-d1e7", "hidden": false, "targetId": "f482-402e-8720-2134", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "85d3-907a-ed3b-6dd6", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Priest (x)", "id": "6123-7650-f9e3-92e9", "hidden": false, "targetId": "beb9-b346-8f52-63fe", "type": "rule"},
+          {"name": "Stubborn", "id": "397a-e360-e2a3-0ae7", "hidden": false, "targetId": "92a5-e1cd-daac-bd41", "type": "rule"},
+          {"name": "Character", "id": "7f7e-6c75-2031-7de5", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
+          {"name": "Relentless", "id": "9a93-1c23-7672-0f1a", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Slow and purposeful", "id": "2cdb-626a-8459-bfe4", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"},
+          {"name": "Bulky (x)", "id": "ddb1-fbe7-c50b-528f", "hidden": false, "targetId": "026a-aaa8-18ac-0d29", "type": "rule"},
+          {"name": "Feel no Pain", "id": "4609-907b-183f-46c3", "hidden": false, "targetId": "7f66-39f3-991c-573c", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "Rivals in faith",
+            "id": "81cb-5d73-44e0-284b",
+            "description": "You may not include the High Apostle Erebus in your army as part of any allied force. This unit has Hatred (High Apostle Erebus).",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Black Cardinal Kor Phaeron",
+            "id": "7e6b-fde9-3404-d9fc",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "4a6c-7205-436e-a54a-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "4a6c-7205-436e-a54a-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Lightning Claws",
+                "id": "3302-8ca5-45d2-3b89",
+                "defaultAmount": "2",
+                "hidden": false,
+                "import": true,
+                "targetId": "7387-4d1b-e3e4-b301",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "4ed4-9f2f-2e93-2cb1-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "4ed4-9f2f-2e93-2cb1-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ]
+              },
+              {
+                "name": "The Mark of Chaos Undivided",
+                "id": "a12b-8042-8f77-f92f",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "0b52-6f97-ed7d-d8a6",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "ceda-cd62-b031-1536-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "ceda-cd62-b031-1536-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Black Cardinal Kor Phaeron",
+                "id": "e8ce-55d8-5023-55a3",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "5", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "4", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "3", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "3", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "4", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "10", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Sigil of Corruption",
+                "id": "3a72-dd5f-ca51-ef99",
+                "comment": "todo: No profile provided in reference",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "8d5e-aed6-da3b-7534-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "8d5e-aed6-da3b-7534-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Digi Flamer",
+                "id": "4827-b9f2-1672-f439",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "d0a7-7cb7-4494-54e6-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "d0a7-7cb7-4494-54e6-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Digi Flamer",
+                    "id": "a83d-8e53-b7d6-e03e",
+                    "hidden": false,
+                    "typeId": "4425-e2ff-1ce0-83c1",
+                    "typeName": "Ranged Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+                      {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+                      {"name": "Range", "$text": "6", "typeId": "83a1-168d-3aa3-97f8"},
+                      {"name": "Strength", "$text": "3", "typeId": "4e85-0d56-33e2-acca"},
+                      {"name": "AP", "$text": "6", "typeId": "1fa3-547b-b56c-c34e"},
+                      {"name": "Rules", "$text": "Spray", "typeId": "ba87-19e9-d692-6e30"}
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "The Terminus Consolaris",
+                "id": "7979-4fbb-8529-8701",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "3e0d-4d51-4cb2-a986-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "3e0d-4d51-4cb2-a986-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "rules": [
+                  {
+                    "name": "The Terminus Consolaris",
+                    "id": "603d-ec0b-14b0-e127",
+                    "description": "This suit of ancient Cataphractii Armour designed for humans provides a 2+ Armour save and a 4+ Invulnerable save. The Wearer gains the Relentless, Bulky (2), Feel no Pain (5+), and Slow & Purposeful special rules. The wearers Movement (M) Characteristic is decreased by 1”. (This is included in the above profile)",
+                    "hidden": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "High Apostle Erebus",
+        "id": "5ec2-1159-8ef2-2a75",
+        "hidden": false,
+        "import": true,
+        "page": "14",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "HQ", "id": "509a-6612-db27-7f8e", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
+          {"name": "Infantry", "id": "4325-f2f0-3605-8f19", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Faction: Chaos Space Marines", "id": "2ecf-3b5b-3131-2cfe", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "8311-8190-474d-8d27", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "Character", "id": "270b-f24f-f4ce-da7b", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"},
+          {"name": "[Word Bearers]", "id": "f2b1-1132-dbf9-8e36", "hidden": false, "primary": false, "targetId": "efad-eae5-01a9-5f40"},
+          {"name": "Psyker", "id": "6b6d-32ad-8d3d-19ae", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
+          {"name": "Priest", "id": "c3c5-915b-eab5-67d6", "hidden": false, "primary": false, "targetId": "f41c-295d-a9b1-b72c"},
+          {"name": "M41", "id": "b607-30c3-0db1-ee37", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"},
+          {"name": "Unique", "id": "b04d-d817-d510-f3f1", "hidden": false, "primary": false, "targetId": "5537-d172-0654-67ea"},
+          {"name": "High Apostle Erebus", "id": "c8c6-05ef-2620-0875", "hidden": false, "primary": false, "targetId": "e4a4-8056-fbd4-a6c8"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 130}],
+        "entryLinks": [
+          {
+            "name": "Prayers to the Dark Gods",
+            "id": "a305-c587-85d9-734d",
+            "hidden": false,
+            "import": true,
+            "targetId": "4d66-041c-4443-36d3",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "infoLinks": [
+          {"name": "Character", "id": "f9e9-0ea6-8d1a-0fd0", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
+          {"name": "Allegiance: Word Bearers", "id": "5648-46bc-aec7-7992", "hidden": false, "targetId": "8c5a-83ed-e52c-67c8", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "a801-1288-e7d4-6aee", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Priest (x)", "id": "29a9-9721-0dd4-d77e", "hidden": false, "targetId": "beb9-b346-8f52-63fe", "type": "rule"},
+          {"name": "Psyker (x)", "id": "4a3f-7e04-5040-9144", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"},
+          {"name": "Indomitable Spirit (x+)", "id": "eaf0-b3a9-c2d8-daf2", "hidden": false, "targetId": "74b8-7376-0fc7-8b8f", "type": "rule"},
+          {"name": "Deny the Witch", "id": "c211-c4bd-146c-0a3b", "hidden": false, "targetId": "8c5a-f37c-9230-be38", "type": "rule"},
+          {"name": "Hatred (x)", "id": "53f3-5f77-d71c-3217", "hidden": false, "targetId": "f482-402e-8720-2134", "type": "rule"},
+          {"name": "Stubborn", "id": "49c3-9061-4452-b6a2", "hidden": false, "targetId": "92a5-e1cd-daac-bd41", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "rules": [
+          {
+            "name": "True Undivided",
+            "id": "82ac-a7e3-e0ea-061d",
+            "description": "At the beginning of each game, during the Deployment Step, you must select which of the following Marks of Chaos Erebus will benefit from that game. (The cost of the Mark is already included in the cost of this unit).\n\n• Mark of Chaos Undivided.\n• Mark of Khorne.\n• Mark of Nurgle.\n• Mark of Slaanesh.\n• Mark of Tzeentch.",
+            "hidden": false
+          },
+          {
+            "name": "Rivals in faith",
+            "id": "4fce-b0c2-cbe8-e05a",
+            "description": "You may not include the Black Cardinal Kor Phaeron in your army as part of any allied force. This unit has Hatred (Black Cardinal Kor Phaeron).",
+            "hidden": false
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "High Apostle Erebus",
+            "id": "3093-b66d-c3dc-b4bb",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "f595-cf43-98c8-3fa3-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "f595-cf43-98c8-3fa3-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Power Maul",
+                "id": "0f89-024c-928b-2414",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "2607-4972-6fde-3757",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "6c0e-52e2-50af-3554-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "6c0e-52e2-50af-3554-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Frag Grenades", "id": "e525-a9ce-f645-f01e", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
+              {"name": "Krak Grenades", "id": "f05e-8358-8b32-900f", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
+              {
+                "name": "Chaos Sigil",
+                "id": "a495-0345-a483-4b3f",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "3ef1-4a3f-8b3b-a400",
+                "type": "selectionEntry",
+                "constraints": [{"id": "ecd6-cf6b-7686-8b14", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              },
+              {
+                "name": "Power Armour",
+                "id": "c4b4-c3b0-ce20-0ab8",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "8eb8-a457-ad6c-9266",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "0745-9e67-253b-0b3b-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "0745-9e67-253b-0b3b-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {
+                "name": "Warp Fire Pistol",
+                "id": "c0d0-c608-635a-4407",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "b18e-93b6-bd7a-6786",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "67ce-9dd7-c632-8309-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "67ce-9dd7-c632-8309-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "High Apostle Erebus",
+                "id": "ee7a-46c9-0431-27fe",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "6", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "6", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "4", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "4", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "4", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "4", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "10", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "3", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Athame Dagger",
+                "id": "8156-030f-ea52-214f",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "f2a3-452c-ec81-8f86-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "f2a3-452c-ec81-8f86-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "profiles": [
+                  {
+                    "name": "Athame Dagger",
+                    "id": "d57a-282f-c1b5-0a23",
+                    "hidden": false,
+                    "typeId": "8fa1-1cd9-5ae1-0e93",
+                    "typeName": "Melee Weapons",
+                    "characteristics": [
+                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                      {"name": "Strength", "$text": "User", "typeId": "a10f-8fce-fc56-cafc"},
+                      {"name": "AP", "$text": "1", "typeId": "65af-3e5a-1d24-5a74"},
+                      {"name": "Rules", "$text": "Bane", "typeId": "cc29-b1e7-88e5-c90f"}
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Arch Heretic",
+            "id": "74d7-5125-2432-4380",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [
+              {"id": "94b0-fe16-0339-77f4-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "94b0-fe16-0339-77f4-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "rules": [
+              {
+                "name": "Arch Heretic",
+                "id": "8b88-2ad7-e5c1-a94d",
+                "description": "If this unit is your Warlord, you may re-roll Psychic Tests when attempting to cast Psychic Powers from the Daemonology Psychic Discipline. In addition, you may include units from Codex – Renegades & Heretics as part of your Primary Detachment.",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Possessed Contemptor Dreadnought",
+        "id": "e3d8-4eff-28e3-665b",
+        "hidden": false,
+        "import": true,
+        "page": "17",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "type": "unit",
+        "categoryLinks": [
+          {"name": "Elite", "id": "c3ba-747b-eacc-8d98", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"},
+          {"name": "Walker", "id": "2399-fa94-e438-cb2c", "hidden": false, "primary": false, "targetId": "38cd-8c36-35cb-d825"},
+          {"name": "Faction: Chaos Space Marines", "id": "f08e-69ee-6b86-e2b4", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "Chaos", "id": "7a2d-2c1a-1e46-f98a", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
+          {"name": "Vetrans", "id": "224a-1ba0-8edd-443a", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
+          {"name": "[Word Bearers]", "id": "5516-aa19-aa90-d520", "hidden": false, "primary": false, "targetId": "efad-eae5-01a9-5f40"},
+          {"name": "Dreadnought", "id": "fb2f-01f4-d578-018e", "hidden": false, "primary": false, "targetId": "66b5-9c89-b1b9-fdff"},
+          {"name": "Daemon", "id": "1e33-43f3-535f-082d", "hidden": false, "primary": false, "targetId": "0ce8-e702-158f-a98d"},
+          {"name": "M31", "id": "fce0-5b3e-3ecc-0593", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
+          {"name": "Possessed Dreadnought", "id": "797c-a8a8-c296-54b4", "hidden": false, "primary": false, "targetId": "3d52-ec1d-5aad-fd93"}
+        ],
+        "constraints": [{"id": "6c6a-5b46-790e-8197", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 140}],
+        "entryLinks": [
+          {
+            "name": "Mark of Chaos",
+            "id": "c8c3-59a7-c948-2ddb",
+            "hidden": false,
+            "import": true,
+            "targetId": "315a-a494-99c4-d7f0",
+            "type": "selectionEntryGroup",
+            "constraints": [{"id": "8a1b-42a9-ccc9-7bd0", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          },
+          {
+            "name": "Hexagramatic Wards",
+            "id": "956d-a383-eb8c-db2a",
+            "hidden": false,
+            "import": true,
+            "targetId": "4b8e-0e3c-05dc-d73f",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}]
+          }
+        ],
+        "infoLinks": [
+          {"name": "Feel no Pain", "id": "ec1e-4ca3-34e4-72b3", "hidden": false, "targetId": "7f66-39f3-991c-573c", "type": "rule"},
+          {"name": "Daemon", "id": "b303-8042-b090-eb9a", "hidden": false, "targetId": "be8b-3155-d9be-22da", "type": "rule"},
+          {"name": "Let the Galaxy Burn", "id": "4b65-ed60-2a47-3c55", "hidden": false, "targetId": "134b-7481-616b-feb6", "type": "rule"},
+          {"name": "Relentless", "id": "85e8-ba0e-59c6-7957", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Allegiance: Word Bearers", "id": "6833-6fa3-4c81-241a", "hidden": false, "targetId": "8c5a-83ed-e52c-67c8", "type": "rule"},
+          {"name": "Firing Protocols (x)", "id": "56c7-bef3-3bb1-82bd", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+          {"name": "Hammer of Wrath (x)", "id": "a368-9d01-eec2-eb9b", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Possessed Contemptor Dreadnought",
+            "id": "fcdf-6646-4161-6316",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "type": "model",
+            "constraints": [
+              {"id": "fbe6-87d3-3857-f3f5-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "fbe6-87d3-3857-f3f5-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "entryLinks": [
+              {
+                "name": "Warp Fire Blaster",
+                "id": "d107-83d5-1c26-7274",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "b4c9-13d9-459d-46fb",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "e4b1-5714-1721-842b-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "e4b1-5714-1721-842b-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              },
+              {"name": "Dreadnought Plate", "id": "648b-e6a3-4e9f-ab3d", "hidden": false, "import": true, "targetId": "4d42-d3d4-8133-9643", "type": "selectionEntry"},
+              {
+                "name": "Warp Fire Cannon",
+                "id": "96f9-0916-a02c-5860",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "targetId": "25e6-41fc-77ba-64a1",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "7faa-d045-6abf-5d3b-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "7faa-d045-6abf-5d3b-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Possessed Contemptor Dreadnought",
+                "id": "0d9c-3330-808e-10d2",
+                "hidden": false,
+                "typeId": "8460-92c9-82af-a787",
+                "typeName": "Unit",
+                "characteristics": [
+                  {"name": "M", "$text": "9", "typeId": "e165-c63b-1720-081f"},
+                  {"name": "WS", "$text": "5", "typeId": "bc69-d61f-afa3-0ebd"},
+                  {"name": "BS", "$text": "5", "typeId": "f7cb-9e55-a62c-25ed"},
+                  {"name": "S", "$text": "7", "typeId": "0ad1-8e51-6f8f-ec14"},
+                  {"name": "T", "$text": "7", "typeId": "86ae-bb7f-c781-56b5"},
+                  {"name": "W", "$text": "4", "typeId": "85c9-0630-c2cc-126e"},
+                  {"name": "A", "$text": "3", "typeId": "a07e-368b-351c-bc54"},
+                  {"name": "I", "$text": "4", "typeId": "6bc7-a391-2ba3-44f9"},
+                  {"name": "LD", "$text": "8", "typeId": "bc55-c58d-b53a-233c"},
+                  {"name": "Sv", "$text": "2", "typeId": "c9ff-af68-092c-c4b3"}
+                ]
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Daemon Enhanced Atomantic Shielding",
+                "id": "5819-7543-b582-03b1",
+                "defaultAmount": "1",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "constraints": [
+                  {"id": "2a4b-00ac-b1ad-6720-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+                  {"id": "2a4b-00ac-b1ad-6720-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+                ],
+                "rules": [
+                  {
+                    "name": "Daemon Enhanced Atomantic Shielding",
+                    "id": "803c-2486-d8d7-8ea9",
+                    "description": "his confers a 4+ Invulnerable save. When a model with this wargear is slain and removed from play, the model suffers an Explodes result per the Vehicle damage chart before it is removed from play.",
+                    "hidden": false
+                  }
+                ]
+              }
+            ],
+            "selectionEntryGroups": [
+              {
+                "name": "Dreadnought Close Combat Weapon",
+                "id": "6b83-eb68-007d-482a",
+                "defaultSelectionEntryId": "571b-8fe4-f600-bcf0",
+                "hidden": false,
+                "constraints": [
+                  {
+                    "id": "c476-c5cc-db82-4f23-min",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 1
+                  },
+                  {
+                    "id": "c476-c5cc-db82-4f23-max",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "max",
+                    "value": 1
+                  }
+                ],
+                "entryLinks": [
+                  {
+                    "name": "Chainfist",
+                    "id": "c750-fb96-cae4-25b4",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d8ec-e3b8-112b-1e9d",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+                  },
+                  {
+                    "name": "Dreadnought Close Combat weapon",
+                    "id": "571b-8fe4-f600-bcf0",
+                    "hidden": false,
+                    "import": true,
+                    "targetId": "d8c2-346b-04dd-3d87",
+                    "type": "selectionEntry"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sharedSelectionEntryGroups": [
+      {
+        "name": "Word Bearers Wargear",
+        "id": "0feb-5e18-9c56-a16b",
+        "comment": "unit",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Hexagramatic Wards",
+            "id": "371d-46c3-bd13-a573",
+            "hidden": false,
+            "import": true,
+            "targetId": "4b8e-0e3c-05dc-d73f",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "cbdc-411c-cf55-3186",
+                "type": "increment",
+                "value": 2,
+                "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 1}]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "warning",
+            "scope": "unit",
+            "type": "add",
+            "value": "{unit} must have a Mark of Chaos",
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "efad-eae5-01a9-5f40",
+                    "childName": "[Word Bearers]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "8cbd-930e-704b-b337",
+                    "childName": "The Mark of Tzeentch",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  },
+                  {
+                    "childId": "0b52-6f97-ed7d-d8a6",
+                    "childName": "The Mark of Chaos Undivided",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  },
+                  {
+                    "childId": "d7c9-bd72-2650-52d3",
+                    "childName": "The Mark of Khorne",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  },
+                  {
+                    "childId": "a70f-07f4-5c21-cc20",
+                    "childName": "The Mark of Nurgle",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  },
+                  {
+                    "childId": "7e6c-73ce-f18e-2f52",
+                    "childName": "The Mark of Slaanesh",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Priest (1)",
+            "id": "c2bb-97c9-4145-4d3a",
+            "hidden": true,
+            "import": true,
+            "type": "upgrade",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "entryLinks": [
+              {
+                "name": "Prayers to the Dark Gods",
+                "id": "f006-b396-4e24-85a3",
+                "hidden": false,
+                "import": true,
+                "targetId": "4d66-041c-4443-36d3",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "infoLinks": [{"name": "Priest (x)", "id": "6e26-3783-052f-87a5", "hidden": false, "targetId": "beb9-b346-8f52-63fe", "type": "rule"}],
+            "modifiers": [{"field": "category", "scope": "unit", "type": "add", "value": "f41c-295d-a9b1-b72c"}],
+            "rules": [
+              {
+                "name": "Priest (1)",
+                "id": "ef1d-2f17-f7a5-aa57",
+                "description": "The unit only benefits from the Priest (x) special rule while the Aspiring Champion is alive.",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Word Bearers Rites of War",
+        "id": "5bc4-414f-d594-bcc2",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Iconoclast Host",
+            "id": "5c9e-70a2-ea81-a7cb",
+            "hidden": false,
+            "import": true,
+            "page": "11",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"field": "category", "scope": "force", "type": "add", "value": "ba44-2a50-02cf-efb9"},
+                  {"affects": "entries.0177-02e2-2373-23eb", "field": "add-info", "scope": "force", "type": "add", "value": "3e7a-0247-41cd-6980"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "error",
+                "scope": "force",
+                "type": "add",
+                "value": "Your army must include 1 unit with the Daemon special rule.",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "5c9e-70a2-ea81-a7cb",
+                        "childName": "Iconoclast Host",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0ce8-e702-158f-a98d",
+                        "childName": "Daemon",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notEqualTo",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Word Bearers Relics",
+        "id": "683a-4d26-38a4-b9ed",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "The Crused Crozius",
+            "id": "877d-81c2-8aec-2767",
+            "hidden": false,
+            "import": true,
+            "page": "7",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "9024-68ec-c43f-8c22",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "modifiers": [
+              {
+                "field": "error",
+                "type": "add",
+                "value": "{unit} must have a power maul equipped to take {this}",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "877d-81c2-8aec-2767",
+                        "childName": "The Crused Crozius",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "2607-4972-6fde-3757",
+                        "childName": "Power Maul",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "The Crused Crozius",
+                "id": "4e35-11a3-2ed4-a445",
+                "hidden": false,
+                "typeId": "8fa1-1cd9-5ae1-0e93",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                  {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                  {"name": "Strength", "$text": "+2", "typeId": "a10f-8fce-fc56-cafc"},
+                  {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
+                  {"name": "Rules", "$text": "Master-Crafted, Concussive, Crushing (6+), Bane (Imperium)", "typeId": "cc29-b1e7-88e5-c90f"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "The Malefic Tome",
+            "id": "782d-cae9-c019-92b9",
+            "hidden": false,
+            "import": true,
+            "page": "7",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "d560-8f18-77be-f9e6",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "entryLinks": [
+              {
+                "name": "Ectomancy Psychic Powers",
+                "id": "a8d1-ce43-a22f-c881",
+                "hidden": false,
+                "import": true,
+                "targetId": "e89f-c9e7-f0d9-7510",
+                "type": "selectionEntryGroup"
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"field": "category", "scope": "unit", "type": "add", "value": "4e4d-1694-c7c7-88b1"},
+                  {"field": "category", "scope": "unit", "type": "add", "value": "f5e7-a3c8-3598-a35f"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "f5e7-a3c8-3598-a35f"}
+                ]
+              }
+            ],
+            "rules": [
+              {
+                "name": "The Malefic Tome",
+                "id": "9e3f-4752-9807-17ea",
+                "description": "A model equipped with this Relic wargear gains the Psyker (1) special rule but only knows Psychic Powers from the Ectomancy Psychic Powers. In addition, you may include 1 unit from Codex – Chaos Daemons as a part of your Primary Detachment.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Baleful Icon",
+            "id": "fd70-086e-a912-2f92",
+            "hidden": false,
+            "import": true,
+            "page": "7",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "85da-ad4b-d08f-5d43",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
+            "rules": [
+              {
+                "name": "Baleful Icon",
+                "id": "5178-7749-e920-ebb2",
+                "description": "Enemy units engaged in combat with a model equipped with this Relic wargear suffer -1 to their Strength (S) and Attacks (A) characteristics.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Crown of the Blasphemer",
+            "id": "4c2a-4d80-e7f0-233a",
+            "hidden": false,
+            "import": true,
+            "page": "7",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "dfb6-d611-078a-d70d",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
+            "rules": [
+              {
+                "name": "Crown of the Blasphemer",
+                "id": "ec8e-46be-58d2-598b",
+                "description": "A model equipped with this Relic wargear gains a 4+ Invulnerable save. In addition they gain the Fear (1) and Adamantium Will special rules. If the model already has the Fear (x) special rule, increase the value of x by +1.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "The Scripts of Erebus",
+            "id": "92de-820b-9b22-38dc",
+            "hidden": false,
+            "import": true,
+            "page": "8",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "dc16-5fdd-8aae-f8c0",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "rules": [
+              {
+                "name": "The Scripts of Erebus",
+                "id": "d758-d12a-8f1c-fae2",
+                "description": "Once per game, when your opponent would attempt to cast a Psychic Power within 18” of a model equipped with this Relic, the Psychic Power automatically fails to cast and the caster suffers a Perils of the Warp.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "The Skull of Monarchia",
+            "id": "cc91-af9e-26ab-2ffa",
+            "hidden": false,
+            "import": true,
+            "page": "8",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "177b-3ab1-1f67-c5bd",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+            "rules": [
+              {
+                "name": "The Skull of Monarchia",
+                "id": "9d54-848e-a9f5-a8b5",
+                "description": "If your army includes a model equipped with this Relic, all Word Bearers units in your army gain the Hatred (Imperium) special rule. In addition, they can re-roll all Wound rolls against Ultramarines units.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Book of the Reviler",
+            "id": "4cd4-f37e-1e50-3557",
+            "hidden": false,
+            "import": true,
+            "page": "8",
+            "publicationId": "37eb-0fd8-e0a6-560a",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "bc51-82c4-7f88-61e5",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "rules": [
+              {
+                "name": "Book of the Reviler",
+                "id": "1660-df38-7512-e5a5",
+                "description": "At the start of game, a model with this Relic immediately generates a Chaos Boon (see Codex – Chaos Space Marines).",
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Word Bearers Warlord Traits",
+        "id": "68bf-065d-ca7c-16dd",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "entryLinks": [
+          {"name": "Latent Powers", "id": "5ec4-a6b4-aed9-859f", "hidden": false, "import": true, "targetId": "7ef2-5be5-9c0d-8e45", "type": "selectionEntry"},
+          {"name": "The Voice of Lorgar", "id": "5026-0e6a-6cd4-2821", "hidden": false, "import": true, "targetId": "430f-51bc-d75d-0b67", "type": "selectionEntry"},
+          {"name": "Unbreakable Devotion", "id": "827a-9400-64ac-bcee", "hidden": false, "import": true, "targetId": "deb6-e3e8-4ed3-61b9", "type": "selectionEntry"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Word Bearers Wargear",
+        "id": "d43b-2bab-ba73-956e",
+        "comment": "model",
+        "defaultSelectionEntryId": "none",
+        "flatten": true,
+        "hidden": false,
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "efad-eae5-01a9-5f40",
+                "childName": "[Word Bearers]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Warp Fire Cannon",
+            "id": "9333-0141-297a-c04a",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "0e00-0bd1-f5f3-5784", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
+            "infoLinks": [
+              {
+                "name": "Warp Fire Cannon",
+                "id": "369a-a990-6ba8-a867",
+                "hidden": false,
+                "targetId": "2983-a058-c77e-77fd",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "9333-0141-297a-c04a",
+                        "childName": "Tainted Power Sword",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.a976-9c82-b60a-5fc0.profiles.Ranged Weapons", "field": "1fa3-547b-b56c-c34e", "scope": "model", "type": "set", "value": "3"},
+                  {"affects": "entries.recursive.a976-9c82-b60a-5fc0", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Cannon"},
+                  {"affects": "entries.recursive.a976-9c82-b60a-5fc0.profiles.Ranged Weapons", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Cannon"},
+                  {
+                    "affects": "entries.recursive.a976-9c82-b60a-5fc0.profiles.Ranged Weapons",
+                    "field": "ba87-19e9-d692-6e30",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Blast (Small), Pinning"
+                  },
+                  {"affects": "entries.recursive.a976-9c82-b60a-5fc0.profiles.Ranged Weapons", "field": "4e85-0d56-33e2-acca", "scope": "model", "type": "set", "value": "6"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "a976-9c82-b60a-5fc0",
+                    "childName": "Plasma Cannon",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Tainted Power Sword",
+            "id": "29e0-ce5c-14f1-8aa6",
+            "hidden": true,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "cc6b-dec9-612e-8e5c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
+            "infoLinks": [
+              {
+                "name": "Tainted Power Sword",
+                "id": "c4e7-1efe-80dc-8ad9",
+                "hidden": false,
+                "targetId": "3297-a954-5a77-9f74",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "29e0-ce5c-14f1-8aa6",
+                        "childName": "Tainted Power Sword",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {
+                    "affects": "entries.recursive.84dd-49d6-4915-6b09.profiles.Melee Weapons",
+                    "field": "cc29-b1e7-88e5-c90f",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Murderous Strike (6+)"
+                  },
+                  {"affects": "entries.recursive.84dd-49d6-4915-6b09", "field": "name", "scope": "model", "type": "prepend", "value": "Tainted"},
+                  {"affects": "entries.recursive.84dd-49d6-4915-6b09.profiles.Melee Weapons", "field": "name", "scope": "model", "type": "prepend", "value": "Tainted"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Tainted Power Maul",
+            "id": "c3c8-293f-7d30-5db7",
+            "hidden": true,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "6fdc-038d-ef74-a7df", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
+            "infoLinks": [
+              {
+                "name": "Tainted Power Maul",
+                "id": "c851-1f61-64f2-3f5c",
+                "hidden": false,
+                "targetId": "2593-cbf0-98a8-c68c",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "c3c8-293f-7d30-5db7",
+                        "childName": "Tainted Power Sword",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {
+                    "affects": "entries.recursive.2607-4972-6fde-3757.profiles.Melee Weapons",
+                    "field": "cc29-b1e7-88e5-c90f",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Concussive, Murderous Strike (6+)"
+                  },
+                  {"affects": "entries.recursive.2607-4972-6fde-3757", "field": "name", "scope": "model", "type": "prepend", "value": "Tainted"},
+                  {"affects": "entries.recursive.2607-4972-6fde-3757.profiles.Melee Weapons", "field": "name", "scope": "model", "type": "prepend", "value": "Tainted"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Warp Fire Pistol",
+            "id": "955b-1e59-5efc-3203",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "5996-5afc-18cc-d988", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
+            "infoLinks": [
+              {
+                "name": "Warp Fire Pistol",
+                "id": "cff2-7314-b03f-8908",
+                "hidden": false,
+                "targetId": "9e2c-3b33-0d86-d159",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "955b-1e59-5efc-3203",
+                        "childName": "Tainted Power Sword",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.3407-02d2-18aa-4a22.profiles.Ranged Weapons", "field": "1fa3-547b-b56c-c34e", "scope": "model", "type": "set", "value": "3"},
+                  {"affects": "entries.recursive.3407-02d2-18aa-4a22", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Pistol"},
+                  {"affects": "entries.recursive.3407-02d2-18aa-4a22.profiles.Ranged Weapons", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Pistol"},
+                  {
+                    "affects": "entries.recursive.3407-02d2-18aa-4a22.profiles.Ranged Weapons",
+                    "field": "ba87-19e9-d692-6e30",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Pinning"
+                  },
+                  {"affects": "entries.recursive.3407-02d2-18aa-4a22.profiles.Ranged Weapons", "field": "4e85-0d56-33e2-acca", "scope": "model", "type": "set", "value": "6"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "3407-02d2-18aa-4a22",
+                    "childName": "Plasma Pistol",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Warp Fire Gun",
+            "id": "dcfe-83fa-58f0-954f",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "15a2-e12c-2d67-c76d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
+            "infoLinks": [
+              {
+                "name": "Warp Fire Gun",
+                "id": "753e-f128-e64c-de35",
+                "hidden": false,
+                "targetId": "1060-50d1-3d51-67f3",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "dcfe-83fa-58f0-954f",
+                        "childName": "Tainted Power Sword",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.db58-d2e2-0963-74bd.profiles.Ranged Weapons", "field": "1fa3-547b-b56c-c34e", "scope": "model", "type": "set", "value": "3"},
+                  {"affects": "entries.recursive.db58-d2e2-0963-74bd", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Gun"},
+                  {"affects": "entries.recursive.db58-d2e2-0963-74bd.profiles.Ranged Weapons", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Gun"},
+                  {
+                    "affects": "entries.recursive.db58-d2e2-0963-74bd.profiles.Ranged Weapons",
+                    "field": "ba87-19e9-d692-6e30",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Pinning"
+                  },
+                  {"affects": "entries.recursive.db58-d2e2-0963-74bd.profiles.Ranged Weapons", "field": "4e85-0d56-33e2-acca", "scope": "model", "type": "set", "value": "6"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "db58-d2e2-0963-74bd",
+                    "childName": "Plasma Gun",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Warp Fire Blaster",
+            "id": "3da7-97ae-58be-2ef1",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "b7b5-78b1-23a5-2db8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
+            "infoLinks": [
+              {
+                "name": "Warp Fire Blaster",
+                "id": "08bf-7782-48b3-d0ce",
+                "hidden": false,
+                "targetId": "13d0-bb48-5f71-22ff",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "3da7-97ae-58be-2ef1",
+                        "childName": "Tainted Power Sword",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.ea1b-7b48-daef-8265.profiles.Ranged Weapons", "field": "1fa3-547b-b56c-c34e", "scope": "model", "type": "set", "value": "3"},
+                  {"affects": "entries.recursive.ea1b-7b48-daef-8265", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Blaster"},
+                  {"affects": "entries.recursive.ea1b-7b48-daef-8265.profiles.Ranged Weapons", "field": "name", "scope": "model", "type": "set", "value": "Warp Fire Blaster"},
+                  {
+                    "affects": "entries.recursive.ea1b-7b48-daef-8265.profiles.Ranged Weapons",
+                    "field": "ba87-19e9-d692-6e30",
+                    "scope": "model",
+                    "type": "set",
+                    "value": "Pinning"
+                  },
+                  {"affects": "entries.recursive.ea1b-7b48-daef-8265.profiles.Ranged Weapons", "field": "4e85-0d56-33e2-acca", "scope": "model", "type": "set", "value": "6"}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "ea1b-7b48-daef-8265",
+                    "childName": "Plasma Blaster",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "model",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ectomancy Psychic Powers",
+        "id": "e89f-c9e7-f0d9-7510",
+        "collapsible": true,
+        "defaultSelectionEntryId": "none",
+        "hidden": false,
+        "page": "6",
+        "publicationId": "37eb-0fd8-e0a6-560a",
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "4e4d-1694-c7c7-88b1",
+                    "childName": "Psyker",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "efad-eae5-01a9-5f40",
+                    "childName": "[Word Bearers]",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Coruscating Blaze (Psychic Weapon)",
+            "id": "615d-8ff2-1c61-c566",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "14fb-42ff-60cb-fb4d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "profiles": [
+              {
+                "name": "Coruscating Blaze",
+                "id": "a45e-96f4-1bc8-b0cc",
+                "hidden": false,
+                "typeId": "4425-e2ff-1ce0-83c1",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+                  {"name": "A", "$text": "D6", "typeId": "0048-3de8-a98b-d7dd"},
+                  {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
+                  {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
+                  {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+                  {"name": "Rules", "$text": "Psychic Weapon, Deflagrate", "typeId": "ba87-19e9-d692-6e30"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Empyric Shield (Psychic Power)",
+            "id": "5843-d2d3-9fc3-a717",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "b8b2-13de-687b-792b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
+            "rules": [
+              {
+                "name": "Empyric Shield",
+                "id": "4332-1d76-2c09-7702",
+                "description": "When this Psychic Power is cast, the Psyker gains a 3+ Invulnerable save until the start of your next Shooting Phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Ghost Storm (Psychic Power)",
+            "id": "1874-0fc6-7d77-54ed",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "18bc-f778-90f1-2fc8", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+            "rules": [
+              {
+                "name": "Ghost Storm",
+                "id": "701a-d261-06de-dbe4",
+                "description": "When this Psychic Power is cast, the Psyker and any attached unit immediately move 12” and are treated as having the Fly special rule. The unit cannot charge in the Charge Phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Warpshock (Psychic Weapon)",
+            "id": "033b-3503-3cfc-b314",
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "b1f7-cd9a-24a9-cb71", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "profiles": [
+              {
+                "name": "Warpshock",
+                "id": "708e-477f-c880-7e1d",
+                "hidden": false,
+                "typeId": "4425-e2ff-1ce0-83c1",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+                  {"name": "A", "$text": "6", "typeId": "0048-3de8-a98b-d7dd"},
+                  {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
+                  {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
+                  {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+                  {"name": "Rules", "$text": "Psychic Weapon", "typeId": "ba87-19e9-d692-6e30"}
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
