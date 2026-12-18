@@ -659,7 +659,14 @@
       {"name": "Blessed Blades", "id": "82fa-0d88-bee7-4082", "hidden": false, "targetId": "6c70-9c9a-a652-1880", "type": "selectionEntry"},
       {"name": "Gore Mongers", "id": "2f86-74b3-54bd-6ba6", "hidden": false, "targetId": "fbd8-3ff4-d1cb-e2d8", "type": "selectionEntry"},
       {"name": "Chaos Bastion", "id": "8e60-2444-c38a-c6ab", "hidden": false, "targetId": "a367-720b-ce00-a086", "type": "selectionEntry"},
-      {"name": "Greater Brass Scorpion", "id": "0cf9-a0c5-87c9-fe06", "hidden": false, "targetId": "82b3-8be1-9192-b6c5", "type": "selectionEntry"},
+      {
+        "name": "Greater Brass Scorpion",
+        "id": "0cf9-a0c5-87c9-fe06",
+        "hidden": false,
+        "targetId": "82b3-8be1-9192-b6c5",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Faction: Renegades & Heretics", "id": "6b37-f433-5979-1ffb", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"}]
+      },
       {"name": "Lord of Skulls", "id": "6e3d-5cb3-c2a2-8bc5", "hidden": false, "targetId": "30b1-339f-e614-94fc", "type": "selectionEntry"},
       {
         "name": "Knight Despoiler",
@@ -3792,6 +3799,12 @@
         "hidden": false,
         "page": "28",
         "publicationId": "37ca-6494-9a87-a7cb"
+      },
+      {
+        "name": "Skewered",
+        "id": "10ef-5105-2c0a-bc19",
+        "description": "After resolving a Shooting Attack with a weapon that has this special rule, the model equipped with this weapon may move D6” towards the target (and may enter Engagement Range, ignoring the normal restrictions for ending a move within 3” of a target). In addition, Monster, Walker, Automata, Knight and Titan units that suffer an unsaved wound from this unit may not make Retreat Moves in their next Movement Phase.",
+        "hidden": false
       }
     ],
     "sharedSelectionEntries": [
@@ -12792,14 +12805,6 @@
                           {"name": "Rules", "$text": "Skewered", "typeId": "ba87-19e9-d692-6e30"}
                         ]
                       }
-                    ],
-                    "rules": [
-                      {
-                        "name": "Skewered",
-                        "id": "10ef-5105-2c0a-bc19",
-                        "description": "After resolving a Shooting Attack with a weapon that has this special rule, the model equipped with this weapon may move D6” towards the target (and may enter Engagement Range, ignoring the normal restrictions for ending a move within 3” of a target). In addition, Monster, Walker, Automata, Knight and Titan units that suffer an unsaved wound from this unit may not make Retreat Moves in their next Movement Phase.",
-                        "hidden": false
-                      }
                     ]
                   },
                   {
@@ -16828,12 +16833,13 @@
             "defaultAmount": "1",
             "hidden": false,
             "import": true,
-            "type": "upgrade",
+            "type": "model",
             "constraints": [
               {"id": "94ab-2c4a-4cb5-e876-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
               {"id": "94ab-2c4a-4cb5-e876-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
+              {"name": "Great Cleaver of Khorne", "id": "4499-8000-65b9-7263", "hidden": false, "targetId": "6eb4-9762-b8ed-aa47", "type": "selectionEntry"},
               {
                 "name": "The Mark of Khorne",
                 "id": "320b-1fc2-cbc5-2f9f",
@@ -16870,36 +16876,6 @@
                 ]
               }
             ],
-            "selectionEntries": [
-              {
-                "name": "Great Cleaver of Khorne",
-                "id": "6eb4-9762-b8ed-aa47",
-                "defaultAmount": "1",
-                "hidden": false,
-                "import": true,
-                "type": "upgrade",
-                "constraints": [
-                  {"id": "12df-7614-6631-24fa-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                  {"id": "12df-7614-6631-24fa-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                ],
-                "profiles": [
-                  {
-                    "name": "Great Cleaver of Khorne",
-                    "id": "5318-b5a8-0d3d-fc32",
-                    "hidden": false,
-                    "typeId": "8fa1-1cd9-5ae1-0e93",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
-                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
-                      {"name": "Strength", "$text": "X2", "typeId": "a10f-8fce-fc56-cafc"},
-                      {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
-                      {"name": "Rules", "$text": "Unwieldy, Crushing (5+)", "typeId": "cc29-b1e7-88e5-c90f"}
-                    ]
-                  }
-                ]
-              }
-            ],
             "selectionEntryGroups": [
               {
                 "name": "Gorestorm Cannon",
@@ -16928,79 +16904,10 @@
                     "value": 1
                   }
                 ],
-                "selectionEntries": [
-                  {
-                    "name": "Ichor Cannon",
-                    "id": "fc30-55c8-a4cc-4190",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "profiles": [
-                      {
-                        "name": "Ichor Cannon",
-                        "id": "bb74-3f25-56eb-6267",
-                        "hidden": false,
-                        "typeId": "4425-e2ff-1ce0-83c1",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                          {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
-                          {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
-                          {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                          {"name": "Rules", "$text": "Spray", "typeId": "ba87-19e9-d692-6e30"}
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Gorestorm Cannon",
-                    "id": "72d5-7dcf-4ff4-6a4f",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "profiles": [
-                      {
-                        "name": "Gorestorm Cannon",
-                        "id": "a2ec-a85b-da26-841f",
-                        "hidden": false,
-                        "typeId": "4425-e2ff-1ce0-83c1",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                          {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
-                          {"name": "Strength", "$text": "8", "typeId": "4e85-0d56-33e2-acca"},
-                          {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
-                          {"name": "Rules", "$text": "Blast (Small)", "typeId": "ba87-19e9-d692-6e30"}
-                        ]
-                      }
-                    ]
-                  },
-                  {
-                    "name": "Daemongore Cannon",
-                    "id": "d2d9-2c2c-9d8e-a25f",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "profiles": [
-                      {
-                        "name": "Daemongore Cannon",
-                        "id": "cd53-8ed3-b334-604e",
-                        "hidden": false,
-                        "typeId": "4425-e2ff-1ce0-83c1",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Type", "$text": "", "typeId": "96e6-b391-984f-0904"},
-                          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                          {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
-                          {"name": "Strength", "$text": "7", "typeId": "4e85-0d56-33e2-acca"},
-                          {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
-                          {"name": "Rules", "$text": "Blast (Large)", "typeId": "ba87-19e9-d692-6e30"}
-                        ]
-                      }
-                    ]
-                  }
+                "entryLinks": [
+                  {"name": "Ichor Cannon", "id": "1ed9-1d65-72ab-41d2", "hidden": false, "targetId": "fc30-55c8-a4cc-4190", "type": "selectionEntry"},
+                  {"name": "Daemongore Cannon", "id": "ea59-011e-427e-c72e", "hidden": false, "targetId": "d2d9-2c2c-9d8e-a25f", "type": "selectionEntry"},
+                  {"name": "Gorestorm Cannon", "id": "50b2-5179-98b6-46f4", "hidden": false, "targetId": "72d5-7dcf-4ff4-6a4f", "type": "selectionEntry"}
                 ]
               },
               {
@@ -17030,56 +16937,16 @@
                     "value": 1
                   }
                 ],
-                "selectionEntries": [
+                "entryLinks": [
                   {
                     "name": "Skull Hurler",
-                    "id": "a31d-7b7e-0ae6-9aaf",
+                    "id": "21aa-0e3c-9a72-0dab",
                     "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-                    "profiles": [
-                      {
-                        "name": "Skull Hurler",
-                        "id": "f33c-12f8-d660-a91f",
-                        "hidden": false,
-                        "typeId": "4425-e2ff-1ce0-83c1",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-                          {"name": "Range", "$text": "60", "typeId": "83a1-168d-3aa3-97f8"},
-                          {"name": "Strength", "$text": "8", "typeId": "4e85-0d56-33e2-acca"},
-                          {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
-                          {"name": "Rules", "$text": "Blast (Small)", "typeId": "ba87-19e9-d692-6e30"}
-                        ]
-                      }
-                    ]
+                    "targetId": "a31d-7b7e-0ae6-9aaf",
+                    "type": "selectionEntry",
+                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
                   },
-                  {
-                    "name": "Hades Gatling Cannon",
-                    "id": "65da-413c-3af4-104a",
-                    "hidden": false,
-                    "import": true,
-                    "type": "upgrade",
-                    "profiles": [
-                      {
-                        "name": "Hades Gatling Cannon",
-                        "id": "fec8-2cfe-63e5-a22e",
-                        "hidden": false,
-                        "typeId": "4425-e2ff-1ce0-83c1",
-                        "typeName": "Ranged Weapons",
-                        "characteristics": [
-                          {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
-                          {"name": "A", "$text": "10", "typeId": "0048-3de8-a98b-d7dd"},
-                          {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
-                          {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
-                          {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                          {"name": "Rules", "$text": "Pinning, Rending (6+)", "typeId": "ba87-19e9-d692-6e30"}
-                        ]
-                      }
-                    ]
-                  }
+                  {"name": "Hades Gatling Cannon", "id": "4753-e934-8753-f8b6", "hidden": false, "targetId": "65da-413c-3af4-104a", "type": "selectionEntry"}
                 ]
               }
             ]
@@ -17096,7 +16963,6 @@
         "type": "unit",
         "categoryLinks": [
           {"name": "Chaos", "id": "4c1a-e0bc-a705-61e7", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
-          {"name": "Faction: Renegades & Heretics", "id": "b3da-2095-9fcd-f385", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
           {"name": "Lord of War", "id": "6dfb-5f1d-5df1-f9ea", "hidden": false, "primary": true, "targetId": "acad-b629-5cd8-4c1f"},
           {"name": "Monster", "id": "e872-c75e-1c61-a6a8", "hidden": false, "primary": false, "targetId": "4e5f-994d-8fbf-50ba"},
           {"name": "Daemon", "id": "49b5-161b-478e-dd6a", "hidden": false, "primary": false, "targetId": "0ce8-e702-158f-a98d"},
@@ -17536,6 +17402,154 @@
                 "description": "A unit with this upgrade gains the Daemon special rule. In addition, the unit gains +1 to its Strength (S) and Toughness (T) characteristics.",
                 "hidden": false
               }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Great Cleaver of Khorne",
+        "id": "6eb4-9762-b8ed-aa47",
+        "defaultAmount": "1",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [
+          {"id": "12df-7614-6631-24fa-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
+          {"id": "12df-7614-6631-24fa-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+        ],
+        "profiles": [
+          {
+            "name": "Great Cleaver of Khorne",
+            "id": "5318-b5a8-0d3d-fc32",
+            "hidden": false,
+            "typeId": "8fa1-1cd9-5ae1-0e93",
+            "typeName": "Melee Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+              {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+              {"name": "Strength", "$text": "X2", "typeId": "a10f-8fce-fc56-cafc"},
+              {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
+              {"name": "Rules", "$text": "Unwieldy, Crushing (5+)", "typeId": "cc29-b1e7-88e5-c90f"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Daemongore Cannon",
+        "id": "d2d9-2c2c-9d8e-a25f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Daemongore Cannon",
+            "id": "cd53-8ed3-b334-604e",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "7", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "4", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Blast (Large)", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gorestorm Cannon",
+        "id": "72d5-7dcf-4ff4-6a4f",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Gorestorm Cannon",
+            "id": "a2ec-a85b-da26-841f",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "8", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Blast (Small)", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ichor Cannon",
+        "id": "fc30-55c8-a4cc-4190",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Ichor Cannon",
+            "id": "bb74-3f25-56eb-6267",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "12", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "6", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Spray", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hades Gatling Cannon",
+        "id": "65da-413c-3af4-104a",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Hades Gatling Cannon",
+            "id": "fec8-2cfe-63e5-a22e",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "10", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "24", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Pinning, Rending (6+)", "typeId": "ba87-19e9-d692-6e30"}
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Skull Hurler",
+        "id": "a31d-7b7e-0ae6-9aaf",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "profiles": [
+          {
+            "name": "Skull Hurler",
+            "id": "f33c-12f8-d660-a91f",
+            "hidden": false,
+            "typeId": "4425-e2ff-1ce0-83c1",
+            "typeName": "Ranged Weapons",
+            "characteristics": [
+              {"name": "Type", "$text": "Heavy", "typeId": "96e6-b391-984f-0904"},
+              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+              {"name": "Range", "$text": "60", "typeId": "83a1-168d-3aa3-97f8"},
+              {"name": "Strength", "$text": "8", "typeId": "4e85-0d56-33e2-acca"},
+              {"name": "AP", "$text": "3", "typeId": "1fa3-547b-b56c-c34e"},
+              {"name": "Rules", "$text": "Blast (Small)", "typeId": "ba87-19e9-d692-6e30"}
             ]
           }
         ]
