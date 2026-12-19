@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 20,
     "library": true,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "3570-5733-a5f7-4863", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -163,14 +163,14 @@
                     "value": 1
                   },
                   {
-                    "childId": "ac6b-c434-1a02-42cf",
+                    "childId": "1aed-2c07-3b2e-f15d",
                     "childName": "The Covenant of Fire",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -211,7 +211,8 @@
             ]
           }
         ]
-      }
+      },
+      {"name": "The Covenant of Fire", "id": "1aed-2c07-3b2e-f15d", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Vulkan He’stan", "id": "c467-0c2f-5e0b-c343", "hidden": false, "targetId": "71da-a195-ac0c-c4c1", "type": "selectionEntry"},
@@ -332,14 +333,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "ac6b-c434-1a02-42cf",
+                "childId": "1aed-2c07-3b2e-f15d",
                 "childName": "The Covenant of Fire",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -8070,9 +8071,15 @@
             "page": "12",
             "publicationId": "e82a-a342-9a4a-1bdc",
             "type": "upgrade",
-            "modifiers": [
-              {"affects": "entries.forces.recursive.6ce5-b373-d16a-52f6", "field": "add-info", "scope": "force", "type": "add", "value": "cc7b-9503-ed95-cf8b"},
-              {"affects": "entries.forces.recursive.875f-9975-8052-0495", "field": "category", "scope": "force", "type": "add", "value": "74ae-56e3-324a-adb8"}
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.forces.recursive.6ce5-b373-d16a-52f6", "field": "add-info", "scope": "force", "type": "add", "value": "cc7b-9503-ed95-cf8b"},
+                  {"affects": "entries.forces.recursive.875f-9975-8052-0495", "field": "category", "scope": "force", "type": "add", "value": "74ae-56e3-324a-adb8"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "1aed-2c07-3b2e-f15d"}
+                ]
+              }
             ]
           },
           {

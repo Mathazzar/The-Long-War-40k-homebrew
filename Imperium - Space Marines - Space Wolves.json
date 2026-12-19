@@ -7,7 +7,7 @@
     "gameSystemRevision": 23,
     "library": true,
     "publicationId": "4856-f8b9-9d76-08d0",
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "20a6-4ee5-c723-0656", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -3896,7 +3896,38 @@
           {"name": "[Space Wolves]", "id": "7cd0-4301-54f9-8a91", "hidden": false, "primary": false, "targetId": "41ca-4b23-3628-28b8"},
           {"name": "Fenrisian Wolves", "id": "7697-620f-ee52-7170", "hidden": false, "primary": false, "targetId": "0c78-a40d-6f2b-8b66"}
         ],
-        "entryLinks": [{"name": "Curse of the Wulfen", "id": "cddd-7623-49ba-116b", "hidden": false, "import": true, "targetId": "6cea-ccc4-feb0-ad46", "type": "selectionEntry"}],
+        "entryLinks": [
+          {"name": "Curse of the Wulfen", "id": "cddd-7623-49ba-116b", "hidden": false, "import": true, "targetId": "6cea-ccc4-feb0-ad46", "type": "selectionEntry"},
+          {
+            "name": "Force Organization: Troop",
+            "id": "6f99-91cb-5a56-ab33",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "06af-259a-6c06-6b61", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
+            "infoLinks": [{"name": "Support Squad", "id": "97f3-918d-d948-d747", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "398b-c780-c2c5-5642",
+                    "childName": "Jarl of the Deathwolves",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {"name": "Allegiance: Space Wolves", "id": "6c71-c679-60b9-87e3", "hidden": false, "targetId": "fca6-31f4-240f-efd6", "type": "rule"},
           {"name": "Expendable", "id": "5886-004e-6e53-6f2a", "hidden": false, "targetId": "10fa-7459-7b04-1f93", "type": "rule"},
@@ -7150,7 +7181,36 @@
             ],
             "modifiers": [{"affects": "3649-d648-4d6b-786f", "field": "cbdc-411c-cf55-3186", "type": "set", "value": 0}]
           },
-          {"name": "Curse of the Wulfen", "id": "20bd-3b52-839a-e482", "hidden": false, "import": true, "targetId": "6cea-ccc4-feb0-ad46", "type": "selectionEntry"}
+          {"name": "Curse of the Wulfen", "id": "20bd-3b52-839a-e482", "hidden": false, "import": true, "targetId": "6cea-ccc4-feb0-ad46", "type": "selectionEntry"},
+          {
+            "name": "Force Organization: Troop",
+            "id": "c2c0-7dfc-0015-e9ba",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "dcdd-26e9-aad4-f088", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
+            "infoLinks": [{"name": "Support Squad", "id": "a973-8cd3-99d1-858f", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "709a-af0f-32d6-34b1",
+                    "childName": "Morkai’s Maw",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "infoLinks": [
           {"name": "Allegiance: Space Wolves", "id": "210c-4006-ceff-1b75", "hidden": false, "targetId": "fca6-31f4-240f-efd6", "type": "rule"},
@@ -8383,44 +8443,6 @@
               {"field": "a020-3331-00a4-c598", "type": "decrement", "value": 1}
             ]
           },
-          {
-            "name": "Force Organization: Free",
-            "id": "5d11-c663-2f31-16c8",
-            "hidden": true,
-            "import": true,
-            "targetId": "4e6e-a84c-60c4-47e9",
-            "type": "selectionEntry",
-            "constraints": [
-              {
-                "id": "8cda-5e5a-c99f-fb3c",
-                "automatic": true,
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "parent",
-                "shared": true,
-                "type": "min",
-                "value": 0
-              }
-            ],
-            "modifierGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "1252-c3dc-5773-3ac5",
-                    "childName": "Fenrisian Great Company",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ],
-                "modifiers": [{"field": "8cda-5e5a-c99f-fb3c", "type": "set", "value": 1}, {"field": "hidden", "type": "set", "value": false}]
-              }
-            ]
-          },
           {"name": "Curse of the Wulfen", "id": "6956-7fa0-8f19-5933", "hidden": false, "import": true, "targetId": "6cea-ccc4-feb0-ad46", "type": "selectionEntry"}
         ],
         "infoLinks": [
@@ -8444,6 +8466,24 @@
                 "value": 1
               }
             ]
+          },
+          {
+            "field": "e902-1a25-998b-0776",
+            "type": "set",
+            "value": -1,
+            "conditions": [
+              {
+                "childId": "b134-5b24-14a5-4ea1",
+                "childName": "Jarl of the Drake Slayers",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
           }
         ],
         "rules": [
@@ -8452,6 +8492,97 @@
             "id": "21c1-9a9d-de97-809c",
             "description": "During deployment, you may opt to deploy this unit as 1 unit or instead, declare that the unit will disperse. Each model in the unit is treated as its own unit from then on and gains the Character special rule for the rest of the battle. If this unit is deployed as 1 unit, the unit is treated as Infantry type unless the majority of models are equipped with Bike or Thunderwolf options.",
             "hidden": false
+          }
+        ],
+        "selectionEntryGroups": [
+          {
+            "name": "Force Organization",
+            "id": "86a5-86ec-35f2-9e2c",
+            "defaultSelectionEntryId": "none",
+            "flatten": true,
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "76dc-f1b1-4cf6-6346",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "entryLinks": [
+              {
+                "name": "Force Organization: Troop",
+                "id": "5456-8531-9f4b-4ec1",
+                "hidden": false,
+                "import": true,
+                "targetId": "cd9e-d590-95bd-2dfd",
+                "type": "selectionEntry",
+                "categoryLinks": [{"name": "SS", "id": "b768-4bec-ff68-420b", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
+                "infoLinks": [{"name": "Support Squad", "id": "298b-6ede-8854-5bcd", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "b134-5b24-14a5-4ea1",
+                        "childName": "Jarl of the Drake Slayers",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Force Organization: Free",
+                "id": "5d11-c663-2f31-16c8",
+                "hidden": true,
+                "import": true,
+                "targetId": "4e6e-a84c-60c4-47e9",
+                "type": "selectionEntry",
+                "constraints": [
+                  {
+                    "id": "8cda-5e5a-c99f-fb3c",
+                    "automatic": true,
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "parent",
+                    "shared": true,
+                    "type": "min",
+                    "value": 0
+                  }
+                ],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "1252-c3dc-5773-3ac5",
+                        "childName": "Fenrisian Great Company",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [{"field": "8cda-5e5a-c99f-fb3c", "type": "set", "value": 1}, {"field": "hidden", "type": "set", "value": false}]
+                  }
+                ]
+              }
+            ]
           }
         ]
       },
@@ -9095,6 +9226,7 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "66fb-c5f4-6a18-d831", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "infoLinks": [{"name": "Support Squad", "id": "3185-c15d-947b-7dbe", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {

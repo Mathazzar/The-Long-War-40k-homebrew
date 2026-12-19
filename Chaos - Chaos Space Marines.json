@@ -7,7 +7,7 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "cd32-7680-79bc-f6c6",
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Chaos - shared rules", "id": "e987-556f-6a19-3a66", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
@@ -1636,6 +1636,591 @@
         "targetId": "e3d8-4eff-28e3-665b",
         "type": "selectionEntry",
         "categoryLinks": [{"name": "Contemptor", "id": "dad0-147d-6298-33ac", "hidden": false, "primary": false, "targetId": "9891-f932-73e3-f871"}]
+      },
+      {
+        "name": "Greater Brass Scorpion",
+        "id": "1f7a-c4a9-eff4-7adf",
+        "hidden": false,
+        "import": true,
+        "targetId": "82b3-8be1-9192-b6c5",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Faction: Chaos Space Marines", "id": "7584-b7ea-11aa-1cd0", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
+          {"name": "[World Eaters]", "id": "c0e4-7497-c469-21f0", "hidden": false, "primary": false, "targetId": "5a75-d198-c576-2cb3"}
+        ],
+        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 350}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "5a75-d198-c576-2cb3",
+                "childName": "[World Eaters]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Slaughterbound", "id": "d6f3-9dcc-55a5-7630", "hidden": false, "import": true, "targetId": "0156-f12a-6c35-f99b", "type": "selectionEntry"},
+      {
+        "name": "Kharn, The Betrayer",
+        "id": "4279-72e9-efe8-8ddd",
+        "hidden": false,
+        "import": true,
+        "targetId": "1853-2d06-b906-1743",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Chaos Lord", "id": "3bf8-947a-88c0-f117", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"},
+          {"name": "LoD", "id": "0bb3-a775-a4fd-36e4", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "7667-2a32-1184-8a92",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "cdb8-0958-b662-6514", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "36bb-361a-1993-a5c7", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Zhufor, The Impaler",
+        "id": "63fc-9ff1-36b6-3049",
+        "hidden": false,
+        "import": true,
+        "targetId": "a321-e218-5362-61cb",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Chaos Lord", "id": "2025-68ba-7281-b4d2", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"},
+          {"name": "LoD", "id": "000d-38c4-8ec9-6ad7", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "27d0-bc38-82b5-a6f0",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "16cf-edce-0efc-cb87", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "d5c4-1d17-9fd8-9b74", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Lord Invocatus",
+        "id": "249b-e5e3-9794-a0ca",
+        "hidden": false,
+        "import": true,
+        "targetId": "d82b-2123-0831-4d8f",
+        "type": "selectionEntry",
+        "categoryLinks": [
+          {"name": "Chaos Lord", "id": "2653-75c4-ae06-bd7e", "hidden": false, "primary": false, "targetId": "3e5b-c056-7d36-01f9"},
+          {"name": "LoD", "id": "0270-3060-0998-8dae", "hidden": false, "primary": false, "targetId": "b4bf-365f-7ce7-1cc6"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "4723-fe11-514f-0aba",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "8448-1081-6854-6c29", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ],
+        "infoLinks": [{"name": "Lord of Damnation", "id": "a9f4-130e-6b4d-2c5c", "hidden": false, "targetId": "b258-eefa-7218-a179", "type": "rule"}]
+      },
+      {
+        "name": "Angron, Daemon Primarch of the World Eaters",
+        "id": "e5ac-1a38-1864-f2be",
+        "hidden": false,
+        "import": true,
+        "targetId": "3bac-0a8b-e271-c439",
+        "type": "selectionEntry",
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "c26e-8594-3da1-df95",
+            "defaultAmount": "1",
+            "hidden": false,
+            "import": true,
+            "targetId": "60a0-b1d7-e41b-5823",
+            "type": "selectionEntry",
+            "constraints": [{"id": "2452-908b-3794-4ce1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+          }
+        ]
+      },
+      {
+        "name": "Khorne Berzerkers",
+        "id": "356e-35be-47de-9545",
+        "hidden": false,
+        "import": true,
+        "targetId": "87d7-4eb5-ba2f-8066",
+        "type": "selectionEntry",
+        "categoryLinks": [{"name": "Despoiler", "id": "9bc8-515d-23f6-fec9", "hidden": false, "primary": false, "targetId": "f468-878c-c134-3ead"}],
+        "entryLinks": [
+          {"name": "Vetran", "id": "9439-dab3-f06d-729f", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
+          {
+            "name": "Legion Supplements Unit Wargear",
+            "id": "b717-316b-0c4f-97dd",
+            "hidden": false,
+            "import": true,
+            "targetId": "c7db-35a2-6769-0f88",
+            "type": "selectionEntryGroup"
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "aa44-f9ed-c483-8c97",
+                    "childName": "Slaanesh",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "1739-c92f-edf1-0754",
+                    "childName": "Nurgle",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "b73b-d185-5635-38fe",
+                    "childName": "Tzeentch",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "205a-c2b1-551c-544c",
+                    "childName": "Coils of the Hydra",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "ac4e-a1ec-55ef-add0",
+                    "childName": "[Iron Warriors]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "6308-215c-b611-3886",
+                    "childName": "[Night Lords]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  },
+                  {
+                    "childId": "efad-eae5-01a9-5f40",
+                    "childName": "[Word Bearers]",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Eightbound", "id": "676a-9738-7a18-7fe7", "hidden": false, "import": true, "targetId": "e1fd-e779-7d72-b1fb", "type": "selectionEntry"},
+      {"name": "Red Butchers", "id": "99ca-c8d1-de1a-e723", "hidden": false, "import": true, "targetId": "f801-df51-09dc-1145", "type": "selectionEntry"},
+      {"name": "Blood Slaughterer", "id": "ac96-04b1-cdd7-b380", "hidden": false, "import": true, "targetId": "7e43-edfc-3b0c-609d", "type": "selectionEntry"},
+      {"name": "Berzerker Chargers", "id": "bae9-f29a-3ef2-e863", "hidden": false, "import": true, "targetId": "fcb8-3e2c-94e9-8cac", "type": "selectionEntry"},
+      {"name": "Lord of Skulls", "id": "84bd-2f25-07ba-165f", "hidden": false, "import": true, "targetId": "3e39-86d2-9a0c-c4b7", "type": "selectionEntry"}
+    ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "2648-cc27-b80a-a8f8",
+        "hidden": false,
+        "categoryLinks": [{"name": "Configuration", "id": "ede6-b454-05fc-722d", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "4fc4-769e-6c8e-e589", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "5da9-b70f-d71c-bc9b",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "6b14-9ed3-9fa9-8b84", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "2533-f718-c7a7-c988", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "55c6-9ae2-0dc7-55f6",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "8376-f1ee-4f77-66af", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "2604-e795-7af0-e9a8", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "2604-e795-7af0-e9a8",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "a150-b202-f07c-f587",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "1480-ed26-fa8f-8628", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "a4f4-95c6-07b0-4592", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "1480-ed26-fa8f-8628",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "018e-9808-d9da-453b", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "0be7-c2f4-7f44-9fba",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "6b15-95fc-4bbc-5121", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "b7cd-64d5-e144-b391",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "9b23-157e-08e9-4cdc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "f268-fac6-4324-3d80",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "dca5-71d9-9f1a-581d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "c07a-71f1-9771-f036",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "cf9c-ac1d-2c97-f9cb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "b84c-2821-22d0-8c82",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "82f5-c9ea-bbdd-4a90", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "5431-702b-0550-6609", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "2e65-9b00-5a7e-c2cd", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "d7a2-093e-8fc6-6008",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "9813-3e1e-8aa4-4c08",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d8cd-cdb0-4f9c-c75a",
+                    "childName": "Chaos - Chaos Space Marines",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "19ad-ab24-a35f-63f8",
+            "hidden": false,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "f634-4ef7-932a-8dfa",
+                        "childName": "Chaos - Renegades & Heretics",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d9aa-9c91-9dd0-6ef3",
+                        "childName": "Chaos - Chaos Daemons",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d8cd-cdb0-4f9c-c75a",
+                        "childName": "Chaos - Chaos Space Marines",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "4fc4-769e-6c8e-e589",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4fc4-769e-6c8e-e589",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4fc4-769e-6c8e-e589",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4fc4-769e-6c8e-e589",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "publications": [{"name": "The Long War - Codex Chaos Space Marines", "id": "cd32-7680-79bc-f6c6", "hidden": false, "publisher": "5.0"}],
@@ -1850,6 +2435,25 @@
                         "scope": "force",
                         "type": "add",
                         "value": "b206-387f-6a4e-2a67",
+                        "conditions": [
+                          {
+                            "childId": "7013-10b4-3dc7-aefc",
+                            "childName": "Olympic Grand Company",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "affects": "entries.a2db-fed9-5b35-024f",
+                        "field": "category",
+                        "scope": "force",
+                        "type": "add",
+                        "value": "b083-5347-5eda-25b2",
                         "conditions": [
                           {
                             "childId": "7013-10b4-3dc7-aefc",
@@ -11471,125 +12075,6 @@
         ]
       },
       {
-        "name": "Khorne Berzerkers",
-        "id": "7a8b-e293-ba6a-128f",
-        "hidden": false,
-        "import": true,
-        "page": "",
-        "publicationId": "cd32-7680-79bc-f6c6",
-        "type": "unit",
-        "categoryLinks": [
-          {"name": "Chaos", "id": "e9ad-ae9d-4bab-fd4e", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
-          {"name": "Faction: Chaos Space Marines", "id": "7736-bf6d-b8f7-178c", "hidden": false, "primary": false, "targetId": "11e2-ca18-cb50-280c"},
-          {"name": "[Legion]", "id": "4713-6d23-a534-c993", "hidden": false, "primary": false, "targetId": "4bf9-b0c8-1bb4-b380"},
-          {"name": "M31", "id": "425a-3646-63a2-edb2", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
-          {"name": "Infantry", "id": "a4d3-1c12-cee1-04f7", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
-          {"name": "Troop", "id": "8158-216d-6876-9b54", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}
-        ],
-        "entryLinks": [
-          {"name": "Vetran", "id": "beb7-aef7-006f-6ce7", "hidden": false, "import": true, "targetId": "9864-0558-2674-2d8e", "type": "selectionEntry"},
-          {
-            "name": "Legion Supplements Unit Wargear",
-            "id": "f03e-970d-85cc-fcd8",
-            "hidden": false,
-            "import": true,
-            "targetId": "c7db-35a2-6769-0f88",
-            "type": "selectionEntryGroup"
-          }
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "aa44-f9ed-c483-8c97",
-                    "childName": "Slaanesh",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "1739-c92f-edf1-0754",
-                    "childName": "Nurgle",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "b73b-d185-5635-38fe",
-                    "childName": "Tzeentch",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "205a-c2b1-551c-544c",
-                    "childName": "Coils of the Hydra",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "ac4e-a1ec-55ef-add0",
-                    "childName": "[Iron Warriors]",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "6308-215c-b611-3886",
-                    "childName": "[Night Lords]",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "efad-eae5-01a9-5f40",
-                    "childName": "[Word Bearers]",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ]
-      },
-      {
         "name": "Chosen",
         "id": "6ee6-0c37-d9a8-cefa",
         "hidden": false,
@@ -12702,6 +13187,7 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "0ce3-69e1-c65b-c273", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "infoLinks": [{"name": "Support Squad", "id": "f2d8-4b59-60cb-992f", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {
@@ -13790,6 +14276,8 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "c527-6b75-8657-b689", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
+            "infoLinks": [{"name": "Support Squad", "id": "46b1-5a31-2186-fe94", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -18317,6 +18805,7 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "6cfa-dee2-dd76-dfcc", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "infoLinks": [{"name": "Support Squad", "id": "9def-a1d8-7aa3-ca96", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {

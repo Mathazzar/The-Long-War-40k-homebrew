@@ -7,7 +7,7 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "37ca-6494-9a87-a7cb",
-    "revision": 7,
+    "revision": 8,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Chaos - shared rules", "id": "63e7-0886-105d-c2d6", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
     "categoryEntries": [
@@ -870,6 +870,7 @@
             "import": true,
             "targetId": "4e6e-a84c-60c4-47e9",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "029c-8527-0696-7d02", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "constraints": [
               {
                 "id": "b5d3-ca31-8fec-7ff4",
@@ -933,6 +934,347 @@
         "type": "selectionEntry",
         "entryLinks": [
           {"name": "Psychic Disciplines", "id": "6776-ee42-f385-287e", "hidden": false, "import": true, "targetId": "7ff9-2644-fc78-1960", "type": "selectionEntryGroup"}
+        ]
+      }
+    ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "f3af-3e3d-77a7-4c93",
+        "hidden": false,
+        "categoryLinks": [{"name": "Configuration", "id": "b708-3507-653d-8acc", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "4833-a82f-1588-8135", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "043b-3aef-4b3c-f7ce",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "dc96-dc9d-4d92-d33b", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "600b-c2c1-10f6-cba7", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "f957-a60b-a53e-0c50",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "546f-422d-5dc9-b186", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "1f90-0be9-014f-acbd", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "1f90-0be9-014f-acbd",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "2ab0-dfd6-3740-1424",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "8a73-f386-c74b-2cd5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "44af-6e43-d868-5848", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "8a73-f386-c74b-2cd5",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "df87-ae04-1932-0cb1", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "b3c5-16b9-0146-7c51",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "2aa0-44e1-025d-0574", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "3676-9710-e431-49a2",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "be34-7e94-b2ac-ca4e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "4eba-b629-abf8-7ae6",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "228c-bb78-def8-b726", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "5f2d-bfb1-1bae-fb18",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "6498-4766-f1ad-8bd4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "0e2b-b102-5718-ca49",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "a319-58dd-bbb2-1cc1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "09dc-934f-8365-1f6b", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "76a3-a7dd-5d0f-d09a", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "e387-1802-ed10-878f",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "09bd-882b-219d-0044",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "f634-4ef7-932a-8dfa",
+                    "childName": "Chaos - Renegades & Heretics",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "4b30-cf0f-bda5-35f9",
+            "hidden": false,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "f634-4ef7-932a-8dfa",
+                        "childName": "Chaos - Renegades & Heretics",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d9aa-9c91-9dd0-6ef3",
+                        "childName": "Chaos - Chaos Daemons",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d8cd-cdb0-4f9c-c75a",
+                        "childName": "Chaos - Chaos Space Marines",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "4833-a82f-1588-8135",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4833-a82f-1588-8135",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4833-a82f-1588-8135",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4833-a82f-1588-8135",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ]
       }
     ],
@@ -5751,7 +6093,8 @@
           {"name": "Infantry", "id": "b229-a6cd-7e94-b08e", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Chaos", "id": "0df7-808a-9ca6-d653", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
           {"name": "Faction: Renegades & Heretics", "id": "d296-5449-dc5e-5da9", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
-          {"name": "Iconarch", "id": "ed5d-fa5c-c51b-777c", "hidden": false, "primary": false, "targetId": "e2ae-c7fb-219d-a10c"}
+          {"name": "Iconarch", "id": "ed5d-fa5c-c51b-777c", "hidden": false, "primary": false, "targetId": "e2ae-c7fb-219d-a10c"},
+          {"name": "SSHQ", "id": "0aa0-b3af-3eb9-d345", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 60}],
         "entryLinks": [
@@ -5869,7 +6212,8 @@
           {"name": "Chaos", "id": "8c20-eee7-3cda-70ec", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
           {"name": "Faction: Renegades & Heretics", "id": "4a61-2842-e1f6-a5f5", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
           {"name": "Demagogue", "id": "bef5-623b-5741-5223", "hidden": false, "primary": false, "targetId": "ca86-30d8-f5e5-68a0"},
-          {"name": "Priest", "id": "10c9-79d0-d03e-d5bb", "hidden": false, "primary": false, "targetId": "f41c-295d-a9b1-b72c"}
+          {"name": "Priest", "id": "10c9-79d0-d03e-d5bb", "hidden": false, "primary": false, "targetId": "f41c-295d-a9b1-b72c"},
+          {"name": "SSHQ", "id": "86c4-025e-933d-9628", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 70}],
         "entryLinks": [
@@ -5988,7 +6332,8 @@
           {"name": "Chaos", "id": "39bd-f9d5-df40-124c", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
           {"name": "Faction: Renegades & Heretics", "id": "64d9-6592-65a9-c090", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
           {"name": "Psyker", "id": "347d-6e3d-8724-c4c0", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
-          {"name": "Mind Witch", "id": "ccca-98bc-9dcc-0b90", "hidden": false, "primary": false, "targetId": "95a4-e68f-f221-b196"}
+          {"name": "Mind Witch", "id": "ccca-98bc-9dcc-0b90", "hidden": false, "primary": false, "targetId": "95a4-e68f-f221-b196"},
+          {"name": "SSHQ", "id": "e9e3-df79-c2e8-1d03", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 65}],
         "entryLinks": [
@@ -6117,7 +6462,8 @@
           {"name": "Chaos", "id": "0bcb-4de2-416d-c7d8", "hidden": false, "primary": false, "targetId": "4c48-b09a-ec4a-cf19"},
           {"name": "Faction: Renegades & Heretics", "id": "f926-431c-9ea3-23a8", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
           {"name": "Heretek Priest", "id": "d2dd-3a55-4867-e84a", "hidden": false, "primary": false, "targetId": "06f7-7fec-f323-3fa4"},
-          {"name": "Tech-Priest", "id": "c548-2bf3-3c8b-91e2", "hidden": false, "primary": false, "targetId": "69c3-b571-197c-4f99"}
+          {"name": "Tech-Priest", "id": "c548-2bf3-3c8b-91e2", "hidden": false, "primary": false, "targetId": "69c3-b571-197c-4f99"},
+          {"name": "SSHQ", "id": "ab35-485b-14c8-f59f", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 75}],
         "entryLinks": [
@@ -6342,7 +6688,8 @@
           {"name": "Faction: Renegades & Heretics", "id": "a935-4d85-d642-f0d7", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
           {"name": "Psyker", "id": "65c1-b234-6302-1b6e", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
           {"name": "Tzaangor Shaman", "id": "df2a-7e95-e566-5924", "hidden": false, "primary": false, "targetId": "c59a-2bff-87d2-9f08"},
-          {"name": "Tzeentch", "id": "1138-1854-e0c3-d033", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"}
+          {"name": "Tzeentch", "id": "1138-1854-e0c3-d033", "hidden": false, "primary": false, "targetId": "b73b-d185-5635-38fe"},
+          {"name": "SSHQ", "id": "07cd-e095-5250-0ba2", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 70}],
         "entryLinks": [{"name": "Warlord", "id": "60e4-5a93-ab86-2aa2", "hidden": false, "import": true, "targetId": "8112-5c05-c575-89ac", "type": "selectionEntry"}],
@@ -8970,7 +9317,8 @@
           {"name": "Faction: Renegades & Heretics", "id": "e331-2c60-1294-9ee9", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
           {"name": "Infantry", "id": "a282-cd22-7be6-f00b", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Troop", "id": "b8b4-cdce-c930-87a3", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
-          {"name": "Accursed Cultists", "id": "4b81-4dbc-f0ee-50e5", "hidden": false, "primary": false, "targetId": "4d33-7b27-c69a-d706"}
+          {"name": "Accursed Cultists", "id": "4b81-4dbc-f0ee-50e5", "hidden": false, "primary": false, "targetId": "4d33-7b27-c69a-d706"},
+          {"name": "SST", "id": "48a8-50e8-1486-1661", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
         "entryLinks": [{"name": "Mark of Chaos", "id": "15aa-f222-de18-cddf", "hidden": false, "import": true, "targetId": "315a-a494-99c4-d7f0", "type": "selectionEntryGroup"}],
@@ -10061,7 +10409,8 @@
           {"name": "Faction: Renegades & Heretics", "id": "4aa4-8cc0-be28-6238", "hidden": false, "primary": false, "targetId": "7493-9cd4-8c95-3aba"},
           {"name": "Infantry", "id": "83ea-2d2f-fa6f-a177", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Troop", "id": "15dc-4083-dcd7-6457", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
-          {"name": "Beastmen", "id": "814c-ee39-fcaa-1c2e", "hidden": false, "primary": false, "targetId": "416a-6b15-a14d-1fed"}
+          {"name": "Beastmen", "id": "814c-ee39-fcaa-1c2e", "hidden": false, "primary": false, "targetId": "416a-6b15-a14d-1fed"},
+          {"name": "SST", "id": "dbf8-8cf6-1df2-f4a5", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 12}],
         "entryLinks": [

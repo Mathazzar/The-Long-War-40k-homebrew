@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "1606-03fb-e01d-e0cf",
-    "revision": 25,
+    "revision": 26,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -479,14 +479,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "cfe5-a685-5c79-6caf",
+                "childId": "f93e-2c90-e5cb-d64d",
                 "childName": "Siege Assault",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -541,7 +541,7 @@
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
-            "scope": "roster",
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -554,14 +554,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "94da-d01e-4899-6ca8",
+                "childId": "9260-3868-91a5-46cc",
                 "childName": "Pride of the Chapter",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -646,14 +646,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "cfe5-a685-5c79-6caf",
+                "childId": "f93e-2c90-e5cb-d64d",
                 "childName": "Siege Assault",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -1549,7 +1549,9 @@
             ]
           }
         ]
-      }
+      },
+      {"name": "Vanguard Support", "id": "7f5d-3fa3-1e92-3228", "hidden": false},
+      {"name": "Pride of the Chapter", "id": "9260-3868-91a5-46cc", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -1685,14 +1687,14 @@
                     "value": true,
                     "conditions": [
                       {
-                        "childId": "ac6b-c434-1a02-42cf",
+                        "childId": "1aed-2c07-3b2e-f15d",
                         "childName": "The Covenant of Fire",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -1710,28 +1712,45 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "ac6b-c434-1a02-42cf",
+                        "childId": "1aed-2c07-3b2e-f15d",
                         "childName": "The Covenant of Fire",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       },
                       {
-                        "childId": "94da-d01e-4899-6ca8",
+                        "childId": "9260-3868-91a5-46cc",
                         "childName": "Pride of the Chapter",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "field": "category",
+                "type": "add",
+                "value": "fe60-8820-fa91-de15",
+                "conditions": [
+                  {
+                    "childId": "1aed-2c07-3b2e-f15d",
+                    "childName": "The Covenant of Fire",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -1900,14 +1919,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "ac6b-c434-1a02-42cf",
+                    "childId": "1aed-2c07-3b2e-f15d",
                     "childName": "The Covenant of Fire",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
@@ -2000,14 +2019,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "cfe5-a685-5c79-6caf",
+                    "childId": "f93e-2c90-e5cb-d64d",
                     "childName": "Siege Assault",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2022,14 +2041,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "cfe5-a685-5c79-6caf",
+                "childId": "f93e-2c90-e5cb-d64d",
                 "childName": "Siege Assault",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -2171,35 +2190,33 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "b2b5-3d4c-75aa-f071",
-                    "childName": "Terminator",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "field": "hidden",
-                "type": "set",
                 "value": false,
-                "conditions": [
+                "conditionGroups": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
-                    "childName": "Pride of the Chapter",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "b2b5-3d4c-75aa-f071",
+                        "childName": "Terminator",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9260-3868-91a5-46cc",
+                        "childName": "Pride of the Chapter",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -2363,6 +2380,7 @@
             "import": true,
             "targetId": "4e6e-a84c-60c4-47e9",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "3417-c7f9-6fed-1b74", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -2391,21 +2409,22 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "653c-fce0-000f-3c82", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "modifiers": [
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2560,39 +2579,38 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "1e69-47f3-2d82-c84e", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "modifiers": [
               {
                 "field": "hidden",
                 "type": "set",
                 "value": true,
-                "conditions": [
+                "conditionGroups": [
                   {
-                    "childId": "b2b5-3d4c-75aa-f071",
-                    "childName": "Terminator",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditions": [
-                  {
-                    "childId": "94da-d01e-4899-6ca8",
-                    "childName": "Pride of the Chapter",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9260-3868-91a5-46cc",
+                        "childName": "Pride of the Chapter",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "b2b5-3d4c-75aa-f071",
+                        "childName": "Terminator",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -2650,17 +2668,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2899,17 +2917,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3022,14 +3040,14 @@
                     "value": true,
                     "conditions": [
                       {
-                        "childId": "cfe5-a685-5c79-6caf",
+                        "childId": "f93e-2c90-e5cb-d64d",
                         "childName": "Siege Assault",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -3047,28 +3065,45 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "94da-d01e-4899-6ca8",
+                        "childId": "9260-3868-91a5-46cc",
                         "childName": "Pride of the Chapter",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       },
                       {
-                        "childId": "cfe5-a685-5c79-6caf",
+                        "childId": "f93e-2c90-e5cb-d64d",
                         "childName": "Siege Assault",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "field": "category",
+                "type": "add",
+                "value": "fe60-8820-fa91-de15",
+                "conditions": [
+                  {
+                    "childId": "f93e-2c90-e5cb-d64d",
+                    "childName": "Siege Assault",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -3235,17 +3270,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3805,17 +3840,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3919,17 +3954,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4057,14 +4092,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "94da-d01e-4899-6ca8",
+                        "childId": "9260-3868-91a5-46cc",
                         "childName": "Pride of the Chapter",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       },
                       {
@@ -4190,35 +4225,18 @@
             ],
             "modifiers": [
               {
-                "field": "2978-9c33-2606-1f85-min",
-                "type": "set",
-                "value": 0,
-                "conditions": [
-                  {
-                    "childId": "94da-d01e-4899-6ca8",
-                    "childName": "Pride of the Chapter",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              },
-              {
                 "field": "2978-9c33-2606-1f85-max",
                 "type": "set",
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4321,17 +4339,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4627,13 +4645,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4644,13 +4662,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4743,6 +4761,23 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "category",
+            "type": "remove",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "7f5d-3fa3-1e92-3228",
+                "childName": "Vanguard Support",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -4772,17 +4807,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4870,14 +4905,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4979,17 +5014,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -5107,13 +5142,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -5124,13 +5159,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -5148,17 +5183,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -5625,17 +5660,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -5782,17 +5817,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "ac6b-c434-1a02-42cf",
+                    "childId": "1aed-2c07-3b2e-f15d",
                     "childName": "The Covenant of Fire",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -5811,17 +5846,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -6278,17 +6313,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -6593,17 +6628,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -8003,36 +8038,34 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
-                "conditions": [
+                "value": true,
+                "conditionGroups": [
                   {
-                    "childId": "1a89-b9e7-f553-9a7d",
-                    "childName": "Raven Guard",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              },
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditions": [
-                  {
-                    "childId": "94da-d01e-4899-6ca8",
-                    "childName": "Pride of the Chapter",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "9260-3868-91a5-46cc",
+                        "childName": "Pride of the Chapter",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "95f3-9989-88bf-42cb",
+                        "childName": "[Raven Guard]",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -9006,14 +9039,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "94da-d01e-4899-6ca8",
+                        "childId": "9260-3868-91a5-46cc",
                         "childName": "Pride of the Chapter",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       },
                       {
@@ -9130,18 +9163,33 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
-                "conditions": [
+                "value": true,
+                "conditionGroups": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
-                    "childName": "Pride of the Chapter",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "9260-3868-91a5-46cc",
+                        "childName": "Pride of the Chapter",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "95f3-9989-88bf-42cb",
+                        "childName": "[Raven Guard]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
                   }
                 ]
               }
@@ -10543,6 +10591,367 @@
         "infoLinks": [{"name": "Combat Squads", "id": "da8c-4e6d-7104-7f1c", "hidden": false, "targetId": "efa0-976f-ffa4-74cb", "type": "rule"}]
       }
     ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "6494-17cd-6379-6864",
+        "hidden": false,
+        "categoryLinks": [{"name": "Configuration", "id": "983b-5920-d9ec-1ecd", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "93b6-4bad-895e-5001", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "7e8b-1338-ac03-9fe3",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "7a11-3d32-40a0-e835", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "00e3-359a-47aa-f1e9", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "8a94-d6f9-5809-9705",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "bcb1-6d89-ef5b-ec75", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "c42c-c946-0aa5-7b11", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "c42c-c946-0aa5-7b11",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "d95b-53bb-38fe-4817",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "1976-a0fd-7e40-c7f9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "f493-dc90-e40a-9f8f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "1976-a0fd-7e40-c7f9",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "b504-3a52-d314-c9ab", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "655e-2f09-99c6-3710",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "8806-9e86-9193-b416", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "12f7-1458-71aa-95fe",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "d05d-c6da-9b5b-cb29", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "c8c5-5940-400b-3668",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "e385-f05e-163f-29c7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "0fd7-1431-00d7-9df0",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "75e9-960e-eb67-f640", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "0138-4871-6f4d-0810",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "fce6-518a-0707-bfe9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "d988-8f7b-db27-d2c5", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "9d7c-27e9-ff69-0443", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "1d15-d88b-93b7-dc22",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "613c-d863-faa9-c020",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "a449-14f8-08a6-5a40",
+                    "childName": "Imperium - Space Marines",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "43c0-a465-7994-6cd6",
+            "hidden": false,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "6dd6-ae0e-57c0-a5f7",
+                        "childName": "Imperium - Talons of the Emperor",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "ae00-f16b-1c93-5c92",
+                        "childName": "Imperium - Imperial Guard",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "de0d-e9d3-a3b9-cf6d",
+                        "childName": "Imperium - Sisters of Battle",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "42ee-b2e7-9d9b-3c8b",
+                        "childName": "Imperium - Adeptus Mechanicus",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "3a8c-a55f-a279-a31d",
+                        "childName": "Imperium - Imperial Agents",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "93b6-4bad-895e-5001",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "93b6-4bad-895e-5001",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "93b6-4bad-895e-5001",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "93b6-4bad-895e-5001",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "publications": [{"name": "The Long War - Codex Space Marines", "id": "1606-03fb-e01d-e0cf", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
       {
@@ -10618,13 +11027,9 @@
                 "import": true,
                 "targetId": "acbb-94df-3a5e-5241",
                 "type": "selectionEntryGroup",
-                "modifiers": [
+                "modifierGroups": [
                   {
-                    "affects": "entries.forces.recursive.f509-3640-726b-e5b7",
-                    "field": "add-info",
-                    "scope": "force",
-                    "type": "add",
-                    "value": "b206-387f-6a4e-2a67",
+                    "type": "and",
                     "conditions": [
                       {
                         "childId": "cd59-26a1-fe37-c8ae",
@@ -10636,8 +11041,14 @@
                         "type": "atLeast",
                         "value": 1
                       }
+                    ],
+                    "modifiers": [
+                      {"affects": "entries.forces.recursive.f509-3640-726b-e5b7", "field": "add-info", "scope": "force", "type": "add", "value": "b206-387f-6a4e-2a67"},
+                      {"affects": "entries.forces.recursive.f509-3640-726b-e5b7", "field": "category", "scope": "force", "type": "add", "value": "b083-5347-5eda-25b2"}
                     ]
-                  },
+                  }
+                ],
+                "modifiers": [
                   {
                     "affects": "entries.forces.recursive.875f-9975-8052-0495",
                     "field": "hidden",
@@ -10928,7 +11339,8 @@
                         ]
                       }
                     ]
-                  }
+                  },
+                  {"field": "category", "scope": "force", "type": "add", "value": "7f5d-3fa3-1e92-3228"}
                 ]
               },
               {
@@ -10961,7 +11373,8 @@
                         ]
                       }
                     ]
-                  }
+                  },
+                  {"field": "category", "scope": "force", "type": "add", "value": "9260-3868-91a5-46cc"}
                 ]
               }
             ]
@@ -11988,17 +12401,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -22589,7 +23002,8 @@
           {"name": "M31", "id": "5955-4d64-7df7-9671", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
           {"name": "Lieutenant", "id": "9b85-f882-3d11-ef1a", "hidden": false, "primary": false, "targetId": "7f3b-8dcd-3e9e-0d9c"},
           {"name": "Infantry", "id": "4410-16f7-c4ee-8e1b", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
-          {"name": "Character", "id": "3668-a96f-fe60-d4f7", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"}
+          {"name": "Character", "id": "3668-a96f-fe60-d4f7", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"},
+          {"name": "SSHQ", "id": "90b8-624a-76a2-edde", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 30}],
         "entryLinks": [
@@ -22598,7 +23012,8 @@
         ],
         "infoLinks": [
           {"name": "And they shall know no Fear", "id": "6190-6a64-6ef4-d5ee", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"},
-          {"name": "Character", "id": "147f-b2f5-dd07-91a1", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"}
+          {"name": "Character", "id": "147f-b2f5-dd07-91a1", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
+          {"name": "Support Squad", "id": "5626-17ce-e4d1-b5c5", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}
         ],
         "selectionEntries": [
           {
@@ -24114,7 +24529,8 @@
           {"name": "Vetrans", "id": "1eec-8650-1cf2-73ae", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
           {"name": "M31", "id": "1292-6944-4177-5747", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
           {"name": "Infantry", "id": "8778-c027-d85d-c910", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
-          {"name": "Character", "id": "7256-39a9-49e6-14fc", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"}
+          {"name": "Character", "id": "7256-39a9-49e6-14fc", "hidden": false, "primary": false, "targetId": "bf2b-7ae1-7518-e819"},
+          {"name": "SSHQ", "id": "870c-08e2-9f09-820c", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "constraints": [{"id": "1768-b553-2796-8378", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "entryLinks": [
@@ -29279,17 +29695,17 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
                 "conditions": [
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -33500,7 +33916,8 @@
           {"name": "Vanguard", "id": "da06-85ff-d30a-76ae", "hidden": false, "primary": false, "targetId": "3b10-0fa2-1402-4cd2"},
           {"name": "[Chapter]", "id": "9642-efd2-4144-80f0", "hidden": false, "primary": false, "targetId": "109e-e658-ee85-f181"},
           {"name": "M42+", "id": "df00-2f4a-c765-dba2", "hidden": false, "primary": false, "targetId": "f012-d96a-f2a8-de0c"},
-          {"name": "Infantry", "id": "1778-9458-dfcb-5e40", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
+          {"name": "Infantry", "id": "1778-9458-dfcb-5e40", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "SST", "id": "c6fb-5764-e637-50a4", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
         "infoLinks": [
@@ -36870,10 +37287,19 @@
           {"name": "Damocles Command Rhino", "id": "e735-40d4-ab6f-7c41", "hidden": false, "primary": false, "targetId": "3614-8382-22d8-a32e"},
           {"name": "Tank", "id": "e320-6262-1e09-2418", "hidden": false, "primary": false, "targetId": "f18c-7036-60d2-364f"},
           {"name": "M31", "id": "1fbe-fd82-1c42-93e0", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
-          {"name": "Vehicle", "id": "2016-49f1-158e-f6d6", "hidden": false, "primary": false, "targetId": "0177-02e2-2373-23eb"}
+          {"name": "Vehicle", "id": "2016-49f1-158e-f6d6", "hidden": false, "primary": false, "targetId": "0177-02e2-2373-23eb"},
+          {"name": "SSHQ", "id": "62a5-f42d-40b7-70d3", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 100}],
         "entryLinks": [{"name": "Warlord", "id": "9de4-09a7-f637-0085", "hidden": false, "import": true, "targetId": "af31-89ae-7eb1-df93", "type": "selectionEntry"}],
+        "infoLinks": [
+          {"name": "And they shall know no Fear", "id": "d9e5-1866-22ce-92c5", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"},
+          {"name": "Relentless", "id": "40f0-f511-8b25-f6c7", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
+          {"name": "Hammer of Wrath (x)", "id": "c444-310b-00db-54a4", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+          {"name": "Fade & Fire", "id": "260e-39da-6e18-8e61", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
+          {"name": "Firing Protocols (x)", "id": "675c-de02-6014-a4a1", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+          {"name": "Support Squad", "id": "43f7-4151-d4a1-a9fb", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}
+        ],
         "rules": [
           {
             "name": "Tactical Interface",
@@ -40385,13 +40811,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "94da-d01e-4899-6ca8",
+                "childId": "9260-3868-91a5-46cc",
                 "childName": "Pride of the Chapter",
                 "field": "selections",
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "scope": "roster",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -40415,14 +40841,14 @@
                     "value": 1
                   },
                   {
-                    "childId": "94da-d01e-4899-6ca8",
+                    "childId": "9260-3868-91a5-46cc",
                     "childName": "Pride of the Chapter",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -40528,14 +40954,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "ac6b-c434-1a02-42cf",
+                        "childId": "1aed-2c07-3b2e-f15d",
                         "childName": "The Covenant of Fire",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
@@ -40555,14 +40981,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "cd59-26a1-fe37-c8ae",
+                        "childId": "8173-a3db-654f-884c",
                         "childName": "The Endless Crusade",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {

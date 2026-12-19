@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "19c4-6ab7-10c5-8fbe",
-    "revision": 14,
+    "revision": 15,
     "type": "catalogue",
     "catalogueLinks": [{"name": "New Catalogue (link)", "id": "569a-9f4d-f22d-da2b", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -56,7 +56,7 @@
         "name": "Brother Captain",
         "id": "f983-80c4-1e07-91bd",
         "hidden": false,
-        "constraints": [{"id": "080d-c554-f82b-437c", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "080d-c554-f82b-437c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "080d-c554-f82b-437c",
@@ -64,14 +64,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "50bb-1156-b21e-d24a",
+                "childId": "5bc6-58ab-bd7a-0ec1",
                 "childName": "Grey Knights Strike Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -134,7 +134,7 @@
         "name": "Watch Captain",
         "id": "a90f-1b14-8a01-88c1",
         "hidden": false,
-        "constraints": [{"id": "3e40-55be-e190-cf68", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "3e40-55be-e190-cf68", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "3e40-55be-e190-cf68",
@@ -142,14 +142,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a544-4439-7751-5faa",
+                "childId": "55c8-8500-30a1-0506",
                 "childName": "Deathwatch Kill Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -203,14 +203,14 @@
             "value": 3,
             "conditions": [
               {
-                "childId": "b1da-bd28-818c-54d9",
+                "childId": "1113-0f4f-6403-7f10",
                 "childName": "Witch Hunter Convent",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -221,7 +221,7 @@
         "name": "Deathwatch Kill Team",
         "id": "765f-01de-df6e-1119",
         "hidden": false,
-        "constraints": [{"id": "2982-b6a0-abf5-1184", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "2982-b6a0-abf5-1184", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "2982-b6a0-abf5-1184",
@@ -229,14 +229,14 @@
             "value": 3,
             "conditions": [
               {
-                "childId": "a544-4439-7751-5faa",
+                "childId": "55c8-8500-30a1-0506",
                 "childName": "Deathwatch Kill Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -247,7 +247,7 @@
         "name": "Grey Knights Strike Squad",
         "id": "36d9-3a0e-4b6b-f6b8",
         "hidden": false,
-        "constraints": [{"id": "8664-22fb-1c88-0329", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "8664-22fb-1c88-0329", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "8664-22fb-1c88-0329",
@@ -255,14 +255,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "50bb-1156-b21e-d24a",
+                "childId": "5bc6-58ab-bd7a-0ec1",
                 "childName": "Grey Knights Strike Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -325,7 +325,10 @@
             ]
           }
         ]
-      }
+      },
+      {"name": "Witch Hunter Convent", "id": "1113-0f4f-6403-7f10", "hidden": false},
+      {"name": "Deathwatch Kill Force", "id": "55c8-8500-30a1-0506", "hidden": false},
+      {"name": "Grey Knights Strike Force", "id": "5bc6-58ab-bd7a-0ec1", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -342,14 +345,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "b1da-bd28-818c-54d9",
+                "childId": "1113-0f4f-6403-7f10",
                 "childName": "Witch Hunter Convent",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -370,14 +373,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "b1da-bd28-818c-54d9",
+                "childId": "1113-0f4f-6403-7f10",
                 "childName": "Witch Hunter Convent",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -742,14 +745,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "b1da-bd28-818c-54d9",
+                "childId": "1113-0f4f-6403-7f10",
                 "childName": "Witch Hunter Convent",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -914,6 +917,367 @@
         ]
       }
     ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "2c40-35bb-a56b-b8c2",
+        "hidden": false,
+        "categoryLinks": [{"name": "Configuration", "id": "8c5e-2f53-ac7b-2228", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "1562-0f70-7979-5503", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "af72-e527-a2c2-8d86",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "7b97-f612-f2af-127c", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "f71d-6613-1db5-81a3", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "3feb-b4fb-aab6-558a",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "f349-5f92-e169-f0f1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "b819-3536-68ff-ca79", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "b819-3536-68ff-ca79",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "967f-f020-7e84-61b8",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "136b-9ecc-8655-d246", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "971f-3e5d-296e-62fb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "136b-9ecc-8655-d246",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "b185-5510-458e-1336", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "05ef-5c61-6f7a-c7ba",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "0f3d-eaec-f15c-aa0c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "228a-6d0a-8c4c-5b19",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "18df-dd46-7ec2-8db1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "3fb4-7c68-0c6f-c117",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "b0fa-ab85-27e0-00bf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "e2b3-34d5-7520-997b",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "bd05-1b9f-845b-7e2a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "d3cb-e93b-996a-3f0d",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "d35f-fc39-a15b-86bb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "e95c-43c6-2cd2-59c0", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "642c-e257-628b-8ffa", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "a13c-2a0b-fd5c-bfb5",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "5bfd-c08b-9873-ff41",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "3a8c-a55f-a279-a31d",
+                    "childName": "Imperium - Imperial Agents",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "ba42-f47d-fa76-abf3",
+            "hidden": false,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "3a8c-a55f-a279-a31d",
+                        "childName": "Imperium - Imperial Agents",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "a449-14f8-08a6-5a40",
+                        "childName": "Imperium - Space Marines",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "ae00-f16b-1c93-5c92",
+                        "childName": "Imperium - Imperial Guard",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "de0d-e9d3-a3b9-cf6d",
+                        "childName": "Imperium - Sisters of Battle",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "42ee-b2e7-9d9b-3c8b",
+                        "childName": "Imperium - Adeptus Mechanicus",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "1562-0f70-7979-5503",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1562-0f70-7979-5503",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1562-0f70-7979-5503",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1562-0f70-7979-5503",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
     "publications": [{"name": "The Long War - Codex Imperial Agents", "id": "19c4-6ab7-10c5-8fbe", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
       {
@@ -947,9 +1311,30 @@
               }
             ],
             "selectionEntries": [
-              {"name": "Witch Hunter Convent", "id": "b1da-bd28-818c-54d9", "hidden": false, "import": true, "type": "upgrade"},
-              {"name": "Deathwatch Kill Force", "id": "a544-4439-7751-5faa", "hidden": false, "import": true, "type": "upgrade"},
-              {"name": "Grey Knights Strike Force", "id": "50bb-1156-b21e-d24a", "hidden": false, "import": true, "type": "upgrade"},
+              {
+                "name": "Witch Hunter Convent",
+                "id": "b1da-bd28-818c-54d9",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "1113-0f4f-6403-7f10"}]
+              },
+              {
+                "name": "Deathwatch Kill Force",
+                "id": "a544-4439-7751-5faa",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "55c8-8500-30a1-0506"}]
+              },
+              {
+                "name": "Grey Knights Strike Force",
+                "id": "50bb-1156-b21e-d24a",
+                "hidden": false,
+                "import": true,
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "5bc6-58ab-bd7a-0ec1"}]
+              },
               {
                 "name": "Imperial Knight Household",
                 "id": "d38d-d0f6-98ee-1934",
@@ -997,14 +1382,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "a544-4439-7751-5faa",
+                "childId": "55c8-8500-30a1-0506",
                 "childName": "Deathwatch Kill Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -1261,7 +1646,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "constraints": [{"id": "a8bb-a453-c85b-d990", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+                "constraints": [{"id": "a8bb-a453-c85b-d990", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
                 "infoLinks": [{"name": "The Enemy Beyond", "id": "eac2-888a-7d80-e123", "hidden": false, "targetId": "d3ab-6a65-bceb-bb6b", "type": "rule"}],
                 "modifiers": [
                   {
@@ -1270,14 +1655,14 @@
                     "value": 1,
                     "conditions": [
                       {
-                        "childId": "50bb-1156-b21e-d24a",
+                        "childId": "5bc6-58ab-bd7a-0ec1",
                         "childName": "Grey Knights Strike Force",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -1299,7 +1684,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "constraints": [{"id": "f6ff-01ff-775f-b604", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+                "constraints": [{"id": "f6ff-01ff-775f-b604", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
                 "infoLinks": [{"name": "The Enemy Without", "id": "9b02-98ef-4a75-4120", "hidden": false, "targetId": "329c-3bf7-bea1-9a36", "type": "rule"}],
                 "modifiers": [
                   {
@@ -1308,14 +1693,14 @@
                     "value": 1,
                     "conditions": [
                       {
-                        "childId": "a544-4439-7751-5faa",
+                        "childId": "55c8-8500-30a1-0506",
                         "childName": "Deathwatch Kill Force",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -1346,14 +1731,14 @@
                     "value": 1,
                     "conditions": [
                       {
-                        "childId": "b1da-bd28-818c-54d9",
+                        "childId": "1113-0f4f-6403-7f10",
                         "childName": "Witch Hunter Convent",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -1419,14 +1804,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "50bb-1156-b21e-d24a",
+                "childId": "5bc6-58ab-bd7a-0ec1",
                 "childName": "Grey Knights Strike Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -1636,14 +2021,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "50bb-1156-b21e-d24a",
+                "childId": "5bc6-58ab-bd7a-0ec1",
                 "childName": "Grey Knights Strike Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -1804,14 +2189,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "50bb-1156-b21e-d24a",
+                "childId": "5bc6-58ab-bd7a-0ec1",
                 "childName": "Grey Knights Strike Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -2008,14 +2393,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "50bb-1156-b21e-d24a",
+                "childId": "5bc6-58ab-bd7a-0ec1",
                 "childName": "Grey Knights Strike Force",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4529,7 +4914,8 @@
           {"name": "Captain", "id": "d0f1-9e22-70f8-0d29", "hidden": false, "primary": false, "targetId": "875f-9975-8052-0495"},
           {"name": "M31", "id": "2a49-310d-df8f-0181", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
           {"name": "Infantry", "id": "5203-d907-d0db-688b", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
-          {"name": "Watch Captain", "id": "f613-a07c-f9fe-4fec", "hidden": false, "primary": false, "targetId": "a90f-1b14-8a01-88c1"}
+          {"name": "Watch Captain", "id": "f613-a07c-f9fe-4fec", "hidden": false, "primary": false, "targetId": "a90f-1b14-8a01-88c1"},
+          {"name": "SSHQ", "id": "e9f3-33a4-9591-bf0d", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "constraints": [{"id": "9178-1622-d79b-23fa", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 60}],
@@ -4560,6 +4946,24 @@
                 "scope": "force",
                 "shared": true,
                 "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "scope": "unit",
+            "type": "remove",
+            "value": "56bb-ccc5-5fb7-3101",
+            "conditions": [
+              {
+                "childId": "55c8-8500-30a1-0506",
+                "childName": "Deathwatch Kill Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -5529,7 +5933,8 @@
           {"name": "Grey Knights", "id": "0191-d3eb-b5c2-506c", "hidden": false, "primary": false, "targetId": "2ca5-bfe6-4e25-de28"},
           {"name": "Brother Captain", "id": "c2be-53a2-9d79-f549", "hidden": false, "primary": false, "targetId": "f983-80c4-1e07-91bd"},
           {"name": "Psyker", "id": "7427-aba5-aa6e-8074", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
-          {"name": "Infantry", "id": "8222-9005-a40b-ae06", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
+          {"name": "Infantry", "id": "8222-9005-a40b-ae06", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "SSHQ", "id": "e8fb-e0ad-7f7b-d150", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "constraints": [{"id": "e8da-c5b1-e82f-a04a", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 80}],
@@ -5564,6 +5969,24 @@
                 "scope": "force",
                 "shared": true,
                 "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "scope": "unit",
+            "type": "remove",
+            "value": "56bb-ccc5-5fb7-3101",
+            "conditions": [
+              {
+                "childId": "5bc6-58ab-bd7a-0ec1",
+                "childName": "Grey Knights Strike Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -7115,7 +7538,8 @@
           {"name": "[Ordo Hereticus]", "id": "25c3-a17e-0ee8-af75", "hidden": false, "primary": false, "targetId": "8837-f637-2e1e-9e53"},
           {"name": "Celestians", "id": "7caf-7b59-3305-7a98", "hidden": false, "primary": false, "targetId": "4427-7876-a9bf-08de"},
           {"name": "Troop", "id": "4df8-b4fb-d4f5-9c24", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
-          {"name": "Vetrans", "id": "5d7f-c412-a7a0-edb7", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"}
+          {"name": "Vetrans", "id": "5d7f-c412-a7a0-edb7", "hidden": false, "primary": false, "targetId": "6ce5-b373-d16a-52f6"},
+          {"name": "SST", "id": "5a49-716b-f946-01fa", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 13}],
         "infoLinks": [
@@ -7138,6 +7562,24 @@
                 "scope": "force",
                 "shared": true,
                 "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "scope": "unit",
+            "type": "remove",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "1113-0f4f-6403-7f10",
+                "childName": "Witch Hunter Convent",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -7424,7 +7866,8 @@
           {"name": "Deathwatch", "id": "e1e8-01eb-f68f-c041", "hidden": false, "primary": false, "targetId": "762d-113c-b32d-5dbb"},
           {"name": "Faction: Space Marines", "id": "86dd-33b4-5b27-4013", "hidden": false, "primary": false, "targetId": "14ac-ce60-d7a3-b846"},
           {"name": "Troop", "id": "db1f-c1d6-0824-e278", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
-          {"name": "Deathwatch Kill Team", "id": "8f25-6d7b-423a-dfd1", "hidden": false, "primary": false, "targetId": "765f-01de-df6e-1119"}
+          {"name": "Deathwatch Kill Team", "id": "8f25-6d7b-423a-dfd1", "hidden": false, "primary": false, "targetId": "765f-01de-df6e-1119"},
+          {"name": "SST", "id": "091c-c04e-46c6-6728", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
         "entryLinks": [
@@ -7531,6 +7974,24 @@
                 "scope": "force",
                 "shared": true,
                 "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "scope": "unit",
+            "type": "remove",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "55c8-8500-30a1-0506",
+                "childName": "Deathwatch Kill Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -9491,7 +9952,8 @@
           {"name": "Grey Knights", "id": "fd6e-a51b-6115-fe39", "hidden": false, "primary": false, "targetId": "2ca5-bfe6-4e25-de28"},
           {"name": "Psyker", "id": "af8c-5bee-c310-195b", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
           {"name": "Grey Knights Strike Squad", "id": "7687-425d-bc83-dbbb", "hidden": false, "primary": false, "targetId": "36d9-3a0e-4b6b-f6b8"},
-          {"name": "Troop", "id": "dcf3-9877-7138-3175", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}
+          {"name": "Troop", "id": "dcf3-9877-7138-3175", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
+          {"name": "SST", "id": "578b-55a9-8555-6e8e", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 190}],
         "entryLinks": [{"name": "Justicar", "id": "c54b-e1e4-5a38-fafc", "hidden": false, "targetId": "1bc1-93b7-2677-4bff", "type": "selectionEntry"}],
@@ -9516,6 +9978,24 @@
                 "scope": "force",
                 "shared": true,
                 "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "scope": "unit",
+            "type": "remove",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "5bc6-58ab-bd7a-0ec1",
+                "childName": "Grey Knights Strike Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -10015,6 +10495,8 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "a5ad-780f-280e-96d4", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
+            "infoLinks": [{"name": "Support Squad", "id": "0805-7c8b-86a3-0dcd", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {
                 "field": "hidden",
@@ -10022,14 +10504,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "50bb-1156-b21e-d24a",
+                    "childId": "5bc6-58ab-bd7a-0ec1",
                     "childName": "Grey Knights Strike Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -14248,7 +14730,8 @@
           {"name": "HQ", "id": "7fbb-005a-45d6-102c", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
           {"name": "[Ordo]", "id": "242f-8802-efb8-10ad", "hidden": false, "primary": false, "targetId": "91ce-fd87-60cf-30ef"},
           {"name": "Infantry", "id": "65b4-88f3-e7c6-9ac7", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
-          {"name": "Inquisitorial Acolytes", "id": "14a1-cb8e-c2c6-4e43", "hidden": false, "primary": false, "targetId": "f79a-299b-0c88-12d9"}
+          {"name": "Inquisitorial Acolytes", "id": "14a1-cb8e-c2c6-4e43", "hidden": false, "primary": false, "targetId": "f79a-299b-0c88-12d9"},
+          {"name": "SSHQ", "id": "d611-3e34-7b69-4b15", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
         "entryLinks": [
@@ -20091,25 +20574,25 @@
                     "value": 1
                   },
                   {
-                    "childId": "a544-4439-7751-5faa",
+                    "childId": "55c8-8500-30a1-0506",
                     "childName": "Deathwatch Kill Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "50bb-1156-b21e-d24a",
+                    "childId": "5bc6-58ab-bd7a-0ec1",
                     "childName": "Grey Knights Strike Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -20157,14 +20640,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a544-4439-7751-5faa",
+                    "childId": "55c8-8500-30a1-0506",
                     "childName": "Deathwatch Kill Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20194,14 +20677,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a544-4439-7751-5faa",
+                    "childId": "55c8-8500-30a1-0506",
                     "childName": "Deathwatch Kill Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20231,14 +20714,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a544-4439-7751-5faa",
+                    "childId": "55c8-8500-30a1-0506",
                     "childName": "Deathwatch Kill Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20268,14 +20751,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "50bb-1156-b21e-d24a",
+                    "childId": "5bc6-58ab-bd7a-0ec1",
                     "childName": "Grey Knights Strike Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20342,14 +20825,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "50bb-1156-b21e-d24a",
+                    "childId": "5bc6-58ab-bd7a-0ec1",
                     "childName": "Grey Knights Strike Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20379,14 +20862,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "50bb-1156-b21e-d24a",
+                    "childId": "5bc6-58ab-bd7a-0ec1",
                     "childName": "Grey Knights Strike Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20819,14 +21302,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "b1da-bd28-818c-54d9",
+                    "childId": "1113-0f4f-6403-7f10",
                     "childName": "Witch Hunter Convent",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20858,14 +21341,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a544-4439-7751-5faa",
+                    "childId": "55c8-8500-30a1-0506",
                     "childName": "Deathwatch Kill Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20936,14 +21419,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "50bb-1156-b21e-d24a",
+                    "childId": "5bc6-58ab-bd7a-0ec1",
                     "childName": "Grey Knights Strike Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
