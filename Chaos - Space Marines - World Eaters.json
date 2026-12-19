@@ -7,7 +7,7 @@
     "gameSystemRevision": 24,
     "library": true,
     "publicationId": "53a6-aafa-a1a1-0443",
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Chaos - shared rules", "id": "b3b4-22c1-3a9e-8c52", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
@@ -3047,7 +3047,7 @@
         "comment": "todo: in Fast section?, Infantry, not Cavalry?",
         "hidden": false,
         "import": true,
-        "type": "model",
+        "type": "unit",
         "categoryLinks": [
           {"name": "Troop", "id": "e3a1-4907-4317-8f92", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
           {"name": "Infantry", "id": "d6f4-fad7-5613-a346", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
@@ -4576,6 +4576,25 @@
             ]
           },
           {"name": "Furious Charge (x)", "id": "260f-d4c7-e371-1fb5", "hidden": false, "targetId": "7c71-ce9d-5649-36e8", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "5a75-d198-c576-2cb3",
+                "childName": "[World Eaters]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "ancestor",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -5019,6 +5038,7 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "fda1-deaf-bd7a-26d6", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "infoLinks": [{"name": "Support Squad", "id": "fbcd-1958-b197-f694", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {

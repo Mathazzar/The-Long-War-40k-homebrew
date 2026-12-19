@@ -8,7 +8,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "3cdc-bfbe-759f-8d6b",
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "[Klan]", "id": "5ee1-b487-b991-0e62", "hidden": false},
@@ -323,7 +323,7 @@
         "name": "Grot Tank Kommander",
         "id": "2e56-bb37-33c6-9e9d",
         "hidden": false,
-        "constraints": [{"id": "52d2-4303-6466-6246", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "52d2-4303-6466-6246", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "52d2-4303-6466-6246",
@@ -331,14 +331,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "0198-f6e3-07cc-645e",
+                "childId": "4541-af95-932f-5459",
                 "childName": "Grotzkrieg",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -455,7 +455,7 @@
         "name": "Grot Tanks",
         "id": "3059-efdf-7bd7-3019",
         "hidden": false,
-        "constraints": [{"id": "a358-345d-612e-11fe", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "a358-345d-612e-11fe", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "a358-345d-612e-11fe",
@@ -463,11 +463,11 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "0198-f6e3-07cc-645e",
+                "childId": "4541-af95-932f-5459",
                 "childName": "Grotzkrieg",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
@@ -692,6 +692,295 @@
             ]
           }
         ]
+      },
+      {"name": "Grotzkrieg", "id": "4541-af95-932f-5459", "hidden": false}
+    ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "ae93-24db-5f32-4101",
+        "hidden": false,
+        "categoryLinks": [{"name": "Configuration", "id": "ea35-facd-4600-c3f3", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "abfd-cc77-69d5-1fbe", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "706d-9179-8bf5-d3bd",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "520b-e921-f787-8683", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "dc64-75a2-128f-c34b", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "9321-e11d-0824-42ab",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "3398-48a1-365f-a6d7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "9cf5-5ba8-2494-ab6d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "9cf5-5ba8-2494-ab6d",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "788e-c57b-082f-5783",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "1517-bf92-e091-3d20", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "da47-7370-5f9d-125e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "1517-bf92-e091-3d20",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "408a-e9bd-93f3-fcfa", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "f691-472b-5875-e4c4",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "cd8d-866b-2a73-9345", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "4c89-886e-612d-76ea",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "9ef3-2e60-4b1d-2f4a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "8ae3-640a-6b55-e8c7",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "7a8b-90e5-c5d9-e3aa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "5baf-5f10-7a41-64a7",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "1f07-fd84-2e6c-3edd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "30b8-0cda-7f28-13e2",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "cfb7-662f-5015-c0e0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "402b-742a-b821-3d2f", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "1139-9792-e324-e7ca", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "0d14-9d97-ce70-d6b5",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "8c8d-569a-2e13-8a65",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8e9e-04f6-68b8-1dc0",
+                    "childName": "Xenos - Orks",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "abfd-cc77-69d5-1fbe",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "abfd-cc77-69d5-1fbe",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "abfd-cc77-69d5-1fbe",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "abfd-cc77-69d5-1fbe",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       }
     ],
     "publications": [{"name": "The Long War - Codex Orks", "id": "3cdc-bfbe-759f-8d6b", "hidden": false, "publisher": "5.0"}],
@@ -820,7 +1109,15 @@
                 "page": "33",
                 "publicationId": "3cdc-bfbe-759f-8d6b",
                 "type": "upgrade",
-                "modifiers": [{"affects": "entries.recursive.5ee1-b487-b991-0e62", "field": "hidden", "scope": "force", "type": "set", "value": true}]
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {"affects": "entries.recursive.5ee1-b487-b991-0e62", "field": "hidden", "scope": "force", "type": "set", "value": true},
+                      {"field": "category", "scope": "force", "type": "add", "value": "4541-af95-932f-5459"}
+                    ]
+                  }
+                ]
               }
             ]
           }
@@ -2274,14 +2571,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "0198-f6e3-07cc-645e",
+                "childId": "4541-af95-932f-5459",
                 "childName": "Grotzkrieg",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -3145,7 +3442,8 @@
           {"name": "[Klan]", "id": "99f7-a1e3-1189-d255", "hidden": false, "primary": false, "targetId": "5ee1-b487-b991-0e62"},
           {"name": "Nob War Leader", "id": "570f-2c1f-7f46-3dc5", "hidden": false, "primary": false, "targetId": "8159-62f1-d8c4-bf12"},
           {"name": "M31", "id": "cc56-51a3-7987-dcec", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
-          {"name": "Infantry", "id": "4148-4302-653e-fda7", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
+          {"name": "Infantry", "id": "4148-4302-653e-fda7", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "SSHQ", "id": "3076-4462-1150-bccd", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 40}],
         "entryLinks": [
@@ -3748,7 +4046,8 @@
           {"name": "Tech-Priest", "id": "5e9f-2b2a-7533-e875", "hidden": false, "primary": false, "targetId": "69c3-b571-197c-4f99"},
           {"name": "M31", "id": "f1a4-6639-3ee2-d5cd", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
           {"name": "Vehicle", "id": "6e95-bc07-b927-de10", "hidden": false, "primary": false, "targetId": "0177-02e2-2373-23eb"},
-          {"name": "TP", "id": "7bcd-c8c2-4e61-52e2", "hidden": false, "primary": false, "targetId": "6b3b-eb7a-a56b-0aa2"}
+          {"name": "TP", "id": "7bcd-c8c2-4e61-52e2", "hidden": false, "primary": false, "targetId": "6b3b-eb7a-a56b-0aa2"},
+          {"name": "SSE", "id": "5d49-3b6d-dca6-3cbd", "hidden": false, "primary": false, "targetId": "9198-6506-b2c7-5087"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 70}],
         "entryLinks": [
@@ -3811,6 +4110,25 @@
           {"name": "Fade & Fire", "id": "7d20-35e6-1049-d763", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
           {"name": "Battle Smith (x)", "id": "b2cd-8b93-55a0-1bf8", "hidden": false, "targetId": "1bae-372c-fb85-7975", "type": "rule"},
           {"name": "Expendable", "id": "3d2e-5e9a-88ea-3975", "hidden": false, "targetId": "10fa-7459-7b04-1f93", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "remove",
+            "value": "56bb-ccc5-5fb7-3101",
+            "conditions": [
+              {
+                "childId": "4541-af95-932f-5459",
+                "childName": "Grotzkrieg",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
         ],
         "rules": [
           {
@@ -6487,7 +6805,8 @@
           {"name": "Troop", "id": "5cdd-f41b-03b2-8764", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
           {"name": "Nob Mob", "id": "ead2-7cfc-dea9-96d5", "hidden": false, "primary": false, "targetId": "04b3-fb4a-7dbc-f182"},
           {"name": "M31", "id": "f3a8-bf22-d5dc-9dda", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
-          {"name": "Infantry", "id": "38bf-51c2-79b6-614c", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
+          {"name": "Infantry", "id": "38bf-51c2-79b6-614c", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "SST", "id": "bded-d8a3-a6c9-2f97", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "entryLinks": [
           {
@@ -6524,7 +6843,8 @@
           {"name": "Troop", "id": "2233-58ae-f62d-b5fd", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
           {"name": "Gretchin Mob", "id": "9d0a-c95d-4ac3-eed1", "hidden": false, "primary": false, "targetId": "ee50-8707-5332-c9d4"},
           {"name": "M31", "id": "a0b2-ad2e-bf32-7553", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
-          {"name": "Infantry", "id": "fa05-acb9-ebf0-2113", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
+          {"name": "Infantry", "id": "fa05-acb9-ebf0-2113", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "SST", "id": "0a24-3a73-a6a1-0f6e", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "infoLinks": [
           {"name": "Grot Mob", "id": "856f-1541-13b3-1d07", "hidden": false, "targetId": "2fa6-a2fb-6f69-b2d7", "type": "rule"},
@@ -8949,14 +9269,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "0198-f6e3-07cc-645e",
+                    "childId": "4541-af95-932f-5459",
                     "childName": "Grotzkrieg",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]

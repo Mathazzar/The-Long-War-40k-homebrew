@@ -7,7 +7,7 @@
     "gameSystemRevision": 24,
     "library": true,
     "publicationId": "bf76-c21f-a093-2961",
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Chaos - shared rules", "id": "038b-d81b-d2cc-ce11", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
     "categoryEntries": [
@@ -839,6 +839,7 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "6a08-db9c-7243-9b0c", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "infoLinks": [{"name": "Support Squad", "id": "8396-e110-48d1-6a47", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {
@@ -1792,6 +1793,25 @@
           {"name": "Relentless", "id": "1ecb-ba81-df38-8e42", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
           {"name": "Slow and purposeful", "id": "9db0-6be9-fb68-d467", "hidden": false, "targetId": "5424-9bb7-d620-92b1", "type": "rule"},
           {"name": "Move through Cover", "id": "2c75-3da6-667e-d181", "hidden": false, "targetId": "8b84-75ff-3191-46fa", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "dc2f-fa44-6c70-a51e",
+                "childName": "[Thousand Sons]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
