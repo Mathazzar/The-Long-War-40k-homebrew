@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "1606-03fb-e01d-e0cf",
-    "revision": 26,
+    "revision": 27,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -10581,148 +10581,153 @@
       {
         "name": "Crusade Battle Pack",
         "id": "6494-17cd-6379-6864",
+        "childForcesLabel": "Detachment",
         "hidden": false,
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "983b-5920-d9ec-1ecd", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "93b6-4bad-895e-5001", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "43c0-a465-7994-6cd6",
+            "hidden": false,
+            "sortIndex": 1,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditionGroups": [
+                          {
+                            "type": "and",
+                            "conditions": [
+                              {
+                                "childId": "41ca-4b23-3628-28b8",
+                                "childName": "[Space Wolves]",
+                                "field": "selections",
+                                "includeChildForces": true,
+                                "includeChildSelections": false,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "notInstanceOf",
+                                "value": 1
+                              },
+                              {
+                                "childId": "3a8c-a55f-a279-a31d",
+                                "childName": "Imperium - Imperial Agents",
+                                "field": "forces",
+                                "includeChildSelections": false,
+                                "scope": "primary-catalogue",
+                                "shared": true,
+                                "type": "instanceOf",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ],
+                        "conditions": [
+                          {
+                            "childId": "6dd6-ae0e-57c0-a5f7",
+                            "childName": "Imperium - Talons of the Emperor",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      },
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "62b1-3564-27e6-ebbb",
+                            "childName": "[Minotaurs]",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": false,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "notInstanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "6e84-25be-0f58-4c5e",
+                        "childName": "[Dark Angels]",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": false,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "name": "Crusade Detatchment",
             "id": "7e8b-1338-ac03-9fe3",
             "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "7a11-3d32-40a0-e835", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "00e3-359a-47aa-f1e9", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "8a94-d6f9-5809-9705",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "bcb1-6d89-ef5b-ec75", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "c42c-c946-0aa5-7b11", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "c42c-c946-0aa5-7b11",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "d95b-53bb-38fe-4817",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "1976-a0fd-7e40-c7f9", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "f493-dc90-e40a-9f8f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "1976-a0fd-7e40-c7f9",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "b504-3a52-d314-c9ab", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "655e-2f09-99c6-3710",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "8806-9e86-9193-b416", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "12f7-1458-71aa-95fe",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "d05d-c6da-9b5b-cb29", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "c8c5-5940-400b-3668",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "e385-f05e-163f-29c7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "0fd7-1431-00d7-9df0",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "75e9-960e-eb67-f640", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "0138-4871-6f4d-0810",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "fce6-518a-0707-bfe9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "d988-8f7b-db27-d2c5", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "9d7c-27e9-ff69-0443", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "1d15-d88b-93b7-dc22",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "613c-d863-faa9-c020",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -10738,79 +10743,6 @@
                     "shared": true,
                     "type": "notInstanceOf",
                     "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "forceEntryLinks": [
-          {
-            "name": "Allied Detatchment",
-            "id": "43c0-a465-7994-6cd6",
-            "hidden": false,
-            "targetId": "24ec-3d2c-456d-fe9a",
-            "type": "forceEntry",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "6dd6-ae0e-57c0-a5f7",
-                        "childName": "Imperium - Talons of the Emperor",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ae00-f16b-1c93-5c92",
-                        "childName": "Imperium - Imperial Guard",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "de0d-e9d3-a3b9-cf6d",
-                        "childName": "Imperium - Sisters of Battle",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "42ee-b2e7-9d9b-3c8b",
-                        "childName": "Imperium - Adeptus Mechanicus",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3a8c-a55f-a279-a31d",
-                        "childName": "Imperium - Imperial Agents",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
                   }
                 ]
               }

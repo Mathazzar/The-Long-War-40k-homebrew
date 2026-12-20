@@ -7,7 +7,7 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "37ca-6494-9a87-a7cb",
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Chaos - shared rules", "id": "63e7-0886-105d-c2d6", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
     "categoryEntries": [
@@ -958,174 +958,17 @@
       {
         "name": "Crusade Battle Pack",
         "id": "f3af-3e3d-77a7-4c93",
+        "childForcesLabel": "Detachment",
         "hidden": false,
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "b708-3507-653d-8acc", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "4833-a82f-1588-8135", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
-          {
-            "name": "Crusade Detatchment",
-            "id": "043b-3aef-4b3c-f7ce",
-            "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "dc96-dc9d-4d92-d33b", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "600b-c2c1-10f6-cba7", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "f957-a60b-a53e-0c50",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "546f-422d-5dc9-b186", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "1f90-0be9-014f-acbd", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "1f90-0be9-014f-acbd",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "2ab0-dfd6-3740-1424",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "8a73-f386-c74b-2cd5", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "44af-6e43-d868-5848", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "8a73-f386-c74b-2cd5",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "df87-ae04-1932-0cb1", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "b3c5-16b9-0146-7c51",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "2aa0-44e1-025d-0574", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "3676-9710-e431-49a2",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "be34-7e94-b2ac-ca4e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "4eba-b629-abf8-7ae6",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "228c-bb78-def8-b726", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "5f2d-bfb1-1bae-fb18",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "6498-4766-f1ad-8bd4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "0e2b-b102-5718-ca49",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "a319-58dd-bbb2-1cc1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "09dc-934f-8365-1f6b", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "76a3-a7dd-5d0f-d09a", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "e387-1802-ed10-878f",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "09bd-882b-219d-0044",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "f634-4ef7-932a-8dfa",
-                    "childName": "Chaos - Renegades & Heretics",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "forceEntryLinks": [
           {
             "name": "Allied Detatchment",
             "id": "4b30-cf0f-bda5-35f9",
             "hidden": false,
+            "sortIndex": 1,
             "targetId": "24ec-3d2c-456d-fe9a",
             "type": "forceEntry",
             "modifiers": [
@@ -1168,6 +1011,33 @@
                         "value": 1
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Crusade Detatchment",
+            "id": "043b-3aef-4b3c-f7ce",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "f634-4ef7-932a-8dfa",
+                    "childName": "Chaos - Renegades & Heretics",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
                   }
                 ]
               }

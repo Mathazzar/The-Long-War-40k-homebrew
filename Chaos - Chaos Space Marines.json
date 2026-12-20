@@ -7,7 +7,7 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "cd32-7680-79bc-f6c6",
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Chaos - shared rules", "id": "e987-556f-6a19-3a66", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
@@ -1886,6 +1886,7 @@
       {
         "name": "Crusade Battle Pack",
         "id": "2648-cc27-b80a-a8f8",
+        "childForcesLabel": "Detachment",
         "hidden": false,
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "ede6-b454-05fc-722d", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
@@ -1895,6 +1896,7 @@
             "name": "Crusade Detatchment",
             "id": "5da9-b70f-d71c-bc9b",
             "hidden": false,
+            "sortIndex": 0,
             "categoryLinks": [
               {"name": "Rite of War", "id": "6b14-9ed3-9fa9-8b84", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
               {"name": "Allegiance", "id": "2533-f718-c7a7-c988", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
@@ -1991,7 +1993,76 @@
                 "hidden": false,
                 "targetId": "2285-8753-500e-a8f0",
                 "tracked": true,
-                "constraints": [{"id": "cf9c-ac1d-2c97-f9cb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                "constraints": [{"id": "cf9c-ac1d-2c97-f9cb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "83b7-18cf-114f-ce75",
+                        "childName": "Night Lords ‘Claw’ Company",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": false,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "cf9c-ac1d-2c97-f9cb",
+                        "type": "increment",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7212-ae7b-bd0a-69e5",
+                                "childName": "Average (1500 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "a344-db50-458b-6942",
+                                "childName": "Small (1000 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "field": "cf9c-ac1d-2c97-f9cb",
+                        "type": "increment",
+                        "value": 2,
+                        "conditions": [
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "name": "Fortification",
@@ -1999,7 +2070,76 @@
                 "hidden": false,
                 "targetId": "afd1-1404-6ffb-02d8",
                 "tracked": true,
-                "constraints": [{"id": "82f5-c9ea-bbdd-4a90", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+                "constraints": [{"id": "82f5-c9ea-bbdd-4a90", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "98aa-8c83-0845-c0b1",
+                        "childName": "Iron Nexus",
+                        "field": "selections",
+                        "includeChildForces": true,
+                        "includeChildSelections": false,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "82f5-c9ea-bbdd-4a90",
+                        "type": "increment",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7212-ae7b-bd0a-69e5",
+                                "childName": "Average (1500 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "a344-db50-458b-6942",
+                                "childName": "Small (1000 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "field": "82f5-c9ea-bbdd-4a90",
+                        "type": "increment",
+                        "value": 2,
+                        "conditions": [
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               },
               {"name": "Lord of War", "id": "5431-702b-0550-6609", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
               {"name": "Free Force Organization", "id": "2e65-9b00-5a7e-c2cd", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
@@ -2054,6 +2194,7 @@
             "name": "Allied Detatchment",
             "id": "19ad-ab24-a35f-63f8",
             "hidden": false,
+            "sortIndex": 1,
             "targetId": "24ec-3d2c-456d-fe9a",
             "type": "forceEntry",
             "modifiers": [
@@ -2063,36 +2204,65 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "f634-4ef7-932a-8dfa",
+                            "childName": "Chaos - Renegades & Heretics",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "d9aa-9c91-9dd0-6ef3",
+                            "childName": "Chaos - Chaos Daemons",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "d8cd-cdb0-4f9c-c75a",
+                            "childName": "Chaos - Chaos Space Marines",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
                     "conditions": [
                       {
-                        "childId": "f634-4ef7-932a-8dfa",
-                        "childName": "Chaos - Renegades & Heretics",
-                        "field": "forces",
+                        "childId": "205a-c2b1-551c-544c",
+                        "childName": "Coils of the Hydra",
+                        "field": "selections",
+                        "includeChildForces": true,
                         "includeChildSelections": false,
-                        "scope": "primary-catalogue",
+                        "scope": "roster",
                         "shared": true,
-                        "type": "instanceOf",
+                        "type": "notInstanceOf",
                         "value": 1
                       },
                       {
-                        "childId": "d9aa-9c91-9dd0-6ef3",
-                        "childName": "Chaos - Chaos Daemons",
-                        "field": "forces",
+                        "childId": "d6d6-4cc1-45e4-a22e",
+                        "childName": "Butcher Horde",
+                        "field": "selections",
+                        "includeChildForces": true,
                         "includeChildSelections": false,
-                        "scope": "primary-catalogue",
+                        "scope": "roster",
                         "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "d8cd-cdb0-4f9c-c75a",
-                        "childName": "Chaos - Chaos Space Marines",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
