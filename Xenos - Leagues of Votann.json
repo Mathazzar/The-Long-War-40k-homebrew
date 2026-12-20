@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "8b9a-ca55-ffcd-1a2b",
-    "revision": 3,
+    "revision": 5,
     "type": "catalogue",
     "categoryEntries": [
       {
@@ -189,8 +189,8 @@
           {
             "id": "f10f-a1bb-bf55-5df5",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -204,14 +204,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "607a-c5a7-21e8-e952",
+                "childId": "99d6-87cb-2ec9-ba78",
                 "childName": "Brokhyr Construction Band",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -361,8 +361,8 @@
           {
             "id": "5e39-878c-1354-10c4",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -376,14 +376,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "607a-c5a7-21e8-e952",
+                "childId": "99d6-87cb-2ec9-ba78",
                 "childName": "Brokhyr Construction Band",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -400,8 +400,8 @@
           {
             "id": "59b4-60d7-43d0-63e7",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -415,15 +415,369 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "607a-c5a7-21e8-e952",
+                "childId": "99d6-87cb-2ec9-ba78",
                 "childName": "Brokhyr Construction Band",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {"name": "Brokhyr Construction Band", "id": "99d6-87cb-2ec9-ba78", "hidden": false},
+      {"name": "Pioneer Expedition", "id": "e636-d420-0b24-4219", "hidden": false}
+    ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "875e-1d20-1fa8-768b",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "3ba8-8b1f-d237-04cf", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "cb1d-b659-418b-2215", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "cfc6-c084-1e18-20f5",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "c83b-20db-bd4e-1593", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "2362-fffe-6a87-a7eb", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "c991-a63b-0c3b-c18e",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "9e3e-d3d7-c1ee-474d", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "471f-1a0c-2335-0144", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "471f-1a0c-2335-0144",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "cd24-136d-2023-413a",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "27c0-8875-35ba-0a35", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "3a8f-55e8-5648-42d3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "27c0-8875-35ba-0a35",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "d0c8-5476-b936-b639", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "7290-9d32-4fa0-f5d3",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "ae45-553e-cbec-18b3", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "976a-a6d0-ec0e-9229",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "c554-7291-6d85-99b2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "e6f3-176a-59ba-6434",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "6f90-c27a-baa2-3965", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "a4bb-9d71-1d88-1934",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "ee63-cbfe-7a2d-71bb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "b040-fffb-58e1-d7d1",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "c7b3-0f2d-52f7-31e8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "73c7-5770-f850-ae9d", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "1116-14fd-2f83-4e15", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "f695-ed62-be8f-87df",
+                "automatic": true,
                 "field": "selections",
                 "includeChildForces": true,
                 "includeChildSelections": true,
-                "scope": "force",
+                "scope": "roster",
                 "shared": true,
-                "type": "atLeast",
+                "type": "min",
                 "value": 1
+              },
+              {
+                "id": "f2b7-d5c9-3a16-8aae",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8609-c91c-349d-4713",
+                    "childName": "Xenos - Leagues of Votann",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "acfa-934a-674e-5f7a",
+            "hidden": false,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "8e9e-04f6-68b8-1dc0",
+                        "childName": "Xenos - Orks",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "ae00-f16b-1c93-5c92",
+                        "childName": "Imperium - Imperial Guard",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "636f-d3ae-a541-be52",
+                        "childName": "Xenos - T'au Empire",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "3a8c-a55f-a279-a31d",
+                        "childName": "Imperium - Imperial Agents",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "cb1d-b659-418b-2215",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "cb1d-b659-418b-2215",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "cb1d-b659-418b-2215",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "cb1d-b659-418b-2215",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -508,7 +862,8 @@
                 "import": true,
                 "page": "21",
                 "publicationId": "8b9a-ca55-ffcd-1a2b",
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "e636-d420-0b24-4219"}]
               },
               {
                 "name": "Cthonian Guild Crew",
@@ -545,7 +900,8 @@
                       {"affects": "entries.forces.recursive.8799-19a2-76e8-5088", "field": "hidden", "scope": "force", "type": "set", "value": true},
                       {"affects": "entries.forces.recursive.f31e-400f-9091-7ebc", "field": "hidden", "scope": "force", "type": "set", "value": true},
                       {"affects": "entries.forces.recursive.1688-4b4b-d307-a796", "field": "hidden", "scope": "force", "type": "set", "value": true},
-                      {"affects": "entries.forces.recursive.76eb-7b82-0bdb-5c70", "field": "hidden", "scope": "force", "type": "set", "value": true}
+                      {"affects": "entries.forces.recursive.76eb-7b82-0bdb-5c70", "field": "hidden", "scope": "force", "type": "set", "value": true},
+                      {"field": "category", "scope": "force", "type": "add", "value": "99d6-87cb-2ec9-ba78"}
                     ]
                   }
                 ]
@@ -1236,7 +1592,8 @@
           {"name": "[League]", "id": "abb2-83bf-d31b-6782", "hidden": false, "primary": false, "targetId": "6649-5eeb-4000-b867"},
           {"name": "HQ", "id": "d98f-053b-018d-628e", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
           {"name": "Infantry", "id": "fd78-c23a-54fb-4728", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
-          {"name": "Einhyr Champion", "id": "30b9-b1da-c5a7-de67", "hidden": false, "primary": false, "targetId": "1aa7-59d3-597d-5ae9"}
+          {"name": "Einhyr Champion", "id": "30b9-b1da-c5a7-de67", "hidden": false, "primary": false, "targetId": "1aa7-59d3-597d-5ae9"},
+          {"name": "SSHQ", "id": "f730-82a9-3e25-ca95", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 60}],
         "entryLinks": [
@@ -1425,7 +1782,8 @@
           {"name": "Infantry", "id": "5234-be04-c965-2946", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Brokhyr Iron-Master", "id": "cd19-9943-f210-27ae", "hidden": false, "primary": false, "targetId": "1fc5-4653-c9ea-8355"},
           {"name": "Brokhyr", "id": "52f0-871e-adbb-b7d4", "hidden": false, "primary": false, "targetId": "25df-a2b1-81de-fd57"},
-          {"name": "Tech-Priest", "id": "cb75-8e79-0d82-be91", "hidden": false, "primary": false, "targetId": "69c3-b571-197c-4f99"}
+          {"name": "Tech-Priest", "id": "cb75-8e79-0d82-be91", "hidden": false, "primary": false, "targetId": "69c3-b571-197c-4f99"},
+          {"name": "SSHQ", "id": "4156-5c08-eb06-18a8", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 95}],
         "entryLinks": [
@@ -1634,7 +1992,8 @@
           {"name": "HQ", "id": "b9e6-5d9a-c5d1-333e", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
           {"name": "Infantry", "id": "b8e6-8d5f-f1f3-6d05", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Psyker", "id": "804b-d962-8f86-eb49", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
-          {"name": "Grimnyr", "id": "67d7-9192-e217-1661", "hidden": false, "primary": false, "targetId": "c302-1a05-1acd-03b3"}
+          {"name": "Grimnyr", "id": "67d7-9192-e217-1661", "hidden": false, "primary": false, "targetId": "c302-1a05-1acd-03b3"},
+          {"name": "SSHQ", "id": "9305-e720-1767-3be7", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 80}],
         "entryLinks": [
@@ -3136,7 +3495,8 @@
           {"name": "[League]", "id": "e332-f623-79dc-acbd", "hidden": false, "primary": false, "targetId": "6649-5eeb-4000-b867"},
           {"name": "Infantry", "id": "2f35-cb49-b083-4989", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "Troop", "id": "be5a-dce8-7df4-ffb8", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
-          {"name": "Ironkin Steeljacks", "id": "9758-7a08-805b-6f71", "hidden": false, "primary": false, "targetId": "89f5-8a8a-063f-6c10"}
+          {"name": "Ironkin Steeljacks", "id": "9758-7a08-805b-6f71", "hidden": false, "primary": false, "targetId": "89f5-8a8a-063f-6c10"},
+          {"name": "SST", "id": "0dca-36ba-8fec-5e49", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 59}],
         "infoLinks": [
@@ -3803,14 +4163,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "0cdb-9841-97b6-7f3d",
+                    "childId": "e636-d420-0b24-4219",
                     "childName": "Pioneer Expedition",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4542,25 +4902,25 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "0cdb-9841-97b6-7f3d",
+                        "childId": "e636-d420-0b24-4219",
                         "childName": "Pioneer Expedition",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       },
                       {
-                        "childId": "607a-c5a7-21e8-e952",
+                        "childId": "99d6-87cb-2ec9-ba78",
                         "childName": "Brokhyr Construction Band",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -4817,14 +5177,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "0cdb-9841-97b6-7f3d",
+                    "childId": "e636-d420-0b24-4219",
                     "childName": "Pioneer Expedition",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -5247,6 +5607,7 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "2e5e-86ea-bf03-9379", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "infoLinks": [{"name": "Support Squad", "id": "91f4-3838-f6d9-479d", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {
@@ -5255,14 +5616,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "607a-c5a7-21e8-e952",
+                    "childId": "99d6-87cb-2ec9-ba78",
                     "childName": "Brokhyr Construction Band",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]

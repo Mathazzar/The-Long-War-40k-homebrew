@@ -7,7 +7,7 @@
     "gameSystemRevision": 23,
     "library": true,
     "publicationId": "67ee-baea-e4e3-7f74",
-    "revision": 1,
+    "revision": 2,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Chaos - shared rules", "id": "3db0-6540-d9cd-2a6a", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
@@ -226,7 +226,25 @@
             "hidden": false,
             "targetId": "b206-387f-6a4e-2a67",
             "type": "rule",
-            "modifiers": [{"field": "hidden", "type": "set", "value": true}]
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "db40-dcdd-6a4a-cb71",
+                    "childName": "Harbingers of Nurgle",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
@@ -276,6 +294,23 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "category",
+            "type": "add",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "db40-dcdd-6a4a-cb71",
+                "childName": "Harbingers of Nurgle",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -5017,6 +5052,25 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "type": "add",
+            "value": "b083-5347-5eda-25b2",
+            "conditions": [
+              {
+                "childId": "4a82-9372-09ec-daa3",
+                "childName": "[Death Guard]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
               }
             ]
           }

@@ -7,7 +7,7 @@
     "gameSystemRevision": 4,
     "library": true,
     "publicationId": "2341-8754-2493-838d",
-    "revision": 13,
+    "revision": 14,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - Imperial Guard", "id": "70d5-ec7b-4e75-5145", "importRootEntries": false, "targetId": "ae00-f16b-1c93-5c92", "type": "catalogue"}],
     "categoryEntries": [
@@ -43,7 +43,7 @@
           {
             "id": "8ae4-3b21-e8df-4912-min",
             "field": "selections",
-            "includeChildSelections": true,
+            "includeChildSelections": false,
             "message": "Your army must include 2 Imperial Guard units for every 1000pts ({difference} off)",
             "scope": "force",
             "shared": true,
@@ -53,7 +53,7 @@
           {
             "id": "8ae4-3b21-e8df-4912-max",
             "field": "selections",
-            "includeChildSelections": true,
+            "includeChildSelections": false,
             "message": "Your army must include 2 Imperial Guard units for every 1000pts ({difference} off)",
             "scope": "force",
             "shared": true,
@@ -61,14 +61,27 @@
             "value": 0
           }
         ],
-        "modifiers": [
+        "modifierGroups": [
           {
-            "field": "8ae4-3b21-e8df-4912-min",
-            "type": "increment",
-            "value": 2,
-            "conditionGroups": [
+            "type": "and",
+            "conditions": [
               {
-                "type": "and",
+                "childId": "4db8-a4c9-30fb-a3db",
+                "childName": "Liberation Strike Force",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "8ae4-3b21-e8df-4912-min",
+                "type": "set",
+                "value": 2,
                 "conditionGroups": [
                   {
                     "type": "or",
@@ -97,94 +110,13 @@
                       }
                     ]
                   }
-                ],
-                "conditions": [
-                  {
-                    "childId": "60bc-907f-6d66-43a5",
-                    "childName": "Liberation Strike Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
                 ]
-              }
-            ]
-          },
-          {
-            "field": "8ae4-3b21-e8df-4912-max",
-            "type": "increment",
-            "value": 2,
-            "conditionGroups": [
+              },
               {
-                "type": "and",
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "7212-ae7b-bd0a-69e5",
-                        "childName": "Average (1500 Point Limit)",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a344-db50-458b-6942",
-                        "childName": "Small (1000 Point Limit)",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
+                "field": "8ae4-3b21-e8df-4912-min",
+                "type": "set",
+                "value": 4,
                 "conditions": [
-                  {
-                    "childId": "60bc-907f-6d66-43a5",
-                    "childName": "Liberation Strike Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "8ae4-3b21-e8df-4912-min",
-            "type": "increment",
-            "value": 2,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "60bc-907f-6d66-43a5",
-                    "childName": "Liberation Strike Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
                   {
                     "childId": "e220-3a56-1eb4-4110",
                     "childName": "Large (2000 Point Limit)",
@@ -197,140 +129,31 @@
                     "value": 1
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "field": "8ae4-3b21-e8df-4912-max",
-            "type": "increment",
-            "value": 2,
-            "conditionGroups": [
+              },
               {
-                "type": "and",
-                "conditions": [
+                "field": "8ae4-3b21-e8df-4912-max",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
                   {
-                    "childId": "60bc-907f-6d66-43a5",
-                    "childName": "Liberation Strike Force",
+                    "childId": "unit",
+                    "childName": "unit",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
+                    "repeats": 1,
+                    "roundUp": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "e220-3a56-1eb4-4110",
-                    "childName": "Large (2000 Point Limit)",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
+                    "value": 2
                   }
                 ]
-              }
-            ]
-          },
-          {
-            "field": "8ae4-3b21-e8df-4912-min",
-            "type": "increment",
-            "value": 2,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "60bc-907f-6d66-43a5",
-                    "childName": "Liberation Strike Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4043-6681-8508-632a",
-                    "childName": "Override points limit?",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ],
-            "repeats": [
-              {
-                "field": "cbdc-411c-cf55-3186",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1000
-              }
-            ]
-          },
-          {
-            "field": "8ae4-3b21-e8df-4912-max",
-            "type": "increment",
-            "value": 2,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "60bc-907f-6d66-43a5",
-                    "childName": "Liberation Strike Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4043-6681-8508-632a",
-                    "childName": "Override points limit?",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ],
-            "repeats": [
-              {
-                "field": "cbdc-411c-cf55-3186",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "percentValue": false,
-                "repeats": 1,
-                "roundUp": true,
-                "scope": "roster",
-                "shared": true,
-                "value": 1000
               }
             ]
           }
         ]
       },
-      {"name": "Liberation Strike Force", "id": "4db8-a4c9-30fb-a3db", "hidden": false}
+      {"name": "Liberation Strike Force", "id": "4db8-a4c9-30fb-a3db", "hidden": false},
+      {"name": "The Decapitation Strike", "id": "1513-acbe-c1fd-eaf7", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -2270,6 +2093,59 @@
         ]
       }
     ],
+    "sharedProfiles": [
+      {
+        "name": "Silentus Bolt Pistol",
+        "id": "1500-130e-f5da-f600",
+        "hidden": false,
+        "page": "4",
+        "publicationId": "2341-8754-2493-838d",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "Precision Hits", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      },
+      {
+        "name": "Korvedari Heavy Boltgun",
+        "id": "1918-461e-6510-caf0",
+        "hidden": false,
+        "page": "4",
+        "publicationId": "2341-8754-2493-838d",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Rapid Fire", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "36", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      },
+      {
+        "name": "Korvedari Boltgun",
+        "id": "762c-362e-2a03-15a7",
+        "hidden": false,
+        "page": "4",
+        "publicationId": "2341-8754-2493-838d",
+        "typeId": "4425-e2ff-1ce0-83c1",
+        "typeName": "Ranged Weapons",
+        "characteristics": [
+          {"name": "Type", "$text": "Rapid Fire", "typeId": "96e6-b391-984f-0904"},
+          {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
+          {"name": "Range", "$text": "30", "typeId": "83a1-168d-3aa3-97f8"},
+          {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
+          {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+          {"name": "Rules", "$text": "", "typeId": "ba87-19e9-d692-6e30"}
+        ]
+      }
+    ],
     "sharedRules": [
       {
         "name": "Flesh over Steel",
@@ -2356,44 +2232,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Silentus Bolt Pistol",
-            "id": "1500-130e-f5da-f600",
-            "hidden": false,
-            "typeId": "4425-e2ff-1ce0-83c1",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Pistol", "typeId": "96e6-b391-984f-0904"},
-              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-              {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
-              {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
-              {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-              {"name": "Rules", "$text": "Precision Hits", "typeId": "ba87-19e9-d692-6e30"}
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Silentus Bolt Pistol", "id": "e877-989f-a69c-b4ac", "hidden": false, "targetId": "1500-130e-f5da-f600", "type": "profile"}]
       },
       {
         "name": "Korvedari Heavy Boltgun",
@@ -2401,46 +2240,9 @@
         "collective": true,
         "hidden": false,
         "import": true,
-        "page": "4",
-        "publicationId": "2341-8754-2493-838d",
+        "page": "",
         "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 1}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Korvedari Heavy Boltgun",
-            "id": "1918-461e-6510-caf0",
-            "hidden": false,
-            "typeId": "4425-e2ff-1ce0-83c1",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Rapid Fire", "typeId": "96e6-b391-984f-0904"},
-              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-              {"name": "Range", "$text": "36", "typeId": "83a1-168d-3aa3-97f8"},
-              {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
-              {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-              {"name": "Rules", "$text": "", "typeId": "ba87-19e9-d692-6e30"}
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Korvedari Heavy Boltgun", "id": "4c4c-6679-1e66-be57", "hidden": false, "targetId": "1918-461e-6510-caf0", "type": "profile"}]
       },
       {
         "name": "Shard of Istvaan",
@@ -2450,26 +2252,6 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "27c4-95ee-15bb-fc8b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 1}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
         "rules": [
           {
             "name": "Shard of Istvaan",
@@ -2488,25 +2270,6 @@
         "type": "upgrade",
         "constraints": [{"id": "3049-52d2-62ca-1b1c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
         "rules": [
           {
             "name": "Shadow Masters Cloak",
@@ -2526,25 +2289,6 @@
         "publicationId": "2341-8754-2493-838d",
         "type": "upgrade",
         "constraints": [{"id": "5ccc-dd99-4eeb-572d", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
         "rules": [{"name": "Infravisor", "id": "f0ef-cdf1-0e0f-7f6b", "description": "A model equipped with this wargear gains the Night Vision special rule.", "hidden": false}]
       },
       {
@@ -2557,26 +2301,6 @@
         "publicationId": "2341-8754-2493-838d",
         "type": "upgrade",
         "constraints": [{"id": "e948-6bab-4324-482c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 2}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
         "rules": [{"name": "Corvia", "id": "2e0c-7593-58d3-1c0c", "description": "A model with this wargear may re-roll Cover Save rolls.", "hidden": false}]
       },
       {
@@ -2585,46 +2309,9 @@
         "collective": true,
         "hidden": false,
         "import": true,
-        "page": "4",
-        "publicationId": "2341-8754-2493-838d",
+        "page": "",
         "type": "upgrade",
-        "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 1}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ],
-        "profiles": [
-          {
-            "name": "Korvedari Boltgun",
-            "id": "762c-362e-2a03-15a7",
-            "hidden": false,
-            "typeId": "4425-e2ff-1ce0-83c1",
-            "typeName": "Ranged Weapons",
-            "characteristics": [
-              {"name": "Type", "$text": "Rapid Fire", "typeId": "96e6-b391-984f-0904"},
-              {"name": "A", "$text": "1", "typeId": "0048-3de8-a98b-d7dd"},
-              {"name": "Range", "$text": "30", "typeId": "83a1-168d-3aa3-97f8"},
-              {"name": "Strength", "$text": "4", "typeId": "4e85-0d56-33e2-acca"},
-              {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-              {"name": "Rules", "$text": "", "typeId": "ba87-19e9-d692-6e30"}
-            ]
-          }
-        ]
+        "infoLinks": [{"name": "Korvedari Boltgun", "id": "4980-dbc7-3282-5d66", "hidden": false, "targetId": "762c-362e-2a03-15a7", "type": "profile"}]
       },
       {
         "name": "Raven Guard",
@@ -2808,26 +2495,7 @@
         "type": "upgrade",
         "constraints": [{"id": "0d8a-88f7-5baa-fb83", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {"affects": "entries.recursive.profiles.Unit", "field": "c9ff-af68-092c-c4b3", "scope": "unit", "type": "set", "value": "2+"}
-        ],
+        "modifiers": [{"affects": "entries.recursive.profiles.Unit", "field": "c9ff-af68-092c-c4b3", "scope": "unit", "type": "set", "value": "2+"}],
         "rules": [
           {
             "name": "The Armor of Shadows",
@@ -2847,26 +2515,7 @@
         "type": "upgrade",
         "constraints": [{"id": "924e-16ef-1cb6-307d", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          },
-          {"affects": "profiles.Unit", "field": "bc55-c58d-b53a-233c", "scope": "unit", "type": "increment", "value": "1"}
-        ],
+        "modifiers": [{"affects": "profiles.Unit", "field": "bc55-c58d-b53a-233c", "scope": "unit", "type": "increment", "value": "1"}],
         "rules": [
           {
             "name": "The Raven Skull of Korvaad",
@@ -3022,6 +2671,25 @@
           {"name": "Chapter Master", "id": "612b-f3a9-1644-d7c6", "hidden": false, "primary": false, "targetId": "1bed-6ee3-5294-8341"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 145}],
+        "entryLinks": [
+          {
+            "name": "Raven Guard Wargear",
+            "id": "2cd7-3e6f-0923-b14f",
+            "hidden": false,
+            "import": true,
+            "targetId": "c6fc-eaac-d00e-1fa1",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "57f1-e1f2-d14b-2d76", "field": "hidden", "type": "set", "value": true},
+                  {"affects": "06ba-0a26-d82e-fd0a", "field": "hidden", "type": "set", "value": true}
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {"name": "Allegiance: Raven Guard", "id": "fe94-9af1-c756-2318", "hidden": false, "targetId": "efa2-956c-6cac-bdda", "type": "rule"},
           {"name": "Character", "id": "a870-c3a0-59cc-f01a", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -3038,13 +2706,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -3071,8 +2739,7 @@
                 "import": true,
                 "targetId": "06ba-0a26-d82e-fd0a",
                 "type": "selectionEntry",
-                "constraints": [{"id": "e69d-9741-9e20-6e25", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
+                "constraints": [{"id": "e69d-9741-9e20-6e25", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
               },
               {
                 "name": "Infravisor",
@@ -3084,7 +2751,6 @@
                 "type": "selectionEntry",
                 "constraints": [{"id": "0b22-56a5-d7fa-b5ce", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
               },
-              {"name": "Shard of Istvaan", "id": "6c80-ca8a-6c6a-cd15", "hidden": false, "import": true, "targetId": "3805-76c1-b6e7-2cef", "type": "selectionEntry"},
               {"name": "Shadow Masters Cloak", "id": "0c7e-c2e8-e81e-a851", "hidden": false, "import": true, "targetId": "835f-838c-9a71-78c7", "type": "selectionEntry"},
               {"name": "Krak Grenades", "id": "3be0-3ad3-7ec4-fd6a", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
               {"name": "Frag Grenades", "id": "7fe0-6e3a-a5b4-ff67", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
@@ -3101,7 +2767,20 @@
                   {"id": "2b81-6daf-b82f-9810-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
               },
-              {"name": "Iron Halo", "id": "abfa-bd15-cea4-8310", "hidden": false, "import": true, "targetId": "e4e6-277e-371d-1ba9", "type": "selectionEntry"}
+              {"name": "Iron Halo", "id": "abfa-bd15-cea4-8310", "hidden": false, "import": true, "targetId": "e4e6-277e-371d-1ba9", "type": "selectionEntry"},
+              {
+                "name": "Bolt Pistol",
+                "id": "7502-684a-7963-6de7",
+                "defaultAmount": "2",
+                "hidden": false,
+                "import": true,
+                "targetId": "ead9-8050-dca8-5b0f",
+                "type": "selectionEntry",
+                "constraints": [
+                  {"id": "3aaf-5139-04c3-d15e-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "3aaf-5139-04c3-d15e-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
+                ]
+              }
             ],
             "profiles": [
               {
@@ -3173,47 +2852,6 @@
                   }
                 ]
               }
-            ],
-            "selectionEntryGroups": [
-              {
-                "name": "2 Bolt Pistols",
-                "id": "62d4-3cfc-c790-4939",
-                "hidden": false,
-                "constraints": [
-                  {
-                    "id": "0a8b-4710-f356-f5f2-min",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "min",
-                    "value": 2
-                  },
-                  {
-                    "id": "0a8b-4710-f356-f5f2-max",
-                    "automatic": true,
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 2
-                  }
-                ],
-                "entryLinks": [
-                  {"name": "Silentus Bolt Pistol", "id": "df31-01ea-3a9c-d1b5", "hidden": false, "import": true, "targetId": "b651-fd85-152c-61af", "type": "selectionEntry"},
-                  {
-                    "name": "Bolt Pistol",
-                    "id": "7502-684a-7963-6de7",
-                    "defaultAmount": "2",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "ead9-8050-dca8-5b0f",
-                    "type": "selectionEntry"
-                  }
-                ]
-              }
             ]
           },
           {
@@ -3257,6 +2895,25 @@
           {"name": "HQ", "id": "d322-0e30-d9b1-dfd8", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 120}],
+        "entryLinks": [
+          {
+            "name": "Raven Guard Wargear",
+            "id": "d250-0412-29c3-bb22",
+            "hidden": false,
+            "import": true,
+            "targetId": "c6fc-eaac-d00e-1fa1",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "57f1-e1f2-d14b-2d76", "field": "hidden", "type": "set", "value": true},
+                  {"affects": "06ba-0a26-d82e-fd0a", "field": "hidden", "type": "set", "value": true}
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {"name": "Shadow Master", "id": "7bbe-7d29-b317-0e85", "hidden": false, "targetId": "1994-232d-947b-5c57", "type": "rule"},
           {"name": "The Tri-Fold Path of Shadow", "id": "4e20-c7fa-e9de-7c9f", "hidden": false, "targetId": "83aa-d0b5-6da1-2b3f", "type": "rule"},
@@ -3276,13 +2933,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -3309,8 +2966,7 @@
                 "import": true,
                 "targetId": "06ba-0a26-d82e-fd0a",
                 "type": "selectionEntry",
-                "constraints": [{"id": "1e64-27ec-f7db-4faa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
+                "constraints": [{"id": "1e64-27ec-f7db-4faa", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
               },
               {"name": "Smoke Launchers", "id": "24b1-4715-0e39-6dbe", "hidden": false, "import": true, "targetId": "4662-0b45-17cd-f1ad", "type": "selectionEntry"},
               {"name": "Krak Grenades", "id": "4b4c-1106-633c-f81b", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
@@ -3325,7 +2981,6 @@
                 "type": "selectionEntry",
                 "constraints": [{"id": "8437-7d64-df6b-dbd5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
               },
-              {"name": "Shard of Istvaan", "id": "df60-4f3e-bd83-70cb", "hidden": false, "import": true, "targetId": "3805-76c1-b6e7-2cef", "type": "selectionEntry"},
               {"name": "Shadow Masters Cloak", "id": "d03f-b302-5a63-877b", "hidden": false, "import": true, "targetId": "835f-838c-9a71-78c7", "type": "selectionEntry"},
               {
                 "name": "Infravisor",
@@ -3544,6 +3199,17 @@
           {"name": "[Raven Guard]", "id": "9f0c-0cce-4cc5-9525", "hidden": false, "primary": false, "targetId": "95f3-9989-88bf-42cb"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 115}],
+        "entryLinks": [
+          {
+            "name": "Raven Guard Wargear",
+            "id": "254f-4980-5733-3e51",
+            "hidden": false,
+            "import": true,
+            "targetId": "c6fc-eaac-d00e-1fa1",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "06ba-0a26-d82e-fd0a", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
         "infoLinks": [
           {"name": "Allegiance: Raven Guard", "id": "6113-7fde-2261-00cd", "hidden": false, "targetId": "efa2-956c-6cac-bdda", "type": "rule"},
           {"name": "Character", "id": "1a75-e2a5-b786-126b", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"}
@@ -3555,14 +3221,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -3581,7 +3247,6 @@
               {"id": "f6d3-b17f-d024-42c2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
-              {"name": "Shard of Istvaan", "id": "ddff-b432-1ede-f70f", "hidden": false, "import": true, "targetId": "3805-76c1-b6e7-2cef", "type": "selectionEntry"},
               {"name": "Krak Grenades", "id": "a95b-578e-1b1e-c139", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
               {"name": "Frag Grenades", "id": "e1f1-e5f9-d19a-ed07", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
               {
@@ -3642,10 +3307,8 @@
                 "import": true,
                 "targetId": "06ba-0a26-d82e-fd0a",
                 "type": "selectionEntry",
-                "constraints": [{"id": "049f-95d7-1841-a86c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
-              },
-              {"name": "Infravisor", "id": "911d-0a17-567d-625f", "hidden": false, "import": true, "targetId": "57f1-e1f2-d14b-2d76", "type": "selectionEntry"}
+                "constraints": [{"id": "049f-95d7-1841-a86c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
+              }
             ],
             "profiles": [
               {
@@ -3778,6 +3441,9 @@
           {"name": "HQ", "id": "7e19-5c65-0044-9756", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 120}],
+        "entryLinks": [
+          {"name": "Raven Guard Wargear", "id": "d08e-c5ae-7c4f-9ee0", "hidden": false, "import": true, "targetId": "c6fc-eaac-d00e-1fa1", "type": "selectionEntryGroup"}
+        ],
         "infoLinks": [
           {"name": "Shadow Master", "id": "81b9-7789-8c46-6212", "hidden": false, "targetId": "1994-232d-947b-5c57", "type": "rule"},
           {"name": "Character", "id": "f864-ef2c-5247-9d39", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -3794,14 +3460,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -3856,8 +3522,7 @@
                 "constraints": [
                   {"id": "c976-9507-bbdd-0594-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
                   {"id": "c976-9507-bbdd-0594-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                ],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
+                ]
               },
               {"name": "Iron Halo", "id": "e63d-aec6-1751-ed2d", "hidden": false, "import": true, "targetId": "e4e6-277e-371d-1ba9", "type": "selectionEntry"},
               {
@@ -4012,6 +3677,9 @@
           {"name": "Elite", "id": "0ad0-199a-5fa6-b26e", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 60}],
+        "entryLinks": [
+          {"name": "Raven Guard Wargear", "id": "cffb-be2f-27ab-2226", "hidden": false, "import": true, "targetId": "c6fc-eaac-d00e-1fa1", "type": "selectionEntryGroup"}
+        ],
         "infoLinks": [
           {"name": "Scout", "id": "e353-129a-fe91-0621", "hidden": false, "targetId": "40e0-db51-99ce-684c", "type": "rule"},
           {"name": "Sudden Strike", "id": "e616-c861-af06-0f57", "hidden": false, "targetId": "e8ec-274c-8bea-40d2", "type": "rule"},
@@ -4028,14 +3696,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4056,10 +3724,7 @@
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 45}],
             "entryLinks": [
               {"name": "Krak Grenades", "id": "808b-a3c1-fc9d-290b", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
-              {"name": "Frag Grenades", "id": "9db6-4308-47cc-5516", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
-              {"name": "Infravisor", "id": "2704-8eba-d260-c6de", "hidden": false, "import": true, "targetId": "57f1-e1f2-d14b-2d76", "type": "selectionEntry"},
-              {"name": "Corvia", "id": "7f1d-af06-cc2e-4d5d", "hidden": false, "import": true, "targetId": "06ba-0a26-d82e-fd0a", "type": "selectionEntry"},
-              {"name": "Shard of Istvaan", "id": "d43f-b80f-0e9c-38ce", "hidden": false, "import": true, "targetId": "3805-76c1-b6e7-2cef", "type": "selectionEntry"}
+              {"name": "Frag Grenades", "id": "9db6-4308-47cc-5516", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"}
             ],
             "profiles": [
               {
@@ -4132,10 +3797,7 @@
                 "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}]
               },
               {"name": "Krak Grenades", "id": "f45f-4a7a-b070-d073", "hidden": false, "import": true, "targetId": "f388-1ad7-18d8-8a53", "type": "selectionEntry"},
-              {"name": "Frag Grenades", "id": "ad0a-69e2-4ef2-93e1", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"},
-              {"name": "Corvia", "id": "20a8-0242-a48e-48ec", "hidden": false, "import": true, "targetId": "06ba-0a26-d82e-fd0a", "type": "selectionEntry"},
-              {"name": "Infravisor", "id": "b66f-32cb-f9fa-a0e9", "hidden": false, "import": true, "targetId": "57f1-e1f2-d14b-2d76", "type": "selectionEntry"},
-              {"name": "Shard of Istvaan", "id": "1b88-fd6e-ea1f-87ab", "hidden": false, "import": true, "targetId": "3805-76c1-b6e7-2cef", "type": "selectionEntry"}
+              {"name": "Frag Grenades", "id": "ad0a-69e2-4ef2-93e1", "hidden": false, "import": true, "targetId": "d2ae-8075-6bc5-1bdd", "type": "selectionEntry"}
             ],
             "profiles": [
               {
@@ -4671,6 +4333,25 @@
         ],
         "constraints": [{"id": "5f6d-336d-af0a-b0e5", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 3}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 100}],
+        "entryLinks": [
+          {
+            "name": "Raven Guard Wargear",
+            "id": "6e86-ccb0-07fc-1989",
+            "hidden": false,
+            "import": true,
+            "targetId": "c6fc-eaac-d00e-1fa1",
+            "type": "selectionEntryGroup",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "57f1-e1f2-d14b-2d76", "field": "hidden", "type": "set", "value": true},
+                  {"affects": "06ba-0a26-d82e-fd0a", "field": "hidden", "type": "set", "value": true}
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {"name": "Character", "id": "f180-3fa0-7c89-484d", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
           {"name": "Allegiance: Raven Guard", "id": "206b-709c-c23b-fd82", "hidden": false, "targetId": "efa2-956c-6cac-bdda", "type": "rule"},
@@ -4686,14 +4367,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4735,7 +4416,6 @@
                   {"id": "469e-4d67-419b-60ba-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                 ]
               },
-              {"name": "Shard of Istvaan", "id": "04ee-6fc3-bbf4-a5d4", "hidden": false, "import": true, "targetId": "3805-76c1-b6e7-2cef", "type": "selectionEntry"},
               {
                 "name": "Infravisor",
                 "id": "675f-81fb-95a4-2fa5",
@@ -4754,8 +4434,7 @@
                 "import": true,
                 "targetId": "06ba-0a26-d82e-fd0a",
                 "type": "selectionEntry",
-                "constraints": [{"id": "0fb2-3156-fa17-8f54", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
+                "constraints": [{"id": "0fb2-3156-fa17-8f54", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
               },
               {
                 "name": "Auspex Scanner",
@@ -4930,15 +4609,7 @@
                   }
                 ],
                 "entryLinks": [
-                  {
-                    "name": "Silentus Bolt Pistol",
-                    "id": "e6c9-34a7-c1c2-6b0c",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "b651-fd85-152c-61af",
-                    "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
-                  },
+                  {"name": "Silentus Bolt Pistol", "id": "e6c9-34a7-c1c2-6b0c", "hidden": false, "import": true, "targetId": "b651-fd85-152c-61af", "type": "selectionEntry"},
                   {
                     "name": "Plasma Pistol",
                     "id": "457f-6074-bcb8-b241",
@@ -5006,15 +4677,7 @@
                 ],
                 "entryLinks": [
                   {"name": "Sniper Rifle", "id": "f0b8-c38b-4b71-c94e", "hidden": false, "import": true, "targetId": "2b28-2be1-8fe9-0348", "type": "selectionEntry"},
-                  {
-                    "name": "Korvedari Boltgun",
-                    "id": "e220-e83d-fd4b-ac43",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "8eda-dd94-4474-b58d",
-                    "type": "selectionEntry",
-                    "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
-                  },
+                  {"name": "Korvedari Boltgun", "id": "e220-e83d-fd4b-ac43", "hidden": false, "import": true, "targetId": "8eda-dd94-4474-b58d", "type": "selectionEntry"},
                   {"name": "Plasma Gun", "id": "184f-a506-b281-0462", "hidden": false, "import": true, "targetId": "db58-d2e2-0963-74bd", "type": "selectionEntry"},
                   {"name": "Meltagun", "id": "092b-8560-c0e5-4ec9", "hidden": false, "import": true, "targetId": "6186-a63d-2245-c4bb", "type": "selectionEntry"},
                   {"name": "Flamer", "id": "73d1-e823-9f96-30df", "hidden": false, "import": true, "targetId": "958b-0867-67db-e40a", "type": "selectionEntry"},
@@ -5087,6 +4750,17 @@
           {"name": "Heavy", "id": "d8c4-629a-fa47-a40e", "hidden": false, "primary": true, "targetId": "c831-e8d6-bb33-52b3"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 195}],
+        "entryLinks": [
+          {
+            "name": "Raven Guard Wargear",
+            "id": "2acd-990c-d639-ee84",
+            "hidden": false,
+            "import": true,
+            "targetId": "c6fc-eaac-d00e-1fa1",
+            "type": "selectionEntryGroup",
+            "modifiers": [{"affects": "57f1-e1f2-d14b-2d76", "field": "hidden", "type": "set", "value": true}]
+          }
+        ],
         "infoLinks": [
           {"name": "Allegiance: Raven Guard", "id": "7ece-9ab6-805f-fc7d", "hidden": false, "targetId": "efa2-956c-6cac-bdda", "type": "rule"},
           {"name": "Skilled Rider", "id": "6ec5-3260-b088-df4a", "hidden": false, "targetId": "c164-6f73-8393-374a", "type": "rule"},
@@ -5105,14 +4779,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -5139,7 +4813,6 @@
               {"id": "0349-2e25-53f0-7f92-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
             ],
             "entryLinks": [
-              {"name": "Corvia", "id": "11d4-2cfe-735d-2412", "hidden": false, "import": true, "targetId": "06ba-0a26-d82e-fd0a", "type": "selectionEntry"},
               {
                 "name": "Infravisor",
                 "id": "4fb7-c824-915d-1f8b",
@@ -5149,8 +4822,7 @@
                 "targetId": "57f1-e1f2-d14b-2d76",
                 "type": "selectionEntry",
                 "constraints": [{"id": "5965-ac68-787e-f7f4", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1}]
-              },
-              {"name": "Shard of Istvaan", "id": "6a25-3b18-bae0-470b", "hidden": false, "import": true, "targetId": "3805-76c1-b6e7-2cef", "type": "selectionEntry"}
+              }
             ],
             "profiles": [
               {
@@ -5554,7 +5226,16 @@
                 ]
               }
             ]
-          }
+          },
+          {
+            "name": "The Raven Skull of Korvaad",
+            "id": "d6d3-4422-d101-af48",
+            "hidden": false,
+            "import": true,
+            "targetId": "ac64-112d-1875-c28f",
+            "type": "selectionEntry"
+          },
+          {"name": "The Armor of Shadows", "id": "6a19-4518-382d-5c7d", "hidden": false, "import": true, "targetId": "7da5-63b3-b9f3-ecd3", "type": "selectionEntry"}
         ],
         "modifiers": [
           {
@@ -5595,14 +5276,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "1a89-b9e7-f553-9a7d",
-                "childName": "Raven Guard",
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -5645,7 +5326,8 @@
             "modifiers": [
               {"affects": "entries.c97a-f2a9-b9c5-1141", "field": "add-info", "scope": "force", "type": "add", "value": "066a-f61a-1732-66d5"},
               {"affects": "entries.recursive.c97a-f2a9-b9c5-1141", "field": "category", "scope": "force", "type": "add", "value": "9de9-07c9-17f6-ed6b"},
-              {"affects": "c97a-f2a9-b9c5-1141", "field": "category", "scope": "force", "type": "add", "value": "4db8-a4c9-30fb-a3db"}
+              {"field": "category", "scope": "force", "type": "add", "value": "4db8-a4c9-30fb-a3db"},
+              {"affects": "self.entries.c97a-f2a9-b9c5-1141", "field": "category", "scope": "force", "type": "add", "value": "4db8-a4c9-30fb-a3db"}
             ]
           },
           {
@@ -5655,7 +5337,362 @@
             "import": true,
             "page": "9",
             "publicationId": "2341-8754-2493-838d",
-            "type": "upgrade"
+            "type": "upgrade",
+            "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "1513-acbe-c1fd-eaf7"}]
+          }
+        ]
+      },
+      {
+        "name": "Raven Guard Wargear",
+        "id": "c6fc-eaac-d00e-1fa1",
+        "comment": "unit",
+        "flatten": true,
+        "hidden": false,
+        "entryLinks": [
+          {
+            "name": "Shadow Masters Cloak",
+            "id": "b4eb-86e4-7644-84d8",
+            "hidden": false,
+            "import": true,
+            "targetId": "835f-838c-9a71-78c7",
+            "type": "selectionEntry",
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf2b-7ae1-7518-e819",
+                    "childName": "Character",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "Infravisor", "id": "58e9-f3e3-5a01-9682", "hidden": false, "import": true, "targetId": "57f1-e1f2-d14b-2d76", "type": "selectionEntry"},
+          {
+            "name": "Shard of Istvaan",
+            "id": "6486-43eb-13f6-4776",
+            "hidden": false,
+            "import": true,
+            "targetId": "3805-76c1-b6e7-2cef",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "cbdc-411c-cf55-3186",
+                "type": "increment",
+                "value": 1,
+                "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "Corvia",
+            "id": "1aba-012d-7446-772b",
+            "hidden": false,
+            "import": true,
+            "targetId": "06ba-0a26-d82e-fd0a",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "cbdc-411c-cf55-3186",
+                "type": "increment",
+                "value": 2,
+                "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 1}]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "95f3-9989-88bf-42cb",
+                "childName": "[Raven Guard]",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Korvedari Boltgun",
+            "id": "b604-419a-9c72-175d",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "page": "",
+            "type": "upgrade",
+            "constraints": [{"id": "0838-79cf-99c4-f73b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "infoLinks": [
+              {
+                "name": "Korvedari Boltgun",
+                "id": "a02b-c635-4c66-26ff",
+                "hidden": false,
+                "targetId": "762c-362e-2a03-15a7",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "b604-419a-9c72-175d",
+                        "childName": "Korvedari Boltgun",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58.profiles.Ranged Weapons", "field": "4e85-0d56-33e2-acca", "scope": "unit", "type": "decrement", "value": 1},
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58.profiles.Ranged Weapons", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f.profiles.Ranged Weapons", "field": "83a1-168d-3aa3-97f8", "scope": "unit", "type": "increment", "value": 6},
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f.profiles.Ranged Weapons", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58.profiles.Ranged Weapons", "field": "83a1-168d-3aa3-97f8", "scope": "unit", "type": "increment", "value": 6}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "aee5-a896-164f-7f58",
+                        "childName": "Heavy Boltgun",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "469c-f449-1e9e-1d6f",
+                        "childName": "Boltgun",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "cbdc-411c-cf55-3186",
+                "type": "increment",
+                "value": 1,
+                "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "Korvedari Heavy Boltgun",
+            "id": "0324-1993-17ae-6bfc",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "page": "",
+            "type": "upgrade",
+            "constraints": [{"id": "b525-2a8c-e6cb-547c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "infoLinks": [
+              {
+                "name": "Korvedari Heavy Boltgun",
+                "id": "5b47-63e3-afa8-2f16",
+                "hidden": false,
+                "targetId": "1918-461e-6510-caf0",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "0324-1993-17ae-6bfc",
+                        "childName": "Korvedari Heavy Boltgun",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58.profiles.Ranged Weapons", "field": "4e85-0d56-33e2-acca", "scope": "unit", "type": "decrement", "value": 1},
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58.profiles.Ranged Weapons", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f.profiles.Ranged Weapons", "field": "83a1-168d-3aa3-97f8", "scope": "unit", "type": "increment", "value": 6},
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f.profiles.Ranged Weapons", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.469c-f449-1e9e-1d6f", "field": "name", "scope": "unit", "type": "prepend", "value": "Korvedari"},
+                  {"affects": "entries.recursive.aee5-a896-164f-7f58.profiles.Ranged Weapons", "field": "83a1-168d-3aa3-97f8", "scope": "unit", "type": "increment", "value": 6}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "aee5-a896-164f-7f58",
+                        "childName": "Heavy Boltgun",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "469c-f449-1e9e-1d6f",
+                        "childName": "Boltgun",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "lessThan",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "field": "cbdc-411c-cf55-3186",
+                "type": "increment",
+                "value": 1,
+                "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 1}]
+              }
+            ]
+          },
+          {
+            "name": "Silentus Bolt Pistol",
+            "id": "451d-4686-4622-336a",
+            "collective": true,
+            "hidden": false,
+            "import": true,
+            "type": "upgrade",
+            "constraints": [{"id": "a394-1b47-9fed-1b85", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "infoLinks": [
+              {
+                "name": "Silentus Bolt Pistol",
+                "id": "66c9-8614-ed89-e060",
+                "hidden": false,
+                "targetId": "1500-130e-f5da-f600",
+                "type": "profile",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "451d-4686-4622-336a",
+                        "childName": "Silentus Bolt Pistol",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "parent",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [
+                  {"affects": "entries.recursive.ead9-8050-dca8-5b0f", "field": "name", "scope": "unit", "type": "prepend", "value": "Silentus"},
+                  {"affects": "entries.recursive.ead9-8050-dca8-5b0f.profiles.Ranged Weapons", "field": "name", "scope": "unit", "type": "prepend", "value": "Silentus"},
+                  {"affects": "entries.recursive.ead9-8050-dca8-5b0f.profiles.Ranged Weapons", "field": "83a1-168d-3aa3-97f8", "scope": "unit", "type": "increment", "value": 6},
+                  {
+                    "affects": "entries.recursive.ead9-8050-dca8-5b0f.profiles.Ranged Weapons",
+                    "field": "ba87-19e9-d692-6e30",
+                    "scope": "unit",
+                    "type": "set",
+                    "value": "Precision Hits"
+                  }
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "ead9-8050-dca8-5b0f",
+                    "childName": "Bolt Pistol",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "cbdc-411c-cf55-3186",
+                "type": "increment",
+                "value": 2,
+                "repeats": [{"childId": "model", "childName": "model", "field": "selections", "repeats": 1, "roundUp": false, "scope": "unit", "shared": true, "value": 1}]
+              }
+            ]
           }
         ]
       }

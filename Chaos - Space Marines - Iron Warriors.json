@@ -7,7 +7,7 @@
     "gameSystemRevision": 23,
     "library": true,
     "publicationId": "23eb-26f7-29bb-f6f4",
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Chaos - shared rules", "id": "52a4-146b-a654-9561", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
     "categoryEntries": [
@@ -70,7 +70,8 @@
       {"name": "Iron Warriors Cybernetica", "id": "997d-852f-8ca5-af78", "hidden": false},
       {"name": "Iron Legion Castellax Battle Automata", "id": "61dd-fb9b-0e2b-22e3", "hidden": false},
       {"name": "Iron Havocs", "id": "c00b-25f9-4b25-7389", "hidden": false},
-      {"name": "Legion Basilisk Artillery Gun", "id": "64d7-9691-c4fb-bd29", "hidden": false}
+      {"name": "Legion Basilisk Artillery Gun", "id": "64d7-9691-c4fb-bd29", "hidden": false},
+      {"name": "Master of Blasphemous Machines", "id": "e511-8a68-447f-03ae", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Tyrant Siege Terminators", "id": "2057-db8c-31aa-328c", "hidden": false, "targetId": "a487-d1d5-3c88-daec", "type": "selectionEntry"},
@@ -349,6 +350,15 @@
         "page": "8",
         "publicationId": "23eb-26f7-29bb-f6f4",
         "type": "upgrade",
+        "modifierGroups": [
+          {
+            "type": "and",
+            "modifiers": [
+              {"field": "category", "scope": "force", "type": "add", "value": "e511-8a68-447f-03ae"},
+              {"field": "category", "scope": "unit", "type": "add", "value": "69c3-b571-197c-4f99"}
+            ]
+          }
+        ],
         "rules": [
           {
             "name": "Master of Blasphemous Machines",
@@ -1714,6 +1724,37 @@
           {"name": "M31", "id": "b912-2d16-cf40-03f6", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
           {"name": "Iron Warriors Cybernetica", "id": "13cf-7011-3b87-5e23", "hidden": false, "primary": false, "targetId": "997d-852f-8ca5-af78"},
           {"name": "Iron Legion Castellax Battle Automata", "id": "7423-a59b-debb-6591", "hidden": false, "primary": false, "targetId": "61dd-fb9b-0e2b-22e3"}
+        ],
+        "entryLinks": [
+          {
+            "name": "Force Organization: Troop",
+            "id": "4489-5d7f-a516-e269",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "e4de-a1f9-2ebb-0cf5", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
+            "infoLinks": [{"name": "Support Squad", "id": "7c5f-74ce-4ca9-5c0c", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "e511-8a68-447f-03ae",
+                    "childName": "Master of Blasphemous Machines",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "infoLinks": [
           {"name": "Firing Protocols (x)", "id": "ac2c-c6ee-3cad-af1c", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},

@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "3a8d-ed57-21d3-7be0",
-    "revision": 2,
+    "revision": 3,
     "type": "catalogue",
     "categoryEntries": [
       {
@@ -227,9 +227,9 @@
           {
             "id": "7b35-37bb-96b8-21ef",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -242,14 +242,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "fd4b-4e49-2c9d-9a4f",
+                "childId": "4883-4170-10bc-84f5",
                 "childName": "Canoptek Guardians",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -568,9 +568,9 @@
           {
             "id": "fd16-8e64-a02a-d6b7",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -583,14 +583,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "fd4b-4e49-2c9d-9a4f",
+                "childId": "4883-4170-10bc-84f5",
                 "childName": "Canoptek Guardians",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -613,9 +613,9 @@
           {
             "id": "0a65-d9be-80a1-016d",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -628,14 +628,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "fd4b-4e49-2c9d-9a4f",
+                "childId": "4883-4170-10bc-84f5",
                 "childName": "Canoptek Guardians",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -861,7 +861,330 @@
           }
         ]
       },
-      {"name": "Char", "id": "afdb-d921-9ae2-be3c", "hidden": true}
+      {"name": "Char", "id": "afdb-d921-9ae2-be3c", "hidden": true},
+      {"name": "Canoptek Guardians", "id": "4883-4170-10bc-84f5", "hidden": false}
+    ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "524a-7ac6-fbb1-b5b0",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "40fe-81ad-dff1-4889", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "0a5d-f850-2f8b-d662", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "742f-314d-0071-1995",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "148a-54bd-0da9-759c", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "2aa9-9577-b813-c2b6", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "ec94-f2d2-3167-0c29",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "bd56-4b41-bd53-2612", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "d2dc-e3d1-57c1-9f0e", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "d2dc-e3d1-57c1-9f0e",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "2a6f-3ba9-3b3e-3490",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "2842-c330-214f-af6d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "1976-8655-1e56-c9b2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "2842-c330-214f-af6d",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "a8ba-8e60-54fa-fc3e", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "2beb-b27c-cc28-9915",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "f6d5-e222-6771-f25a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "f34e-0e62-da76-ab5a",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "862f-ee03-2dd7-9627", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "8bef-b655-9aa9-0162",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "835d-6d35-4eb3-7542", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "d4a4-8d09-aff7-00f8",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "f515-b83d-15e9-7180", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "ae9b-fa12-6b37-e5a8",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "76f0-ac82-4f36-24fc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "98ef-1e84-e6fb-940c", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "7177-f8b6-6f2e-c6e4", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "57b9-1133-c56b-9f8f",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "1298-6482-fea7-adbf",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "a38b-fe0b-9c66-112c",
+                    "childName": "Xenos - Necron Dynasties",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "4e99-cb34-9dc0-fa15",
+            "hidden": false,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "a38b-fe0b-9c66-112c",
+                        "childName": "Xenos - Necron Dynasties",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "0a5d-f850-2f8b-d662",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "0a5d-f850-2f8b-d662",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "0a5d-f850-2f8b-d662",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "0a5d-f850-2f8b-d662",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     ],
     "publications": [{"name": "The Long War – Codex Necron Dynasties", "id": "3a8d-ed57-21d3-7be0", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -973,7 +1296,10 @@
                     "modifiers": [
                       {"affects": "entries.forces.recursive.256c-1df9-3e94-eebb", "field": "category", "scope": "roster", "type": "add", "value": "04d0-0d8f-3a9c-6c90"},
                       {"affects": "entries.forces.recursive.unit", "field": "hidden", "scope": "roster", "type": "set", "value": true},
-                      {"affects": "entries.forces.recursive.04d0-0d8f-3a9c-6c90", "field": "hidden", "scope": "roster", "type": "set", "value": false}
+                      {"affects": "entries.forces.recursive.04d0-0d8f-3a9c-6c90", "field": "hidden", "scope": "roster", "type": "set", "value": false},
+                      {"affects": "256c-1df9-3e94-eebb", "field": "category", "scope": "force", "type": "add", "value": "4883-4170-10bc-84f5"},
+                      {"affects": "entries.forces.recursive.256c-1df9-3e94-eebb", "field": "category", "scope": "roster", "type": "remove", "value": "b083-5347-5eda-25b2"},
+                      {"affects": "entries.forces.recursive.256c-1df9-3e94-eebb", "field": "category", "scope": "roster", "type": "remove", "value": "56bb-ccc5-5fb7-3101"}
                     ]
                   }
                 ]
@@ -1478,7 +1804,8 @@
           {"name": "Infantry", "id": "de62-7b26-2521-eb3d", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "HQ", "id": "1c5d-b81c-f4c0-6de3", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
           {"name": "Royal Warden", "id": "e3ac-b310-bd83-8509", "hidden": false, "primary": false, "targetId": "47e3-ba12-b781-eec8"},
-          {"name": "Char", "id": "b591-561c-d13b-ff07", "hidden": false, "primary": false, "targetId": "afdb-d921-9ae2-be3c"}
+          {"name": "Char", "id": "b591-561c-d13b-ff07", "hidden": false, "primary": false, "targetId": "afdb-d921-9ae2-be3c"},
+          {"name": "SSHQ", "id": "018c-3fe8-4782-34a4", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 30}],
         "entryLinks": [
@@ -1671,7 +1998,8 @@
           {"name": "Infantry", "id": "70f1-794f-9ff9-58ad", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
           {"name": "HQ", "id": "2d7b-8ea6-c07d-3240", "hidden": false, "primary": true, "targetId": "32ec-1b0c-3325-937c"},
           {"name": "Cryptek", "id": "c5f6-603a-c631-030f", "hidden": false, "primary": false, "targetId": "256c-1df9-3e94-eebb"},
-          {"name": "Dynastic Agents", "id": "9e20-e56c-88b8-7658", "hidden": false, "primary": false, "targetId": "f35f-d9cc-43a3-2a2c"}
+          {"name": "Dynastic Agents", "id": "9e20-e56c-88b8-7658", "hidden": false, "primary": false, "targetId": "f35f-d9cc-43a3-2a2c"},
+          {"name": "SSHQ", "id": "f89f-f2e3-d4c3-6dfb", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 35}],
         "entryLinks": [
@@ -1696,14 +2024,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "fd4b-4e49-2c9d-9a4f",
+                    "childId": "4883-4170-10bc-84f5",
                     "childName": "Canoptek Guardians",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1712,6 +2040,26 @@
           },
           {"name": "Reanimation Protocols", "id": "a441-a47b-6090-b305", "hidden": false, "targetId": "2c92-a022-4b4d-1663", "type": "rule"},
           {"name": "Living Metal", "id": "9393-2a8e-ecdd-78ae", "hidden": false, "targetId": "38af-221c-202b-d03d", "type": "rule"}
+        ],
+        "modifiers": [
+          {
+            "field": "category",
+            "scope": "unit",
+            "type": "remove",
+            "value": "56bb-ccc5-5fb7-3101",
+            "conditions": [
+              {
+                "childId": "4883-4170-10bc-84f5",
+                "childName": "Canoptek Guardians",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
         ],
         "selectionEntries": [
           {
@@ -4269,7 +4617,8 @@
           {"name": "Troop", "id": "1017-3989-dde4-e225", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"},
           {"name": "Canoptek", "id": "b574-aeec-f381-b221", "hidden": false, "primary": false, "targetId": "04d0-0d8f-3a9c-6c90"},
           {"name": "Swarm", "id": "a6a9-4550-d77c-a178", "hidden": false, "primary": false, "targetId": "c476-cebb-6347-619c"},
-          {"name": "Canoptek Scarab Swarm", "id": "d0bd-8b50-f4d3-4116", "hidden": false, "primary": false, "targetId": "fe93-c2ff-3d04-fdd4"}
+          {"name": "Canoptek Scarab Swarm", "id": "d0bd-8b50-f4d3-4116", "hidden": false, "primary": false, "targetId": "fe93-c2ff-3d04-fdd4"},
+          {"name": "SST", "id": "f3ba-cabc-2c41-cee8", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "infoLinks": [
           {"name": "Support Squad", "id": "14a8-b376-7fef-cdc4", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"},
@@ -5094,14 +5443,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "fd4b-4e49-2c9d-9a4f",
+                    "childId": "4883-4170-10bc-84f5",
                     "childName": "Canoptek Guardians",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -9957,14 +10306,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "fd4b-4e49-2c9d-9a4f",
+                        "childId": "4883-4170-10bc-84f5",
                         "childName": "Canoptek Guardians",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {

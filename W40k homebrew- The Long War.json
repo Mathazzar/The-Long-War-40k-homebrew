@@ -5,7 +5,7 @@
     "battleScribeVersion": "2.03",
     "library": true,
     "publicationId": "2f45-00bc-b53c-c859",
-    "revision": 24,
+    "revision": 26,
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Default Category", "id": "default-category"},
@@ -114,7 +114,7 @@
             "field": "selections",
             "includeChildForces": true,
             "includeChildSelections": true,
-            "scope": "roster",
+            "scope": "force",
             "shared": true,
             "type": "max",
             "value": 0
@@ -134,7 +134,19 @@
                 "includeChildSelections": true,
                 "repeats": 1,
                 "roundUp": false,
-                "scope": "roster",
+                "scope": "force",
+                "shared": true,
+                "value": 1
+              },
+              {
+                "childId": "f907-c80d-2520-e7f7",
+                "childName": "Elite",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "repeats": 1,
+                "roundUp": false,
+                "scope": "force",
                 "shared": true,
                 "value": 1
               }
@@ -245,7 +257,17 @@
       {"name": "Character", "id": "bf2b-7ae1-7518-e819", "hidden": true},
       {"name": "M40", "id": "6b06-4dd3-48ca-a808", "hidden": false},
       {"name": "Arquitor Bombard", "id": "c859-6854-cd94-c053", "hidden": false},
-      {"name": "Firestorm Redoubt", "id": "456c-0506-05ba-3eb3", "hidden": false}
+      {"name": "Firestorm Redoubt", "id": "456c-0506-05ba-3eb3", "hidden": false},
+      {"name": "SST", "id": "b083-5347-5eda-25b2", "hidden": true},
+      {"name": "SSL", "id": "de94-d298-2487-39e6", "hidden": true},
+      {"name": "SSHQ", "id": "56bb-ccc5-5fb7-3101", "hidden": true},
+      {"name": "SSE", "id": "9198-6506-b2c7-5087", "hidden": true},
+      {"name": "SSFl", "id": "e95a-c8dc-f5c2-476d", "hidden": true},
+      {"name": "SSFA", "id": "bcdd-93eb-ccc8-6746", "hidden": true},
+      {"name": "SS", "id": "fe60-8820-fa91-de15", "hidden": true},
+      {"name": "SSHS", "id": "8150-6731-5031-bf34", "hidden": true},
+      {"name": "SSFt", "id": "317c-563f-2d30-bf2e", "hidden": true},
+      {"name": "Lone Operative", "id": "0de4-1a3e-1ce9-cb1f", "hidden": false}
     ],
     "costTypes": [
       {
@@ -340,272 +362,223 @@
             "type": "selectionEntry"
           }
         ]
-      },
-      {
-        "name": "Test Cats",
-        "id": "aa80-195a-d359-948a",
-        "hidden": true,
-        "import": true,
-        "targetId": "e047-c2b4-8421-3bb8",
-        "type": "selectionEntry",
-        "selectionEntries": [
-          {
-            "name": "chage primary type somehow",
-            "id": "5df6-b7a6-2680-0acc",
-            "hidden": false,
-            "import": true,
-            "type": "upgrade",
-            "constraints": [{"id": "1513-858c-6bb8-d7ea", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
-            "modifiers": [{"field": "category", "scope": "unit", "type": "unset-primary", "value": "9f3a-4892-68dc-2701"}]
-          }
-        ]
       }
     ],
     "forceEntries": [
       {
-        "name": "Default Force",
-        "id": "566a-ef0a-1609-f0e8",
-        "hidden": true,
-        "categoryLinks": [
-          {"name": "Configuration", "id": "08b9-fccb-35a2-b588", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"},
-          {"name": "HQ", "id": "08a7-8ea2-265e-4672", "hidden": false, "targetId": "32ec-1b0c-3325-937c"},
-          {"name": "Troop", "id": "87f9-1241-a4a6-436d", "hidden": false, "targetId": "9f3a-4892-68dc-2701"},
-          {"name": "Elite", "id": "a59f-2359-4076-1e1c", "hidden": false, "targetId": "f907-c80d-2520-e7f7"},
-          {"name": "Fast", "id": "4bb6-5113-903c-36a6", "hidden": false, "targetId": "d22f-83a4-1032-2783"},
-          {"name": "Heavy", "id": "96e0-b28e-f0d0-f59b", "hidden": false, "targetId": "c831-e8d6-bb33-52b3"},
-          {"name": "Lord of War", "id": "0a94-b043-4b1e-cd8b", "hidden": false, "targetId": "acad-b629-5cd8-4c1f"},
-          {"name": "Fortification", "id": "e0b3-8b05-0e25-367e", "hidden": false, "targetId": "afd1-1404-6ffb-02d8"},
-          {"name": "Default Category", "id": "437c-8c45-02f4-0d57", "hidden": false, "targetId": "default-category"}
-        ]
-      },
-      {
-        "name": "Crusade Battle Pack",
-        "id": "58d5-5eed-c0f2-7b2e",
-        "comment": "todo: figure out how to restrict faction picks for detatchments",
+        "name": "Allied Detatchment",
+        "id": "24ec-3d2c-456d-fe9a",
         "hidden": false,
-        "categoryLinks": [{"name": "Configuration", "id": "bb79-500e-15bd-96e2", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
-        "constraints": [{"id": "ead8-08bd-ca7e-b173", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
+        "categoryLinks": [
+          {"name": "Allegiance", "id": "97e4-a3f0-b7e2-65c3", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
           {
-            "name": "Crusade Detatchment",
-            "id": "f5ce-34b7-6cac-ddb0",
+            "name": "HQ",
+            "id": "ad67-d6ee-5ce0-0d67",
             "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "dec8-2f87-848f-dea2", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "845c-8a61-3ab7-6ed4", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "37ea-a577-8625-89e1",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "e2fa-03be-0115-8283", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "06f2-4df8-b6f1-ee5d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "d99f-2900-20cd-3130",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "93fd-aba9-ac32-9044", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "7938-6edd-c269-4593", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "bc74-773e-166f-b1ea", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "f399-9686-c184-472c",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "2b6f-5d08-df6c-462f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "25c7-af5a-3a90-e97d",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "82ce-a48a-5df9-6ffc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "a0e0-be1d-768e-0f94",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "97b6-819d-c4bd-4dc6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "a307-4e8b-a681-6da3",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "1416-8430-7326-ed5f", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "8b7a-5a8c-192f-c5fb",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "6d61-2660-e2a0-79a4", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "7b10-7037-1ef4-2ae9", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "0aa2-3c75-cdb1-a190", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
+            "targetId": "32ec-1b0c-3325-937c",
+            "tracked": true,
             "constraints": [
+              {"id": "66e9-fc5a-c0ff-73c0", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "d8ca-30d4-6147-a2d7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+            ],
+            "modifierGroups": [
               {
-                "id": "7d2c-09ef-437e-af64-min",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "7d2c-09ef-437e-af64-max",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "0de4-1a3e-1ce9-cb1f",
+                    "childName": "Lone Operative",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {"field": "d8ca-30d4-6147-a2d7", "type": "set", "value": 0},
+                  {"field": "66e9-fc5a-c0ff-73c0", "type": "set", "value": 0},
+                  {"field": "tracked", "type": "set", "value": false}
+                ]
               }
             ]
+          },
+          {
+            "name": "Troop",
+            "id": "a921-e7e5-d9b2-e26d",
+            "hidden": false,
+            "targetId": "9f3a-4892-68dc-2701",
+            "tracked": true,
+            "constraints": [
+              {"id": "baea-4f7e-0662-1533", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
+              {"id": "1343-7ff6-e3ec-0e45", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "0de4-1a3e-1ce9-cb1f",
+                    "childName": "Lone Operative",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [
+                  {"field": "1343-7ff6-e3ec-0e45", "type": "set", "value": 0},
+                  {"field": "baea-4f7e-0662-1533", "type": "set", "value": 0},
+                  {"field": "tracked", "type": "set", "value": false}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Dedicated Transport",
+            "id": "f563-e417-d3ec-712f",
+            "hidden": false,
+            "targetId": "cb56-41eb-9b8c-2a8c",
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "0de4-1a3e-1ce9-cb1f",
+                    "childName": "Lone Operative",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "1212-231c-5193-313b", "type": "set", "value": 0}]
+              }
+            ]
+          },
+          {
+            "name": "Elite",
+            "id": "c6e6-6eed-d679-d7eb",
+            "hidden": false,
+            "targetId": "f907-c80d-2520-e7f7",
+            "tracked": true,
+            "constraints": [{"id": "7048-2ae2-1f2a-4581", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "0de4-1a3e-1ce9-cb1f",
+                    "childName": "Lone Operative",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "7048-2ae2-1f2a-4581", "type": "set", "value": 0}, {"field": "tracked", "type": "set", "value": false}]
+              }
+            ]
+          },
+          {
+            "name": "Fast",
+            "id": "9e75-8289-e3a7-f50f",
+            "hidden": false,
+            "targetId": "d22f-83a4-1032-2783",
+            "tracked": true,
+            "constraints": [{"id": "0e43-46b5-c711-d63c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "0de4-1a3e-1ce9-cb1f",
+                    "childName": "Lone Operative",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "0e43-46b5-c711-d63c", "type": "set", "value": 0}, {"field": "tracked", "type": "set", "value": false}]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "0e43-46b5-c711-d63c",
+                "type": "set",
+                "value": 0,
+                "conditions": [
+                  {
+                    "childId": "0de4-1a3e-1ce9-cb1f",
+                    "childName": "Lone Operative",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Heavy",
+            "id": "79ef-3396-edbe-3688",
+            "hidden": false,
+            "targetId": "c831-e8d6-bb33-52b3",
+            "tracked": true,
+            "constraints": [{"id": "af5a-a967-ca33-ac5b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "0de4-1a3e-1ce9-cb1f",
+                    "childName": "Lone Operative",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ],
+                "modifiers": [{"field": "af5a-a967-ca33-ac5b", "type": "set", "value": 0}, {"field": "tracked", "type": "set", "value": false}]
+              }
+            ]
+          },
+          {
+            "name": "Lone Operative",
+            "id": "8cb2-5f12-e7b3-676b",
+            "hidden": false,
+            "targetId": "0de4-1a3e-1ce9-cb1f",
+            "constraints": [{"id": "0653-41f3-eb02-5e37", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}]
           }
         ],
-        "forceEntryLinks": [{"name": "Allied Detatchment", "id": "40ac-9088-a0a2-7b92", "hidden": false, "targetId": "24ec-3d2c-456d-fe9a", "type": "forceEntry"}],
-        "modifiers": [
+        "constraints": [
           {
-            "field": "ead8-08bd-ca7e-b173",
-            "type": "set",
-            "value": 1000,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "a344-db50-458b-6942",
-                    "childName": "Small (1000 Point Limit)",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4043-6681-8508-632a",
-                    "childName": "Override points limit?",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "ead8-08bd-ca7e-b173",
-            "type": "set",
-            "value": 1500,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "7212-ae7b-bd0a-69e5",
-                    "childName": "Average (1500 Point Limit)",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4043-6681-8508-632a",
-                    "childName": "Override points limit?",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "ead8-08bd-ca7e-b173",
-            "type": "set",
-            "value": -1,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "4043-6681-8508-632a",
-                    "childName": "Override points limit?",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "field": "ead8-08bd-ca7e-b173",
-            "type": "set",
-            "value": 2000,
-            "conditionGroups": [
-              {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "e220-3a56-1eb4-4110",
-                    "childName": "Large (2000 Point Limit)",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "4043-6681-8508-632a",
-                    "childName": "Override points limit?",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
+            "id": "0256-ab7f-16b3-479f",
+            "field": "forces",
+            "includeChildForces": true,
+            "includeChildSelections": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
           }
-        ]
+        ],
+        "modifiers": [{"field": "hidden", "type": "set", "value": true}]
       }
     ],
     "profileTypes": [
@@ -840,74 +813,135 @@
       }
     ],
     "publications": [{"name": "The Long War- Core Rules", "id": "2f45-00bc-b53c-c859", "hidden": false, "publisher": "5.1", "shortName": "Core Rules"}],
-    "selectionEntries": [
-      {
-        "name": "Default Root Entry",
-        "id": "default-entry",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "categoryLinks": [{"name": "Default Category", "id": "default-category-link", "hidden": false, "primary": true, "targetId": "default-category"}]
-      }
-    ],
     "sharedForceEntries": [
       {
-        "name": "Allied Detatchment",
-        "id": "24ec-3d2c-456d-fe9a",
+        "name": "Crusade Detatchment",
+        "id": "b8df-5edd-1a96-7abf",
         "hidden": false,
         "categoryLinks": [
-          {"name": "Allegiance", "id": "4ca0-bcb3-43da-4d21", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+          {"name": "Rite of War", "id": "1502-6505-9b2f-babe", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+          {"name": "Allegiance", "id": "f2d7-5134-d57d-c3cb", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
           {
             "name": "HQ",
-            "id": "6a32-7832-408d-2e1a",
+            "id": "12b7-e7e5-2e4b-4760",
             "hidden": false,
             "targetId": "32ec-1b0c-3325-937c",
             "tracked": true,
             "constraints": [
-              {"id": "ed04-03ef-f764-3cee-min", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "ed04-03ef-f764-3cee-max", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "5b1c-3b85-19ff-e20a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+              {"id": "b246-e4af-d2b2-882f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+            ],
+            "modifiers": [
+              {
+                "field": "b246-e4af-d2b2-882f",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "56bb-ccc5-5fb7-3101",
+                    "childName": "SSHQ",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
             ]
           },
           {
             "name": "Troop",
-            "id": "bde9-a905-6c01-cb41",
+            "id": "d2df-f8f1-b498-bdef",
             "hidden": false,
             "targetId": "9f3a-4892-68dc-2701",
             "tracked": true,
             "constraints": [
-              {"id": "8660-28ba-0b5a-0659", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "1f6c-e0e0-0976-09fe", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}
+              {"id": "5403-19bf-86c7-1b26", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+              {"id": "d1cc-e90d-b780-db34", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+            ],
+            "modifiers": [
+              {
+                "field": "5403-19bf-86c7-1b26",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "b083-5347-5eda-25b2",
+                    "childName": "SST",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
             ]
           },
-          {"name": "Dedicated Transport", "id": "1485-c8a7-090c-537b", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+          {"name": "Dedicated Transport", "id": "a781-fc0a-2f66-ae2b", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
           {
             "name": "Elite",
-            "id": "74cc-47dd-5f39-0ebc",
+            "id": "1a5c-29bd-78b6-84bc",
             "hidden": false,
             "targetId": "f907-c80d-2520-e7f7",
             "tracked": true,
-            "constraints": [{"id": "1b99-d074-35fc-0715", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 2}]
+            "constraints": [{"id": "38c2-fd2e-4fdf-ba70", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
           },
           {
             "name": "Fast",
-            "id": "8621-be70-0038-bf40",
+            "id": "310c-7a84-08eb-e511",
             "hidden": false,
             "targetId": "d22f-83a4-1032-2783",
             "tracked": true,
-            "constraints": [{"id": "a19c-88a6-3745-9e8a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+            "constraints": [{"id": "4923-a36c-4486-1bcb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
           },
           {
             "name": "Heavy",
-            "id": "fb20-657d-4507-76ae",
+            "id": "431a-f7fd-3fa3-e140",
             "hidden": false,
             "targetId": "c831-e8d6-bb33-52b3",
             "tracked": true,
-            "constraints": [{"id": "6432-968f-46e8-fb23", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-          }
+            "constraints": [{"id": "b2ad-58e7-fed3-67f1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+          },
+          {
+            "name": "Flyer",
+            "id": "2cf1-dbd9-0fe8-0332",
+            "hidden": false,
+            "targetId": "2285-8753-500e-a8f0",
+            "tracked": true,
+            "constraints": [{"id": "83fd-3758-1404-64d6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          },
+          {
+            "name": "Fortification",
+            "id": "4a59-b65c-02da-8323",
+            "hidden": false,
+            "targetId": "afd1-1404-6ffb-02d8",
+            "tracked": true,
+            "constraints": [{"id": "0731-674e-3a9e-43ff", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+          },
+          {"name": "Lord of War", "id": "e6a5-6ee6-8c0a-e7fc", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+          {"name": "Free Force Organization", "id": "05b3-5012-ff49-652b", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
         ],
         "constraints": [
           {
-            "id": "3ca5-c6f2-dfd0-45ce",
+            "id": "7618-3b92-7729-60ea",
+            "automatic": true,
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "4435-93c5-9e04-94c6",
+            "automatic": true,
             "field": "forces",
             "includeChildForces": true,
             "includeChildSelections": false,
@@ -1958,7 +1992,6 @@
         "import": true,
         "type": "upgrade",
         "categoryLinks": [{"name": "Warlord", "id": "810a-8696-26f1-337c", "hidden": false, "primary": true, "targetId": "544d-0eb3-a4ab-4540"}],
-        "constraints": [{"id": "e18d-84e4-46ec-5e61", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {
             "field": "hidden",
@@ -1987,6 +2020,33 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "8cca-c37b-0514-ba63", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "fe60-8820-fa91-de15",
+                "childName": "SS",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "category", "scope": "unit", "type": "remove", "value": "56bb-ccc5-5fb7-3101"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "b083-5347-5eda-25b2"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "9198-6506-b2c7-5087"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "bcdd-93eb-ccc8-6746"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "8150-6731-5031-bf34"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "de94-d298-2487-39e6"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"}
+            ]
+          }
+        ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "remove", "value": "32ec-1b0c-3325-937c"},
           {"field": "category", "scope": "unit", "type": "remove", "value": "9f3a-4892-68dc-2701"},
@@ -2007,6 +2067,33 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "89e8-1968-9f29-3be1", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "fe60-8820-fa91-de15",
+                "childName": "SS",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "category", "scope": "unit", "type": "remove", "value": "56bb-ccc5-5fb7-3101"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "b083-5347-5eda-25b2"},
+              {"field": "category", "scope": "unit", "type": "add", "value": "9198-6506-b2c7-5087"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "bcdd-93eb-ccc8-6746"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "8150-6731-5031-bf34"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "de94-d298-2487-39e6"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"}
+            ]
+          }
+        ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "remove", "value": "32ec-1b0c-3325-937c"},
           {"field": "category", "scope": "unit", "type": "remove", "value": "9f3a-4892-68dc-2701"},
@@ -2027,6 +2114,33 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "bae1-a876-7f39-d3bc", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "fe60-8820-fa91-de15",
+                "childName": "SS",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "category", "scope": "unit", "type": "remove", "value": "56bb-ccc5-5fb7-3101"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "b083-5347-5eda-25b2"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "9198-6506-b2c7-5087"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "bcdd-93eb-ccc8-6746"},
+              {"field": "category", "scope": "unit", "type": "add", "value": "8150-6731-5031-bf34"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "de94-d298-2487-39e6"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"}
+            ]
+          }
+        ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "remove", "value": "32ec-1b0c-3325-937c"},
           {"field": "category", "scope": "unit", "type": "remove", "value": "9f3a-4892-68dc-2701"},
@@ -2047,6 +2161,33 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "cb08-2e6c-140a-e86f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "fe60-8820-fa91-de15",
+                "childName": "SS",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "category", "scope": "unit", "type": "remove", "value": "56bb-ccc5-5fb7-3101"},
+              {"field": "category", "scope": "unit", "type": "add", "value": "b083-5347-5eda-25b2"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "9198-6506-b2c7-5087"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "bcdd-93eb-ccc8-6746"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "8150-6731-5031-bf34"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "de94-d298-2487-39e6"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"}
+            ]
+          }
+        ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "remove", "value": "32ec-1b0c-3325-937c"},
           {"field": "category", "scope": "unit", "type": "set-primary", "value": "9f3a-4892-68dc-2701"},
@@ -2092,7 +2233,45 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [{"id": "1ba8-0b03-c062-a783", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "constraints": [
+          {
+            "id": "1ba8-0b03-c062-a783",
+            "automatic": false,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "fe60-8820-fa91-de15",
+                "childName": "SS",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "category", "scope": "unit", "type": "remove", "value": "56bb-ccc5-5fb7-3101"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "b083-5347-5eda-25b2"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "9198-6506-b2c7-5087"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "bcdd-93eb-ccc8-6746"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "8150-6731-5031-bf34"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "de94-d298-2487-39e6"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"}
+            ]
+          }
+        ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "set-primary", "value": "d6f4-f5a3-6dc4-1418"},
           {"field": "category", "scope": "unit", "type": "remove", "value": "32ec-1b0c-3325-937c"},
@@ -2114,6 +2293,33 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "8c3d-8b17-8218-a01b", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "fe60-8820-fa91-de15",
+                "childName": "SS",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "category", "scope": "unit", "type": "add", "value": "56bb-ccc5-5fb7-3101"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "b083-5347-5eda-25b2"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "9198-6506-b2c7-5087"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "bcdd-93eb-ccc8-6746"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "8150-6731-5031-bf34"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "de94-d298-2487-39e6"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"}
+            ]
+          }
+        ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "set-primary", "value": "32ec-1b0c-3325-937c"},
           {"field": "category", "scope": "unit", "type": "remove", "value": "9f3a-4892-68dc-2701"},
@@ -2134,6 +2340,33 @@
         "import": true,
         "type": "upgrade",
         "constraints": [{"id": "d502-7dd2-2efb-5370", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "fe60-8820-fa91-de15",
+                "childName": "SS",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "self",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "category", "scope": "unit", "type": "remove", "value": "56bb-ccc5-5fb7-3101"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "b083-5347-5eda-25b2"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "9198-6506-b2c7-5087"},
+              {"field": "category", "scope": "unit", "type": "add", "value": "bcdd-93eb-ccc8-6746"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "8150-6731-5031-bf34"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "de94-d298-2487-39e6"},
+              {"field": "category", "scope": "unit", "type": "remove", "value": "e95a-c8dc-f5c2-476d"}
+            ]
+          }
+        ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "remove", "value": "32ec-1b0c-3325-937c"},
           {"field": "category", "scope": "unit", "type": "remove", "value": "9f3a-4892-68dc-2701"},

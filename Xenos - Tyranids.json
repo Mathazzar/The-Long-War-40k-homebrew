@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 3,
     "library": false,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "AdaptivePhysiology", "id": "cd3a-500c-6521-abb6", "hidden": true},
@@ -1546,6 +1546,328 @@
       {"name": "Mucolid Spores", "id": "d713-d357-2d1e-2904", "hidden": false, "targetId": "039f-f8b6-2b70-06c7", "type": "selectionEntry"},
       {"name": "Norn Assimilator", "id": "48d7-7546-9398-e9cb", "hidden": false, "targetId": "4a8d-bfe3-53ce-fab5", "type": "selectionEntry"},
       {"name": "Norn Emissary", "id": "6374-7ac8-8207-b110", "hidden": false, "targetId": "21c2-3556-c938-c0c8", "type": "selectionEntry"}
+    ],
+    "forceEntries": [
+      {
+        "name": "Crusade Battle Pack",
+        "id": "f171-acf5-ee8b-45aa",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "b14f-7453-3776-7638", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "4661-eca6-6bbb-638a", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "1f2f-6742-09fc-5eb5",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "4cff-1a82-0970-67de", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "6982-218e-8f4a-95fb", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "f24a-f0fb-0fb3-80c3",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "9ab1-9a2d-fb67-9be0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "98e6-b8dc-eb15-a677", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "98e6-b8dc-eb15-a677",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "3112-1a4c-17ee-4831",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "308e-f8f9-5048-24ce", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "43d5-de01-b1c4-1840", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "308e-f8f9-5048-24ce",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "d049-6515-20ae-abd1", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "f722-b379-66a1-aec8",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "7962-af36-7078-01cd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "d201-a497-2792-d488",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "b4fe-2252-4c42-7a76", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "571c-67a2-6bc8-acf6",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "2d16-306c-04fd-f23a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "a44f-d68f-d5b6-930a",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "3904-f79d-9a2d-3156", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "87f9-9d14-d072-86dd",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "9e87-0b00-f86f-7f99", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {"name": "Lord of War", "id": "20b5-db03-356e-3b93", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Free Force Organization", "id": "a360-e9fb-34be-b0f8", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "e097-4e82-4e42-1db5",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "9241-46eb-06f9-05d8",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "92ed-eaa1-ec06-0f9a",
+                    "childName": "Xenos - Tyranids",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "855e-0518-2e0c-e63d",
+            "hidden": false,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9870-7fc5-63ff-c540",
+                        "childName": "Xenos - Genestealer Cults",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "4661-eca6-6bbb-638a",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4661-eca6-6bbb-638a",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4661-eca6-6bbb-638a",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "4661-eca6-6bbb-638a",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
     ],
     "publications": [{"name": "The Long War - Codex Tyranids", "id": "845e-2c61-98f7-8572", "hidden": false, "publisher": "5.0"}],
     "selectionEntries": [
@@ -6861,7 +7183,8 @@
           {"name": "Vangaurd", "id": "0a63-4fd7-dddf-0612", "hidden": false, "primary": false, "targetId": "eafa-e544-8b78-0da3"},
           {"name": "M35", "id": "b539-7e6e-ba18-0f99", "hidden": false, "primary": false, "targetId": "eac0-484c-93fc-4466"},
           {"name": "Genestealer Brood", "id": "236a-ba88-8a28-90c7", "hidden": false, "primary": false, "targetId": "dfdf-01bf-9824-3434"},
-          {"name": "AdaptivePhysiology", "id": "6961-d59b-ab94-a4f3", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"}
+          {"name": "AdaptivePhysiology", "id": "6961-d59b-ab94-a4f3", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"},
+          {"name": "SST", "id": "b9b3-b7a5-9e2a-4ea6", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 30}],
         "entryLinks": [
@@ -9104,7 +9427,8 @@
           {"name": "Psyker", "id": "3aa5-b98c-577e-5514", "hidden": false, "primary": false, "targetId": "4e4d-1694-c7c7-88b1"},
           {"name": "Neurotyrant", "id": "dbc8-5b8b-0668-f86c", "hidden": false, "primary": false, "targetId": "f3d8-497f-c8ec-6b04"},
           {"name": "Command", "id": "c5af-577a-7e6e-b784", "hidden": false, "primary": false, "targetId": "71fd-c2e0-d774-0e49"},
-          {"name": "AdaptivePhysiology", "id": "e250-ecfd-023d-bf3d", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"}
+          {"name": "AdaptivePhysiology", "id": "e250-ecfd-023d-bf3d", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"},
+          {"name": "SSHQ", "id": "f0e6-2c7b-de31-2116", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 110}],
         "entryLinks": [
@@ -9780,7 +10104,8 @@
           {"name": "Beast", "id": "81fe-c1de-8e65-eb08", "hidden": false, "primary": false, "targetId": "82fa-5d59-37bc-213c"},
           {"name": "Vangaurd", "id": "2488-c91a-1dfd-b685", "hidden": false, "primary": false, "targetId": "eafa-e544-8b78-0da3"},
           {"name": "Ravener Prime", "id": "a92a-62d3-b73e-a837", "hidden": false, "primary": false, "targetId": "00da-59c4-ae1b-f78a"},
-          {"name": "AdaptivePhysiology", "id": "6f8d-df90-14b5-fbf6", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"}
+          {"name": "AdaptivePhysiology", "id": "6f8d-df90-14b5-fbf6", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"},
+          {"name": "SSHQ", "id": "adee-4850-c633-2231", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 45}],
         "infoLinks": [
@@ -9851,7 +10176,8 @@
           {"name": "Vangaurd", "id": "d321-139d-2387-945c", "hidden": false, "primary": false, "targetId": "eafa-e544-8b78-0da3"},
           {"name": "Raveners", "id": "ec1f-02d6-55eb-6384", "hidden": false, "primary": false, "targetId": "05d3-5e3f-dab1-62b4"},
           {"name": "Beast", "id": "f60d-75c3-7575-b48f", "hidden": false, "primary": false, "targetId": "82fa-5d59-37bc-213c"},
-          {"name": "AdaptivePhysiology", "id": "fc22-573a-a0d4-931b", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"}
+          {"name": "AdaptivePhysiology", "id": "fc22-573a-a0d4-931b", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"},
+          {"name": "SST", "id": "52ea-385a-51d9-085a", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 11}],
         "infoLinks": [
@@ -10062,7 +10388,8 @@
           {"name": "Swarm", "id": "9024-7425-d1c0-fba7", "hidden": false, "primary": false, "targetId": "c476-cebb-6347-619c"},
           {"name": "Feeder", "id": "6059-4377-53b3-c006", "hidden": false, "primary": false, "targetId": "6f93-fd6e-628a-ba47"},
           {"name": "Ripper Swarms", "id": "cfab-ced9-01ed-4760", "hidden": false, "primary": false, "targetId": "3985-d04c-4b00-87ae"},
-          {"name": "AdaptivePhysiology", "id": "44e0-f531-f854-fe8e", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"}
+          {"name": "AdaptivePhysiology", "id": "44e0-f531-f854-fe8e", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"},
+          {"name": "SST", "id": "5bad-265b-f5c2-74bc", "hidden": false, "primary": false, "targetId": "b083-5347-5eda-25b2"}
         ],
         "infoLinks": [
           {"name": "Expendable", "id": "4f66-1093-8c0a-799a", "hidden": false, "targetId": "10fa-7459-7b04-1f93", "type": "rule"},
@@ -10786,7 +11113,8 @@
           {"name": "Monster", "id": "bc70-e528-8113-8216", "hidden": false, "primary": false, "targetId": "4e5f-994d-8fbf-50ba"},
           {"name": "M41", "id": "e660-35f4-c74a-24fa", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"},
           {"name": "Tervigon", "id": "2a36-ea04-8b95-756b", "hidden": false, "primary": false, "targetId": "6cb0-0959-9a4a-7d86"},
-          {"name": "AdaptivePhysiology", "id": "1776-12fb-f00b-3f2e", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"}
+          {"name": "AdaptivePhysiology", "id": "1776-12fb-f00b-3f2e", "hidden": false, "primary": false, "targetId": "cd3a-500c-6521-abb6"},
+          {"name": "SSHQ", "id": "9945-e83b-56ab-3c12", "hidden": false, "primary": false, "targetId": "56bb-ccc5-5fb7-3101"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 145}],
         "entryLinks": [
