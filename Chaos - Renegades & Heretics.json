@@ -942,6 +942,7 @@
         "name": "Crusade Battle Pack",
         "id": "f3af-3e3d-77a7-4c93",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "b708-3507-653d-8acc", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "4833-a82f-1588-8135", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntries": [
@@ -1114,39 +1115,39 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
-                    "type": "and",
+                    "type": "or",
                     "conditions": [
                       {
                         "childId": "f634-4ef7-932a-8dfa",
                         "childName": "Chaos - Renegades & Heretics",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "d9aa-9c91-9dd0-6ef3",
                         "childName": "Chaos - Chaos Daemons",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "d8cd-cdb0-4f9c-c75a",
                         "childName": "Chaos - Chaos Space Marines",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]

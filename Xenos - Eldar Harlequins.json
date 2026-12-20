@@ -64,14 +64,14 @@
                     "value": 1
                   },
                   {
-                    "childId": "56f0-15de-4fee-1747",
+                    "childId": "e550-9e8c-572e-03eb",
                     "childName": "Saedath: Cegorach’s Jest",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -133,9 +133,9 @@
           {
             "id": "0184-d377-b45a-71fc",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -143,9 +143,9 @@
           {
             "id": "729b-d4ab-71f2-fafb",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "max",
             "value": -1
@@ -158,14 +158,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a847-77e3-a3f0-32b4",
+                "childId": "d772-e9c9-eb88-59c5",
                 "childName": "Saedath: The Heroes Path",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -176,14 +176,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a847-77e3-a3f0-32b4",
+                "childId": "d772-e9c9-eb88-59c5",
                 "childName": "Saedath: The Heroes Path",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -200,9 +200,9 @@
           {
             "id": "2d6e-f0a3-a164-ea83",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -229,14 +229,14 @@
                     "value": 1
                   },
                   {
-                    "childId": "a847-77e3-a3f0-32b4",
+                    "childId": "d772-e9c9-eb88-59c5",
                     "childName": "Saedath: The Heroes Path",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -255,7 +255,10 @@
       {"name": "[Masque of the Twisted Path]", "id": "13b0-457d-5e95-af63", "hidden": false},
       {"name": "[Masque of the Frozen Stars]", "id": "5dd3-3a7d-50b2-6901", "hidden": false},
       {"name": "[The Masque of Soaring Spite]", "id": "c9c6-de90-57d0-0903", "hidden": false},
-      {"name": "[The Masque of Dreaming Sorrow]", "id": "9206-9f2a-d27f-10b3", "hidden": false}
+      {"name": "[The Masque of Dreaming Sorrow]", "id": "9206-9f2a-d27f-10b3", "hidden": false},
+      {"name": "Saedath: Cegorach’s Jest", "id": "e550-9e8c-572e-03eb", "hidden": false},
+      {"name": "Saedath: Falchou’s Blade", "id": "4a51-3b64-8314-33cc", "hidden": false},
+      {"name": "Saedath: The Heroes Path", "id": "d772-e9c9-eb88-59c5", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -273,6 +276,7 @@
         "name": "Crusade Battle Pack",
         "id": "2e20-2d8d-6377-67eb",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "c76a-9142-a3b8-e58d", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "aab8-65d5-e551-ac9e", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntries": [
@@ -445,106 +449,69 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
                     "type": "or",
                     "conditionGroups": [
                       {
-                        "type": "and",
+                        "type": "or",
                         "conditions": [
                           {
                             "childId": "3aba-bea1-7937-1842",
                             "childName": "Xenos - Eldar Harlequins",
-                            "field": "selections",
+                            "field": "forces",
                             "includeChildSelections": false,
                             "scope": "primary-catalogue",
                             "shared": true,
-                            "type": "notInstanceOf",
+                            "type": "instanceOf",
                             "value": 1
                           },
                           {
                             "childId": "2b4a-c7d5-3030-6002",
                             "childName": "Xenos - Craftworld Eldar",
-                            "field": "selections",
+                            "field": "forces",
                             "includeChildSelections": false,
                             "scope": "primary-catalogue",
                             "shared": true,
-                            "type": "notInstanceOf",
-                            "value": 1
-                          },
-                          {
-                            "childId": "4263-1bad-6fa8-e501",
-                            "childName": "Xenos - Dark Eldar",
-                            "field": "selections",
-                            "includeChildSelections": false,
-                            "scope": "primary-catalogue",
-                            "shared": true,
-                            "type": "notInstanceOf",
-                            "value": 1
-                          },
-                          {
-                            "childId": "ae00-f16b-1c93-5c92",
-                            "childName": "Imperium - Imperial Guard",
-                            "field": "selections",
-                            "includeChildSelections": false,
-                            "scope": "primary-catalogue",
-                            "shared": true,
-                            "type": "notInstanceOf",
-                            "value": 1
-                          },
-                          {
-                            "childId": "636f-d3ae-a541-be52",
-                            "childName": "Xenos - T'au Empire",
-                            "field": "selections",
-                            "includeChildSelections": false,
-                            "scope": "primary-catalogue",
-                            "shared": true,
-                            "type": "notInstanceOf",
+                            "type": "instanceOf",
                             "value": 1
                           }
                         ]
                       },
                       {
                         "type": "and",
-                        "conditionGroups": [
-                          {
-                            "type": "or",
-                            "conditions": [
-                              {
-                                "childId": "ef31-3e8d-0f3e-ed64",
-                                "childName": "[Masque of the Veiled Path]",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": false,
-                                "scope": "roster",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "c9c6-de90-57d0-0903",
-                                "childName": "[The Masque of Soaring Spite]",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": false,
-                                "scope": "roster",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ],
                         "conditions": [
                           {
                             "childId": "4263-1bad-6fa8-e501",
                             "childName": "Xenos - Dark Eldar",
-                            "field": "selections",
+                            "field": "forces",
                             "includeChildSelections": false,
                             "scope": "primary-catalogue",
                             "shared": true,
                             "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "c9c6-de90-57d0-0903",
+                            "childName": "[The Masque of Soaring Spite]",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": false,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ef31-3e8d-0f3e-ed64",
+                            "childName": "[Masque of the Veiled Path]",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": false,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
                             "value": 1
                           }
                         ]
@@ -558,7 +525,7 @@
                               {
                                 "childId": "ae00-f16b-1c93-5c92",
                                 "childName": "Imperium - Imperial Guard",
-                                "field": "selections",
+                                "field": "forces",
                                 "includeChildSelections": false,
                                 "scope": "primary-catalogue",
                                 "shared": true,
@@ -568,7 +535,7 @@
                               {
                                 "childId": "636f-d3ae-a541-be52",
                                 "childName": "Xenos - T'au Empire",
-                                "field": "selections",
+                                "field": "forces",
                                 "includeChildSelections": false,
                                 "scope": "primary-catalogue",
                                 "shared": true,
@@ -587,7 +554,7 @@
                             "includeChildSelections": false,
                             "scope": "roster",
                             "shared": true,
-                            "type": "lessThan",
+                            "type": "atLeast",
                             "value": 1
                           }
                         ]
@@ -822,7 +789,8 @@
                     "type": "and",
                     "modifiers": [
                       {"affects": "entries.forces.recursive.99c8-316f-7d66-b334", "field": "hidden", "scope": "force", "type": "set", "value": true},
-                      {"affects": "entries.forces.recursive.b1c6-0559-0b24-6f93", "field": "hidden", "scope": "force", "type": "set", "value": true}
+                      {"affects": "entries.forces.recursive.b1c6-0559-0b24-6f93", "field": "hidden", "scope": "force", "type": "set", "value": true},
+                      {"field": "category", "scope": "force", "type": "add", "value": "e550-9e8c-572e-03eb"}
                     ]
                   }
                 ]
@@ -841,7 +809,8 @@
                     "modifiers": [
                       {"affects": "entries.recursive.9898-8361-bcc1-d0b9", "field": "add-info", "scope": "force", "type": "add", "value": "7b47-5df7-aa9c-4f63"},
                       {"affects": "entries.recursive.1f5a-04f4-6ecd-2093", "field": "hidden", "scope": "force", "type": "set", "value": true},
-                      {"affects": "entries.recursive.ea46-86bb-77b1-42f1", "field": "add-info", "scope": "force", "type": "add", "value": "7b47-5df7-aa9c-4f63"}
+                      {"affects": "entries.recursive.ea46-86bb-77b1-42f1", "field": "add-info", "scope": "force", "type": "add", "value": "7b47-5df7-aa9c-4f63"},
+                      {"field": "category", "scope": "force", "type": "add", "value": "d772-e9c9-eb88-59c5"}
                     ]
                   }
                 ]
@@ -853,7 +822,8 @@
                 "import": true,
                 "page": "17",
                 "publicationId": "6d0a-fada-b76c-024b",
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "4a51-3b64-8314-33cc"}]
               }
             ]
           }
@@ -1050,9 +1020,9 @@
           {
             "id": "d5ce-dcdb-463d-a7f7",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -1067,6 +1037,7 @@
             "import": true,
             "targetId": "cd9e-d590-95bd-2dfd",
             "type": "selectionEntry",
+            "categoryLinks": [{"name": "SS", "id": "9543-33ca-c16c-a174", "hidden": false, "primary": false, "targetId": "fe60-8820-fa91-de15"}],
             "infoLinks": [{"name": "Support Squad", "id": "0496-1acb-a245-957b", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}],
             "modifiers": [
               {
@@ -1075,14 +1046,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "56f0-15de-4fee-1747",
+                    "childId": "e550-9e8c-572e-03eb",
                     "childName": "Saedath: Cegorach’s Jest",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1111,14 +1082,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "56f0-15de-4fee-1747",
+                    "childId": "e550-9e8c-572e-03eb",
                     "childName": "Saedath: Cegorach’s Jest",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1346,14 +1317,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "a847-77e3-a3f0-32b4",
+                        "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -1406,14 +1377,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a847-77e3-a3f0-32b4",
+                    "childId": "d772-e9c9-eb88-59c5",
                     "childName": "Saedath: The Heroes Path",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1509,14 +1480,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "a847-77e3-a3f0-32b4",
+                        "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ],
@@ -2258,14 +2229,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "bb8b-a3d0-1600-af36",
+                    "childId": "4a51-3b64-8314-33cc",
                     "childName": "Saedath: Falchou’s Blade",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2375,14 +2346,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "bb8b-a3d0-1600-af36",
+                    "childId": "4a51-3b64-8314-33cc",
                     "childName": "Saedath: Falchou’s Blade",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2550,14 +2521,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "a847-77e3-a3f0-32b4",
+                        "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -2580,14 +2551,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a847-77e3-a3f0-32b4",
+                    "childId": "d772-e9c9-eb88-59c5",
                     "childName": "Saedath: The Heroes Path",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2702,14 +2673,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "a847-77e3-a3f0-32b4",
+                        "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ],
@@ -2979,14 +2950,14 @@
                     "value": 1,
                     "conditions": [
                       {
-                        "childId": "56f0-15de-4fee-1747",
+                        "childId": "e550-9e8c-572e-03eb",
                         "childName": "Saedath: Cegorach’s Jest",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -3223,14 +3194,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "56f0-15de-4fee-1747",
+                    "childId": "e550-9e8c-572e-03eb",
                     "childName": "Saedath: Cegorach’s Jest",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4682,8 +4653,8 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "3c41-b67f-cd39-82ad", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0},
-          {"id": "e465-ce47-1875-9397", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+          {"id": "3c41-b67f-cd39-82ad", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0},
+          {"id": "e465-ce47-1875-9397", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}
         ],
         "modifiers": [
           {"field": "category", "scope": "unit", "type": "add", "value": "aff4-f0a5-bc2d-0478"},
@@ -4710,14 +4681,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "a847-77e3-a3f0-32b4",
+                        "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -4725,14 +4696,14 @@
                 ],
                 "conditions": [
                   {
-                    "childId": "a847-77e3-a3f0-32b4",
+                    "childId": "d772-e9c9-eb88-59c5",
                     "childName": "Saedath: The Heroes Path",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4745,14 +4716,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a847-77e3-a3f0-32b4",
+                "childId": "d772-e9c9-eb88-59c5",
                 "childName": "Saedath: The Heroes Path",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]

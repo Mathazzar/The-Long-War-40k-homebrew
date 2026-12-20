@@ -33,7 +33,7 @@
         "hidden": false,
         "page": "",
         "publicationId": "71ab-fb3d-5b54-7102",
-        "constraints": [{"id": "f2c7-b216-16d2-c47e", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 0}],
+        "constraints": [{"id": "f2c7-b216-16d2-c47e", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 0}],
         "modifiers": [
           {
             "field": "f2c7-b216-16d2-c47e",
@@ -41,13 +41,13 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "50f6-9b42-aa96-a330",
+                "childId": "bf8a-ad0c-96c0-6460",
                 "childName": "Hunter Cadre",
                 "field": "selections",
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -71,13 +71,13 @@
             "value": -1,
             "conditions": [
               {
-                "childId": "50f6-9b42-aa96-a330",
+                "childId": "bf8a-ad0c-96c0-6460",
                 "childName": "Hunter Cadre",
                 "field": "selections",
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -196,7 +196,11 @@
       {"name": "Fusion Blaster", "id": "12f8-f50a-f339-6aee", "hidden": true},
       {"name": "DS8 Tactical Support Turret", "id": "5002-b724-853c-851c", "hidden": false},
       {"name": "Kroot Hunting Pack", "id": "e58c-a1b6-3a61-17b2", "hidden": false},
-      {"name": "Vespid Swarm", "id": "3426-9582-115b-8dcd", "hidden": false}
+      {"name": "Vespid Swarm", "id": "3426-9582-115b-8dcd", "hidden": false},
+      {"name": "Armoured Interdiction Cadre", "id": "8b09-96fc-bb5e-246d", "hidden": false},
+      {"name": "Farsight Enclaves", "id": "bdb3-e8ea-9d1c-1c21", "hidden": false},
+      {"name": "Hunter Cadre", "id": "bf8a-ad0c-96c0-6460", "hidden": false},
+      {"name": "Stealth Cadre", "id": "ef12-ef27-1f99-0e60", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -206,61 +210,31 @@
         "import": true,
         "targetId": "554b-1432-a946-b743",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Fast", "id": "38cc-abe4-a03b-a158", "hidden": false, "primary": true, "targetId": "d22f-83a4-1032-2783"}]
-      },
-      {
-        "name": "XV25/15 Stealth Suit Team",
-        "id": "242d-73dd-187d-2ce2",
-        "hidden": false,
-        "import": true,
-        "targetId": "7aef-68cc-db3f-737d",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Troop", "id": "fc0a-6e0b-1889-5efc", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}],
-        "modifiers": [
+        "entryLinks": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
+            "name": "Force Organization: Troop",
+            "id": "7369-361e-96c1-ad65",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "modifiers": [
               {
-                "childId": "1692-e0b5-f7b4-77e6",
-                "childName": "Stealth Cadre",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Vespid Stingwings",
-        "id": "65d5-90bc-cad6-0d38",
-        "hidden": false,
-        "import": true,
-        "targetId": "554b-1432-a946-b743",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Troop", "id": "dbd0-fd54-ea21-aa32", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "a7f7-b1da-576b-5498",
-                "childName": "Vespid Swarm",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "3426-9582-115b-8dcd",
+                    "childName": "Vespid Swarm",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -273,85 +247,31 @@
         "import": true,
         "targetId": "7aef-68cc-db3f-737d",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Elite", "id": "c57f-8596-cdb9-6133", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"}]
-      },
-      {
-        "name": "XV8 Crisis Suit Team",
-        "id": "45d1-2b95-e485-26ec",
-        "hidden": false,
-        "import": true,
-        "targetId": "8be6-11fe-6cb1-c24e",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Troop", "id": "4d35-79ac-7618-3379", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}],
-        "constraints": [
+        "entryLinks": [
           {
-            "id": "a079-cca6-b6df-f024",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "9f3a-4892-68dc-2701",
-            "shared": true,
-            "type": "max",
-            "value": 2
-          }
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
+            "name": "Force Organization: Troop",
+            "id": "1b71-c4f9-b8b4-2020",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "modifiers": [
               {
-                "childId": "bf44-e7e1-cb0b-0a7b",
-                "childName": "Farsight Enclaves",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "XV8 Crisis Suit Team",
-        "id": "8336-d754-8c31-b966",
-        "hidden": false,
-        "import": true,
-        "targetId": "8be6-11fe-6cb1-c24e",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Free Force Organization", "id": "c61c-e03a-7e53-da26", "hidden": false, "primary": true, "targetId": "d6f4-f5a3-6dc4-1418"}],
-        "constraints": [
-          {
-            "id": "3704-978e-fa0e-1ffe",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "d6f4-f5a3-6dc4-1418",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "50f6-9b42-aa96-a330",
-                "childName": "Hunter Cadre",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "ef12-ef27-1f99-0e60",
+                    "childName": "Stealth Cadre",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -364,32 +284,60 @@
         "import": true,
         "targetId": "8be6-11fe-6cb1-c24e",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Elite", "id": "18d2-e6bf-8ee5-b9a1", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"}]
-      },
-      {
-        "name": "Hammerhead Gunship",
-        "id": "ba18-34d8-a1c9-9fee",
-        "hidden": false,
-        "import": true,
-        "targetId": "58ef-bda0-3671-127f",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Elite", "id": "8041-c866-bf11-4fc3", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"}],
-        "modifiers": [
+        "entryLinks": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
+            "name": "Force Organization: Troop",
+            "id": "0f6d-0785-c9a1-5c9d",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "constraints": [{"id": "d9c8-25e6-747b-726c", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": false, "type": "max", "value": 2}],
+            "modifiers": [
               {
-                "childId": "ed03-328e-cfe6-c058",
-                "childName": "Armoured Interdiction Cadre",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bdb3-e8ea-9d1c-1c21",
+                    "childName": "Farsight Enclaves",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Force Organization: Free",
+            "id": "8a48-36e1-2b8f-69d3",
+            "hidden": false,
+            "import": true,
+            "targetId": "4e6e-a84c-60c4-47e9",
+            "type": "selectionEntry",
+            "constraints": [{"id": "fa3c-a606-4b85-9069", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": false, "type": "max", "value": 1}],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "bf8a-ad0c-96c0-6460",
+                    "childName": "Hunter Cadre",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -402,32 +350,32 @@
         "import": true,
         "targetId": "58ef-bda0-3671-127f",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Heavy", "id": "b83d-563c-e8d0-7b88", "hidden": false, "primary": true, "targetId": "c831-e8d6-bb33-52b3"}]
-      },
-      {
-        "name": "Piranhas",
-        "id": "50cb-e157-3be7-63e0",
-        "hidden": false,
-        "import": true,
-        "targetId": "aca0-36ab-4665-b513",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Troop", "id": "fc67-d035-0219-f195", "hidden": false, "primary": true, "targetId": "9f3a-4892-68dc-2701"}],
-        "modifiers": [
+        "entryLinks": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
+            "name": "Force Organization: Heavy Support",
+            "id": "2eb6-d2cb-28ea-e19e",
+            "hidden": false,
+            "import": true,
+            "targetId": "1e8e-a64f-440c-fe54",
+            "type": "selectionEntry",
+            "modifiers": [
               {
-                "childId": "ed03-328e-cfe6-c058",
-                "childName": "Armoured Interdiction Cadre",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -440,32 +388,32 @@
         "import": true,
         "targetId": "aca0-36ab-4665-b513",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Fast", "id": "7f38-0dc7-42bd-d3b8", "hidden": false, "primary": true, "targetId": "d22f-83a4-1032-2783"}]
-      },
-      {
-        "name": "DX-6 Remora Stealth Drones",
-        "id": "8b60-171c-a18f-570e",
-        "hidden": false,
-        "import": true,
-        "targetId": "2864-0422-8986-acf0",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Fast", "id": "7f4c-bf34-c0b4-8c36", "hidden": false, "primary": true, "targetId": "d22f-83a4-1032-2783"}],
-        "modifiers": [
+        "entryLinks": [
           {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
+            "name": "Force Organization: Troop",
+            "id": "ca11-e0cc-04e8-66e6",
+            "hidden": false,
+            "import": true,
+            "targetId": "cd9e-d590-95bd-2dfd",
+            "type": "selectionEntry",
+            "modifiers": [
               {
-                "childId": "1692-e0b5-f7b4-77e6",
-                "childName": "Stealth Cadre",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "lessThan",
-                "value": 1
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -478,7 +426,36 @@
         "import": true,
         "targetId": "2864-0422-8986-acf0",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Flyer", "id": "26d5-bc0b-be15-dedf", "hidden": false, "primary": true, "targetId": "2285-8753-500e-a8f0"}]
+        "categoryLinks": [{"name": "Flyer", "id": "26d5-bc0b-be15-dedf", "hidden": false, "primary": true, "targetId": "2285-8753-500e-a8f0"}],
+        "entryLinks": [
+          {
+            "name": "Force Organization: Fast Attack",
+            "id": "0b8e-ec42-40ab-c622",
+            "hidden": false,
+            "import": true,
+            "targetId": "cf9a-6021-e001-57e1",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "ef12-ef27-1f99-0e60",
+                    "childName": "Stealth Cadre",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "DS8 Tactical Support Turret",
@@ -487,34 +464,34 @@
         "import": true,
         "targetId": "382f-b422-f95a-ee4e",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Fortification", "id": "da1f-b7c4-6ee2-73c4", "hidden": false, "primary": true, "targetId": "afd1-1404-6ffb-02d8"}]
-      },
-      {
-        "name": "DS8 Tactical Support Turret",
-        "id": "d4dc-9d2c-79d7-4046",
-        "hidden": false,
-        "import": true,
-        "targetId": "382f-b422-f95a-ee4e",
-        "type": "selectionEntry",
-        "categoryLinks": [{"name": "Free Force Organization", "id": "7582-3790-9d8e-4468", "hidden": false, "primary": true, "targetId": "d6f4-f5a3-6dc4-1418"}],
-        "constraints": [{"id": "9da6-187f-3948-9845", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "modifiers": [
+        "entryLinks": [
           {
-            "field": "9da6-187f-3948-9845",
-            "type": "increment",
-            "value": 1,
-            "repeats": [
+            "name": "Force Organization: Free",
+            "id": "883a-05cf-e6de-ac4e",
+            "hidden": false,
+            "import": true,
+            "targetId": "4e6e-a84c-60c4-47e9",
+            "type": "selectionEntry",
+            "constraints": [{"id": "9da6-187f-3948-9845", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": false, "type": "max", "value": 0}],
+            "modifiers": [
               {
-                "childId": "f2fb-7878-df5e-65ea",
-                "childName": "Fire Warrior Team",
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "repeats": 1,
-                "roundUp": false,
-                "scope": "roster",
-                "shared": true,
-                "value": 1
+                "field": "9da6-187f-3948-9845",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "f2fb-7878-df5e-65ea",
+                    "childName": "Fire Warrior Team",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
               }
             ]
           }
@@ -526,6 +503,7 @@
         "name": "Crusade Battle Pack",
         "id": "3bc4-519b-7454-77d1",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "7fd6-c6d7-cdf9-83b2", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "7e00-6453-2d1d-af92", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntries": [
@@ -561,6 +539,23 @@
                         "roundUp": false,
                         "scope": "force",
                         "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "field": "5747-dc96-1dc1-fc87",
+                    "type": "decrement",
+                    "value": 1,
+                    "conditions": [
+                      {
+                        "childId": "87c2-4f2a-4fee-8643",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "atLeast",
                         "value": 1
                       }
                     ]
@@ -698,29 +693,29 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
-                    "type": "and",
+                    "type": "or",
                     "conditions": [
                       {
                         "childId": "8609-c91c-349d-4713",
                         "childName": "Xenos - Leagues of Votann",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "636f-d3ae-a541-be52",
                         "childName": "Xenos - T'au Empire",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -884,7 +879,36 @@
           {"name": "Lords of War", "typeId": "371a-8115-d585-ae74", "value": 0},
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
-        "entryLinks": [{"name": "Warlord", "id": "f66a-8521-b336-1cda", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "41bb-1024-ad43-0e70",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {"name": "Character", "id": "049b-3393-fc0d-fe8d", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
           {"name": "Fire Warrior Bodyguards", "id": "b93a-5eeb-4162-a60d", "hidden": false, "targetId": "c0f7-73c0-5387-9998", "type": "rule"},
@@ -901,47 +925,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -968,13 +992,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "f66a-8521-b336-1cda",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -985,13 +1009,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "f66a-8521-b336-1cda",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1080,8 +1104,35 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "d6e2-6a90-249d-5802", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {"name": "Drones 0-2", "id": "57da-c355-89d3-2e5c", "hidden": false, "import": true, "targetId": "62a0-a772-2d69-a1b5", "type": "selectionEntryGroup"}
+          {"name": "Drones 0-2", "id": "57da-c355-89d3-2e5c", "hidden": false, "import": true, "targetId": "62a0-a772-2d69-a1b5", "type": "selectionEntryGroup"},
+          {
+            "name": "Warlord",
+            "id": "ea93-9f02-638a-023f",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "infoLinks": [
           {"name": "Character", "id": "f168-0f44-8620-3999", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -1098,47 +1149,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1261,13 +1312,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "d6e2-6a90-249d-5802",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1278,13 +1329,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "d6e2-6a90-249d-5802",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1316,9 +1367,9 @@
           {
             "id": "e2a5-dd19-5324-10c5",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -1336,15 +1387,16 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "8d09-a58d-aad9-1240", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
           {"name": "Drones 0-2", "id": "037a-f937-94a3-ab62", "hidden": false, "import": true, "targetId": "62a0-a772-2d69-a1b5", "type": "selectionEntryGroup"},
+          {"name": "Warlord Trait", "id": "6e2d-784e-32e4-073a", "hidden": false, "import": true, "targetId": "9c56-d615-6ac3-3ed8", "type": "selectionEntryGroup"},
+          {"name": "Relic", "id": "a04e-45cb-b88a-ea06", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"},
           {
-            "name": "Warlord Trait",
-            "id": "6e2d-784e-32e4-073a",
+            "name": "Warlord",
+            "id": "2c0c-a8f8-4145-c5a6",
             "hidden": false,
             "import": true,
-            "targetId": "9c56-d615-6ac3-3ed8",
-            "type": "selectionEntryGroup",
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -1352,20 +1404,20 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "8d09-a58d-aad9-1240",
-                    "childName": "Warlord",
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
                     "field": "selections",
+                    "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
-          },
-          {"name": "Relic", "id": "a04e-45cb-b88a-ea06", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"}
+          }
         ],
         "infoLinks": [
           {"name": "Bonding Knife Ritual", "id": "868d-5b04-70d2-9e98", "hidden": false, "targetId": "1087-2ed3-d595-d240", "type": "rule"},
@@ -1382,25 +1434,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1416,14 +1468,14 @@
                 "type": "and",
                 "conditions": [
                   {
-                    "childId": "50f6-9b42-aa96-a330",
+                    "childId": "bf8a-ad0c-96c0-6460",
                     "childName": "Hunter Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ],
@@ -1656,7 +1708,34 @@
             "type": "selectionEntry",
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
           },
-          {"name": "Warlord", "id": "4c03-fec2-5fb8-e5de", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}
+          {
+            "name": "Warlord",
+            "id": "1174-d160-d024-6c4c",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "infoLinks": [
           {"name": "Bonding Knife Ritual", "id": "8b23-1bd8-67c4-de1b", "hidden": false, "targetId": "1087-2ed3-d595-d240", "type": "rule"},
@@ -1677,25 +1756,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1741,13 +1820,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "4c03-fec2-5fb8-e5de",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1758,13 +1837,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "4c03-fec2-5fb8-e5de",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1863,15 +1942,16 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "9987-0d0c-1ee6-6081", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
           {"name": "Drones 0-2", "id": "cdc6-4054-ac21-c53e", "hidden": false, "import": true, "targetId": "62a0-a772-2d69-a1b5", "type": "selectionEntryGroup"},
+          {"name": "Warlord Trait", "id": "a47e-5f33-ab84-1f76", "hidden": false, "import": true, "targetId": "9c56-d615-6ac3-3ed8", "type": "selectionEntryGroup"},
+          {"name": "Relic", "id": "68db-f2d3-4a4f-cede", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"},
           {
-            "name": "Warlord Trait",
-            "id": "a47e-5f33-ab84-1f76",
+            "name": "Warlord",
+            "id": "c300-2852-0b9a-2e58",
             "hidden": false,
             "import": true,
-            "targetId": "9c56-d615-6ac3-3ed8",
-            "type": "selectionEntryGroup",
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -1879,20 +1959,20 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "9987-0d0c-1ee6-6081",
-                    "childName": "Warlord",
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
                     "field": "selections",
+                    "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
-          },
-          {"name": "Relic", "id": "68db-f2d3-4a4f-cede", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"}
+          }
         ],
         "infoLinks": [
           {"name": "Bonding Knife Ritual", "id": "4381-40ce-e9c8-833d", "hidden": false, "targetId": "1087-2ed3-d595-d240", "type": "rule"},
@@ -1913,25 +1993,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1944,14 +2024,14 @@
             "value": 0,
             "conditions": [
               {
-                "childId": "bf44-e7e1-cb0b-0a7b",
+                "childId": "bdb3-e8ea-9d1c-1c21",
                 "childName": "Farsight Enclaves",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -2295,8 +2375,35 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "21c3-72e0-a4fd-18ab", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {"name": "Relic", "id": "bf09-e267-baf6-2bc1", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"}
+          {"name": "Relic", "id": "bf09-e267-baf6-2bc1", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"},
+          {
+            "name": "Warlord",
+            "id": "f06a-869a-57ec-85dd",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "infoLinks": [
           {"name": "Bonding Knife Ritual", "id": "fa6f-251b-9972-6c67", "hidden": false, "targetId": "1087-2ed3-d595-d240", "type": "rule"},
@@ -2314,25 +2421,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2380,13 +2487,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "21c3-72e0-a4fd-18ab",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2397,13 +2504,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "21c3-72e0-a4fd-18ab",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2498,15 +2605,16 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "951d-d9d6-1593-2c5f", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
           {"name": "Drones 0-2", "id": "2770-8843-eeeb-ee26", "hidden": false, "import": true, "targetId": "62a0-a772-2d69-a1b5", "type": "selectionEntryGroup"},
+          {"name": "Warlord Trait", "id": "729c-248d-d124-cb6e", "hidden": false, "import": true, "targetId": "9c56-d615-6ac3-3ed8", "type": "selectionEntryGroup"},
+          {"name": "Relic", "id": "15c3-6e92-bcb2-939d", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"},
           {
-            "name": "Warlord Trait",
-            "id": "729c-248d-d124-cb6e",
+            "name": "Warlord",
+            "id": "a92c-4496-1618-13e9",
             "hidden": false,
             "import": true,
-            "targetId": "9c56-d615-6ac3-3ed8",
-            "type": "selectionEntryGroup",
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -2514,20 +2622,20 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "951d-d9d6-1593-2c5f",
-                    "childName": "Warlord",
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
                     "field": "selections",
+                    "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
-          },
-          {"name": "Relic", "id": "15c3-6e92-bcb2-939d", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"}
+          }
         ],
         "infoLinks": [
           {"name": "Character", "id": "e4f8-9bfc-2838-11eb", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -2546,47 +2654,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2725,9 +2833,9 @@
           {
             "id": "19b5-ff72-9e19-8da3",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -2766,25 +2874,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2797,14 +2905,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "50f6-9b42-aa96-a330",
+                "childId": "bf8a-ad0c-96c0-6460",
                 "childName": "Hunter Cadre",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -3236,14 +3344,15 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "0fe2-8679-e61b-1f1e", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord Trait", "id": "c9b0-de9c-dea0-9430", "hidden": false, "import": true, "targetId": "9c56-d615-6ac3-3ed8", "type": "selectionEntryGroup"},
+          {"name": "Relic", "id": "f132-ea6d-5ec5-bdc4", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"},
           {
-            "name": "Warlord Trait",
-            "id": "c9b0-de9c-dea0-9430",
+            "name": "Warlord",
+            "id": "7c21-e6d0-ff07-fbf0",
             "hidden": false,
             "import": true,
-            "targetId": "9c56-d615-6ac3-3ed8",
-            "type": "selectionEntryGroup",
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -3251,20 +3360,20 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "0fe2-8679-e61b-1f1e",
-                    "childName": "Warlord",
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
                     "field": "selections",
+                    "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
-          },
-          {"name": "Relic", "id": "f132-ea6d-5ec5-bdc4", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"}
+          }
         ],
         "infoLinks": [
           {"name": "Character", "id": "4d4e-e0b9-882c-2521", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -3284,14 +3393,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3309,47 +3418,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3623,8 +3732,35 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "58c0-fc46-e6bc-b40d", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {"name": "Seeker Missiles 0-2", "id": "e57a-a8e5-2053-70be", "hidden": false, "import": true, "targetId": "667c-13d8-8b9c-f31b", "type": "selectionEntry"}
+          {"name": "Seeker Missiles 0-2", "id": "e57a-a8e5-2053-70be", "hidden": false, "import": true, "targetId": "667c-13d8-8b9c-f31b", "type": "selectionEntry"},
+          {
+            "name": "Warlord",
+            "id": "65c9-0642-ead9-037a",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "infoLinks": [
           {"name": "Character", "id": "eea5-9d5d-57ae-7c6d", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -3647,36 +3783,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3723,13 +3859,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "58c0-fc46-e6bc-b40d",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3740,13 +3876,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "58c0-fc46-e6bc-b40d",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4025,7 +4161,34 @@
               {"id": "5f85-d271-b828-2f53-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 2}
             ]
           },
-          {"name": "Warlord", "id": "bd11-0ee4-ef7d-e0fc", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}
+          {
+            "name": "Warlord",
+            "id": "6607-2a9e-3bc3-0673",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
         ],
         "infoLinks": [{"name": "Hazard Strike", "id": "111d-4602-4b25-6331", "hidden": false, "targetId": "4423-ec73-e2fb-597d", "type": "rule"}],
         "modifiers": [
@@ -4038,25 +4201,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -4103,13 +4266,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "bd11-0ee4-ef7d-e0fc",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4120,13 +4283,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "bd11-0ee4-ef7d-e0fc",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4212,7 +4375,36 @@
           {"name": "Lords of War", "typeId": "371a-8115-d585-ae74", "value": 0},
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
-        "entryLinks": [{"name": "Warlord", "id": "eb03-a415-0f58-dce9", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "d270-9fb8-e155-dff6",
+            "hidden": false,
+            "import": true,
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
+                    "field": "selections",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {"name": "Bonding Knife Ritual", "id": "1c79-6b28-b2a1-9d87", "hidden": false, "targetId": "1087-2ed3-d595-d240", "type": "rule"},
           {"name": "Character", "id": "d3e2-8938-bc49-ad3d", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -4233,25 +4425,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -4298,13 +4490,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "eb03-a415-0f58-dce9",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4315,13 +4507,13 @@
                 "value": 0,
                 "conditions": [
                   {
-                    "childId": "eb03-a415-0f58-dce9",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4418,15 +4610,16 @@
           {"name": "Fortifications", "typeId": "141a-54cb-187f-3966", "value": 0}
         ],
         "entryLinks": [
-          {"name": "Warlord", "id": "2daa-672b-438a-d89b", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
           {"name": "Drones 0-2", "id": "072e-055a-367f-4226", "hidden": false, "import": true, "targetId": "62a0-a772-2d69-a1b5", "type": "selectionEntryGroup"},
+          {"name": "Warlord Trait", "id": "c324-aad0-086b-e12b", "hidden": false, "import": true, "targetId": "9c56-d615-6ac3-3ed8", "type": "selectionEntryGroup"},
+          {"name": "Relic", "id": "3d79-4585-1be1-47a3", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"},
           {
-            "name": "Warlord Trait",
-            "id": "c324-aad0-086b-e12b",
+            "name": "Warlord",
+            "id": "293f-9ce9-2dd4-fae5",
             "hidden": false,
             "import": true,
-            "targetId": "9c56-d615-6ac3-3ed8",
-            "type": "selectionEntryGroup",
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -4434,20 +4627,20 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "2daa-672b-438a-d89b",
-                    "childName": "Warlord",
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
                     "field": "selections",
+                    "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
-          },
-          {"name": "Relic", "id": "3d79-4585-1be1-47a3", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"}
+          }
         ],
         "infoLinks": [
           {"name": "Bonding Knife Ritual", "id": "db98-0f06-3a44-9638", "hidden": false, "targetId": "1087-2ed3-d595-d240", "type": "rule"},
@@ -4469,25 +4662,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -4651,14 +4844,15 @@
             ],
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 0}]
           },
-          {"name": "Warlord", "id": "5db6-143f-d624-07f3", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord Trait", "id": "0a50-31c4-666a-8def", "hidden": false, "import": true, "targetId": "9c56-d615-6ac3-3ed8", "type": "selectionEntryGroup"},
+          {"name": "Relic", "id": "e895-e71d-6778-4cbd", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"},
           {
-            "name": "Warlord Trait",
-            "id": "0a50-31c4-666a-8def",
+            "name": "Warlord",
+            "id": "1f59-ed7a-92f1-5a69",
             "hidden": false,
             "import": true,
-            "targetId": "9c56-d615-6ac3-3ed8",
-            "type": "selectionEntryGroup",
+            "targetId": "6ff8-6905-de29-b270",
+            "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -4666,20 +4860,20 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "5db6-143f-d624-07f3",
-                    "childName": "Warlord",
+                    "childId": "8b09-96fc-bb5e-246d",
+                    "childName": "Armoured Interdiction Cadre",
                     "field": "selections",
+                    "includeChildForces": false,
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
-          },
-          {"name": "Relic", "id": "e895-e71d-6778-4cbd", "hidden": false, "import": true, "targetId": "7b57-c5ab-e3a8-9567", "type": "selectionEntry"}
+          }
         ],
         "infoLinks": [
           {"name": "Character", "id": "aec4-1c20-20e5-bedf", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -4700,12 +4894,12 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
@@ -4725,14 +4919,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -4854,9 +5048,9 @@
           {
             "id": "098d-ae55-2611-c9b6",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -4888,14 +5082,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "50f6-9b42-aa96-a330",
+                    "childId": "bf8a-ad0c-96c0-6460",
                     "childName": "Hunter Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -4916,25 +5110,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -4947,14 +5141,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "50f6-9b42-aa96-a330",
+                "childId": "bf8a-ad0c-96c0-6460",
                 "childName": "Hunter Cadre",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -5458,14 +5652,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -5489,14 +5683,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -5514,14 +5708,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -5534,14 +5728,14 @@
             "value": 3,
             "conditions": [
               {
-                "childId": "584f-8325-2477-e820",
+                "childId": "e58c-a1b6-3a61-17b2",
                 "childName": "Kroot Hunting Pack",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -5742,36 +5936,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -5784,14 +5978,14 @@
             "value": 3,
             "conditions": [
               {
-                "childId": "1692-e0b5-f7b4-77e6",
+                "childId": "ef12-ef27-1f99-0e60",
                 "childName": "Stealth Cadre",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -5976,25 +6170,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6083,14 +6277,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6113,14 +6307,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6240,14 +6434,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6272,14 +6466,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6372,25 +6566,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6547,25 +6741,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
+                    "includeChildForces": false,
                     "includeChildSelections": true,
-                    "scope": "roster",
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6700,25 +6894,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -6842,25 +7036,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -7151,47 +7345,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -7418,25 +7612,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
+                    "includeChildForces": false,
                     "includeChildSelections": true,
-                    "scope": "roster",
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -7784,25 +7978,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -7899,36 +8093,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8212,25 +8406,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8279,14 +8473,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8366,14 +8560,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8400,47 +8594,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
-                    "childName": "Farsight Enclaves",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "584f-8325-2477-e820",
-                    "childName": "Kroot Hunting Pack",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "1692-e0b5-f7b4-77e6",
-                    "childName": "Stealth Cadre",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8595,36 +8756,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8903,47 +9064,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -9087,47 +9248,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -9247,36 +9408,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -9493,9 +9654,9 @@
           {
             "id": "f1a4-2a56-fda9-954d",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -9520,25 +9681,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -9551,13 +9712,13 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "ed03-328e-cfe6-c058",
+                "childId": "8b09-96fc-bb5e-246d",
                 "childName": "Armoured Interdiction Cadre",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -9782,14 +9943,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -9816,14 +9977,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -9909,47 +10070,47 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
+                    "childId": "bdb3-e8ea-9d1c-1c21",
                     "childName": "Farsight Enclaves",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -10165,25 +10326,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -10506,25 +10667,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -10713,7 +10874,101 @@
           {"id": "2ef2-313a-f8db-5294-min", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "min", "value": 1},
           {"id": "2ef2-313a-f8db-5294-max", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}
         ],
-        "entryLinks": [{"name": "Rites of War", "id": "6aca-d4e2-eaaf-38af", "hidden": false, "import": true, "targetId": "6b76-b421-818a-2140", "type": "selectionEntryGroup"}]
+        "selectionEntryGroups": [
+          {
+            "name": "Rites of War",
+            "id": "6b76-b421-818a-2140",
+            "hidden": false,
+            "constraints": [
+              {
+                "id": "b77d-355e-ab17-54e1",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "selectionEntries": [
+              {
+                "name": "Kroot Hunting Pack",
+                "id": "584f-8325-2477-e820",
+                "hidden": false,
+                "import": true,
+                "page": "30",
+                "publicationId": "71ab-fb3d-5b54-7102",
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "e58c-a1b6-3a61-17b2"}]
+              },
+              {
+                "name": "Vespid Swarm",
+                "id": "a7f7-b1da-576b-5498",
+                "hidden": false,
+                "import": true,
+                "page": "36",
+                "publicationId": "71ab-fb3d-5b54-7102",
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "3426-9582-115b-8dcd"}]
+              },
+              {
+                "name": "Farsight Enclaves",
+                "id": "bf44-e7e1-cb0b-0a7b",
+                "hidden": false,
+                "import": true,
+                "page": "38",
+                "publicationId": "71ab-fb3d-5b54-7102",
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "bdb3-e8ea-9d1c-1c21"}]
+              },
+              {
+                "name": "Stealth Cadre",
+                "id": "1692-e0b5-f7b4-77e6",
+                "hidden": false,
+                "import": true,
+                "page": "28",
+                "publicationId": "71ab-fb3d-5b54-7102",
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "ef12-ef27-1f99-0e60"}]
+              },
+              {
+                "name": "Hunter Cadre",
+                "id": "50f6-9b42-aa96-a330",
+                "hidden": false,
+                "import": true,
+                "page": "27",
+                "publicationId": "71ab-fb3d-5b54-7102",
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "bf8a-ad0c-96c0-6460"}]
+              },
+              {
+                "name": "Armoured Interdiction Cadre",
+                "id": "ed03-328e-cfe6-c058",
+                "hidden": false,
+                "import": true,
+                "page": "29",
+                "publicationId": "71ab-fb3d-5b54-7102",
+                "type": "upgrade",
+                "infoGroups": [
+                  {
+                    "name": "Restrictions",
+                    "id": "0a16-66e8-929a-4aa5",
+                    "hidden": false,
+                    "rules": [{"name": "New Rule", "id": "fe5e-3ecb-c7e2-8f84", "description": "Include at least 2 Hammerheads", "hidden": false}]
+                  },
+                  {
+                    "name": "Benefits",
+                    "id": "f38e-4f19-9761-4399",
+                    "hidden": false,
+                    "rules": [{"name": "New Rule", "id": "6b9a-d85d-c4b0-b097", "description": "Hammerheads can be Elites instead of Heavies", "hidden": false}]
+                  }
+                ],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "8b09-96fc-bb5e-246d"}]
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Kroot Skin Cutters",
@@ -10749,14 +11004,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "584f-8325-2477-e820",
+                "childId": "e58c-a1b6-3a61-17b2",
                 "childName": "Kroot Hunting Pack",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -10853,14 +11108,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "584f-8325-2477-e820",
+                "childId": "e58c-a1b6-3a61-17b2",
                 "childName": "Kroot Hunting Pack",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11049,14 +11304,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "584f-8325-2477-e820",
+                "childId": "e58c-a1b6-3a61-17b2",
                 "childName": "Kroot Hunting Pack",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11148,14 +11403,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "584f-8325-2477-e820",
+                "childId": "e58c-a1b6-3a61-17b2",
                 "childName": "Kroot Hunting Pack",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11240,14 +11495,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "a7f7-b1da-576b-5498",
+                "childId": "3426-9582-115b-8dcd",
                 "childName": "Vespid Swarm",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11397,14 +11652,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "a7f7-b1da-576b-5498",
+                "childId": "3426-9582-115b-8dcd",
                 "childName": "Vespid Swarm",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11560,14 +11815,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "bf44-e7e1-cb0b-0a7b",
+                "childId": "bdb3-e8ea-9d1c-1c21",
                 "childName": "Farsight Enclaves",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11753,25 +12008,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -11989,47 +12244,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
-                    "childName": "Farsight Enclaves",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -12105,47 +12349,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "bf44-e7e1-cb0b-0a7b",
-                    "childName": "Farsight Enclaves",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  },
-                  {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -15511,15 +15744,16 @@
           {"name": "Fire Warrior", "id": "3d20-7a5e-7d3f-c393", "hidden": false, "primary": false, "targetId": "81ec-5546-0f75-b1c9"},
           {"name": "[Sept]", "id": "e90d-4f9f-694d-b696", "hidden": false, "primary": false, "targetId": "31a7-cd6c-9454-a715"},
           {"name": "Stealth Suit Team", "id": "3e64-8905-999c-2812", "hidden": false, "primary": false, "targetId": "9781-bba5-5d93-a35d"},
-          {"name": "M41", "id": "af11-99ba-7729-8659", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"}
+          {"name": "M41", "id": "af11-99ba-7729-8659", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"},
+          {"name": "Elite", "id": "948e-856a-4f8f-c2d0", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"}
         ],
         "constraints": [
           {
             "id": "42f2-c1e4-9b75-ebce",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -15556,25 +15790,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -15587,14 +15821,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "1692-e0b5-f7b4-77e6",
+                "childId": "ef12-ef27-1f99-0e60",
                 "childName": "Stealth Cadre",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -15799,7 +16033,8 @@
           {"name": "Auxillary", "id": "b98d-cca8-354b-874c", "hidden": false, "primary": false, "targetId": "1ab3-5eba-c0e4-707d"},
           {"name": "Vespid", "id": "fd00-49a9-585f-886f", "hidden": false, "primary": false, "targetId": "20ca-a7be-6d43-0638"},
           {"name": "Vespid Stingwings", "id": "2a87-2648-0acd-1079", "hidden": false, "primary": false, "targetId": "c2d7-eaf7-99cd-5658"},
-          {"name": "Infantry", "id": "3b56-fa05-d244-27ce", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
+          {"name": "Infantry", "id": "3b56-fa05-d244-27ce", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"},
+          {"name": "Fast", "id": "1674-9dde-9690-a10c", "hidden": false, "primary": true, "targetId": "d22f-83a4-1032-2783"}
         ],
         "constraints": [
           {
@@ -15828,14 +16063,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -15857,14 +16092,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -15877,13 +16112,13 @@
             "value": 3,
             "conditions": [
               {
-                "childId": "a7f7-b1da-576b-5498",
+                "childId": "3426-9582-115b-8dcd",
                 "childName": "Vespid Swarm",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -16037,15 +16272,16 @@
           {"name": "Fire Warrior", "id": "b957-c9c0-a726-833d", "hidden": false, "primary": false, "targetId": "81ec-5546-0f75-b1c9"},
           {"name": "[Sept]", "id": "b317-2f5a-7068-e996", "hidden": false, "primary": false, "targetId": "31a7-cd6c-9454-a715"},
           {"name": "Crisis Suit Team", "id": "ab23-fa69-3ee6-c786", "hidden": false, "primary": false, "targetId": "71d6-5d79-0513-dab9"},
-          {"name": "M41", "id": "dada-2f4c-e632-7bb0", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"}
+          {"name": "M41", "id": "dada-2f4c-e632-7bb0", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"},
+          {"name": "Elite", "id": "b056-7f09-c5cb-85bf", "hidden": false, "primary": true, "targetId": "f907-c80d-2520-e7f7"}
         ],
         "constraints": [
           {
             "id": "c5e3-d362-2736-80f9",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -16079,25 +16315,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -16110,14 +16346,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "bf44-e7e1-cb0b-0a7b",
+                "childId": "bdb3-e8ea-9d1c-1c21",
                 "childName": "Farsight Enclaves",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -16128,14 +16364,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "50f6-9b42-aa96-a330",
+                "childId": "bf8a-ad0c-96c0-6460",
                 "childName": "Hunter Cadre",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -16569,15 +16805,16 @@
           {"name": "Fire Warrior", "id": "745d-d339-1630-5889", "hidden": false, "primary": false, "targetId": "81ec-5546-0f75-b1c9"},
           {"name": "[Sept]", "id": "9565-da8b-07fc-537f", "hidden": false, "primary": false, "targetId": "31a7-cd6c-9454-a715"},
           {"name": "Vehicle", "id": "fcfb-9c39-b2cc-c402", "hidden": false, "primary": false, "targetId": "0177-02e2-2373-23eb"},
-          {"name": "Hammerhead Gunship", "id": "ac92-4fa7-e55e-c7d4", "hidden": false, "primary": false, "targetId": "560d-019e-e417-2df4"}
+          {"name": "Hammerhead Gunship", "id": "ac92-4fa7-e55e-c7d4", "hidden": false, "primary": false, "targetId": "560d-019e-e417-2df4"},
+          {"name": "Heavy", "id": "10a7-ad0e-f83b-5b88", "hidden": false, "primary": true, "targetId": "c831-e8d6-bb33-52b3"}
         ],
         "constraints": [
           {
             "id": "a2bf-bdc2-1ecf-ebe0",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -16590,7 +16827,7 @@
             "id": "87c2-4f2a-4fee-8643",
             "hidden": false,
             "import": true,
-            "targetId": "da73-92e8-6d36-176a",
+            "targetId": "6ff8-6905-de29-b270",
             "type": "selectionEntry",
             "modifiers": [
               {
@@ -16599,47 +16836,21 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "ed03-328e-cfe6-c058",
+                    "childId": "8b09-96fc-bb5e-246d",
                     "childName": "Armoured Interdiction Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
           },
-          {
-            "name": "Warlord Trait",
-            "id": "a6e1-4549-549d-c7c6",
-            "hidden": false,
-            "import": true,
-            "targetId": "9c56-d615-6ac3-3ed8",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "87c2-4f2a-4fee-8643",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
+          {"name": "Warlord Trait", "id": "a6e1-4549-549d-c7c6", "hidden": false, "import": true, "targetId": "9c56-d615-6ac3-3ed8", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {
@@ -16655,13 +16866,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "87c2-4f2a-4fee-8643",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -16685,36 +16896,36 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "1692-e0b5-f7b4-77e6",
+                    "childId": "ef12-ef27-1f99-0e60",
                     "childName": "Stealth Cadre",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -16727,14 +16938,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "ed03-328e-cfe6-c058",
+                "childId": "8b09-96fc-bb5e-246d",
                 "childName": "Armoured Interdiction Cadre",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -16805,13 +17016,13 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "87c2-4f2a-4fee-8643",
+                        "childId": "544d-0eb3-a4ab-4540",
                         "childName": "Warlord",
                         "field": "selections",
-                        "includeChildSelections": true,
+                        "includeChildSelections": false,
                         "scope": "unit",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ],
@@ -17000,7 +17211,8 @@
           {"name": "[Sept]", "id": "56d3-394a-5f49-4382", "hidden": false, "primary": false, "targetId": "31a7-cd6c-9454-a715"},
           {"name": "Fire Warrior", "id": "3d44-d2f9-72bf-51a1", "hidden": false, "primary": false, "targetId": "81ec-5546-0f75-b1c9"},
           {"name": "Piranha", "id": "bdb3-6590-06e8-91c9", "hidden": false, "primary": false, "targetId": "1a17-839f-40cb-3a2f"},
-          {"name": "Cavalry", "id": "354e-d3b6-35b4-ae27", "hidden": false, "primary": false, "targetId": "ba7d-58f2-ee40-fc55"}
+          {"name": "Cavalry", "id": "354e-d3b6-35b4-ae27", "hidden": false, "primary": false, "targetId": "ba7d-58f2-ee40-fc55"},
+          {"name": "Fast", "id": "da52-80db-25ac-94c9", "hidden": false, "primary": true, "targetId": "d22f-83a4-1032-2783"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
         "entryLinks": [
@@ -17091,25 +17303,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -17222,7 +17434,8 @@
           {"name": "Faction: T'au Empire", "id": "f785-7197-b76e-2a5f", "hidden": false, "primary": false, "targetId": "a74c-8574-d6ef-3214"},
           {"name": "Remora Stealth Drone", "id": "c789-918e-3504-cef2", "hidden": false, "primary": false, "targetId": "1936-d7af-2e97-77e6"},
           {"name": "M41", "id": "70c6-dc55-4921-ab0e", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"},
-          {"name": "Drones", "id": "0024-73a0-7ccf-6556", "hidden": false, "primary": false, "targetId": "aac4-eef5-6483-3df4"}
+          {"name": "Drones", "id": "0024-73a0-7ccf-6556", "hidden": false, "primary": false, "targetId": "aac4-eef5-6483-3df4"},
+          {"name": "Flyer", "id": "1ec3-1d91-9623-c80f", "hidden": false, "primary": true, "targetId": "2285-8753-500e-a8f0"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": -10}],
         "infoLinks": [
@@ -17243,25 +17456,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -17354,7 +17567,8 @@
           {"name": "[Sept]", "id": "8dbb-d9ad-0171-8ca9", "hidden": false, "primary": false, "targetId": "31a7-cd6c-9454-a715"},
           {"name": "DS8 Tactical Support Turret", "id": "94a6-1ce0-5b0b-f1e9", "hidden": false, "primary": false, "targetId": "5002-b724-853c-851c"},
           {"name": "M41", "id": "af3f-41a3-af67-f643", "hidden": false, "primary": false, "targetId": "4218-e2bd-057a-fe69"},
-          {"name": "Drones", "id": "dedc-9c6f-4f08-fc60", "hidden": false, "primary": false, "targetId": "aac4-eef5-6483-3df4"}
+          {"name": "Drones", "id": "dedc-9c6f-4f08-fc60", "hidden": false, "primary": false, "targetId": "aac4-eef5-6483-3df4"},
+          {"name": "Fortification", "id": "6877-98fa-6d1d-50fd", "hidden": false, "primary": true, "targetId": "afd1-1404-6ffb-02d8"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 25}],
         "infoLinks": [
@@ -17371,25 +17585,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "584f-8325-2477-e820",
+                    "childId": "e58c-a1b6-3a61-17b2",
                     "childName": "Kroot Hunting Pack",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "a7f7-b1da-576b-5498",
+                    "childId": "3426-9582-115b-8dcd",
                     "childName": "Vespid Swarm",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -17543,6 +17757,39 @@
           }
         ],
         "rules": [{"name": "Grenade Launcher", "id": "4def-4d56-768d-8765", "hidden": false}]
+      },
+      {
+        "name": "Warlord",
+        "id": "6ff8-6905-de29-b270",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "constraints": [{"id": "142f-21d2-4858-4ffe", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditions": [
+                  {
+                    "childId": "24ec-3d2c-456d-fe9a",
+                    "childName": "Allied Detatchment",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"}
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -17565,7 +17812,37 @@
         "collapsible": true,
         "defaultSelectionEntryId": "none",
         "hidden": false,
-        "constraints": [{"id": "0ffe-b8a1-4e1e-0c79", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "constraints": [
+          {
+            "id": "0ffe-b8a1-4e1e-0c79",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "unit",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ],
         "selectionEntries": [
           {
             "name": "Water Caste Connections",
@@ -17729,8 +18006,8 @@
                         "value": 1
                       },
                       {
-                        "childId": "584f-8325-2477-e820",
-                        "childName": "Hunter Cadre",
+                        "childId": "e58c-a1b6-3a61-17b2",
+                        "childName": "Kroot Hunting Pack",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": true,
@@ -17772,11 +18049,11 @@
                         "value": 1
                       },
                       {
-                        "childId": "a7f7-b1da-576b-5498",
+                        "childId": "3426-9582-115b-8dcd",
                         "childName": "Vespid Swarm",
                         "field": "selections",
                         "includeChildForces": false,
-                        "includeChildSelections": true,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
@@ -17815,7 +18092,7 @@
                         "value": 1
                       },
                       {
-                        "childId": "a7f7-b1da-576b-5498",
+                        "childId": "3426-9582-115b-8dcd",
                         "childName": "Vespid Swarm",
                         "field": "selections",
                         "includeChildForces": false,
@@ -17858,8 +18135,8 @@
                         "value": 1
                       },
                       {
-                        "childId": "584f-8325-2477-e820",
-                        "childName": "Hunter Cadre",
+                        "childId": "e58c-a1b6-3a61-17b2",
+                        "childName": "Kroot Hunting Pack",
                         "field": "selections",
                         "includeChildForces": false,
                         "includeChildSelections": true,
@@ -17928,11 +18205,11 @@
                         "value": 1
                       },
                       {
-                        "childId": "584f-8325-2477-e820",
-                        "childName": "Hunter Cadre",
+                        "childId": "e58c-a1b6-3a61-17b2",
+                        "childName": "Kroot Hunting Pack",
                         "field": "selections",
                         "includeChildForces": false,
-                        "includeChildSelections": true,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
@@ -17971,11 +18248,11 @@
                         "value": 1
                       },
                       {
-                        "childId": "a7f7-b1da-576b-5498",
+                        "childId": "3426-9582-115b-8dcd",
                         "childName": "Vespid Swarm",
                         "field": "selections",
                         "includeChildForces": false,
-                        "includeChildSelections": true,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
                         "type": "notInstanceOf",
@@ -17984,79 +18261,6 @@
                     ]
                   }
                 ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Rites of War",
-        "id": "6b76-b421-818a-2140",
-        "hidden": false,
-        "constraints": [
-          {
-            "id": "b77d-355e-ab17-54e1",
-            "automatic": true,
-            "field": "selections",
-            "includeChildSelections": false,
-            "scope": "parent",
-            "shared": true,
-            "type": "max",
-            "value": 1
-          }
-        ],
-        "selectionEntries": [
-          {
-            "name": "Kroot Hunting Pack",
-            "id": "584f-8325-2477-e820",
-            "hidden": false,
-            "import": true,
-            "page": "30",
-            "publicationId": "71ab-fb3d-5b54-7102",
-            "type": "upgrade",
-            "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "e58c-a1b6-3a61-17b2"}]
-          },
-          {
-            "name": "Vespid Swarm",
-            "id": "a7f7-b1da-576b-5498",
-            "hidden": false,
-            "import": true,
-            "page": "36",
-            "publicationId": "71ab-fb3d-5b54-7102",
-            "type": "upgrade",
-            "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "3426-9582-115b-8dcd"}]
-          },
-          {
-            "name": "Farsight Enclaves",
-            "id": "bf44-e7e1-cb0b-0a7b",
-            "hidden": false,
-            "import": true,
-            "page": "38",
-            "publicationId": "71ab-fb3d-5b54-7102",
-            "type": "upgrade"
-          },
-          {"name": "Stealth Cadre", "id": "1692-e0b5-f7b4-77e6", "hidden": false, "import": true, "page": "28", "publicationId": "71ab-fb3d-5b54-7102", "type": "upgrade"},
-          {"name": "Hunter Cadre", "id": "50f6-9b42-aa96-a330", "hidden": false, "import": true, "page": "27", "publicationId": "71ab-fb3d-5b54-7102", "type": "upgrade"},
-          {
-            "name": "Armoured Interdiction Cadre",
-            "id": "ed03-328e-cfe6-c058",
-            "hidden": false,
-            "import": true,
-            "page": "29",
-            "publicationId": "71ab-fb3d-5b54-7102",
-            "type": "upgrade",
-            "infoGroups": [
-              {
-                "name": "Restrictions",
-                "id": "0a16-66e8-929a-4aa5",
-                "hidden": false,
-                "rules": [{"id": "fe5e-3ecb-c7e2-8f84", "description": "Include at least 2 Hammerheads", "hidden": false}]
-              },
-              {
-                "name": "Benefits",
-                "id": "f38e-4f19-9761-4399",
-                "hidden": false,
-                "rules": [{"id": "6b9a-d85d-c4b0-b097", "description": "Hammerheads can be Elites instead of Heavies", "hidden": false}]
               }
             ]
           }

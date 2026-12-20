@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 23,
     "library": true,
-    "revision": 3,
+    "revision": 4,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Chaos - shared rules", "id": "6c3b-7ad9-b57d-2f36", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
@@ -2685,8 +2685,8 @@
             "targetId": "e2f7-98b6-bc4a-2e42",
             "type": "selectionEntry",
             "constraints": [
-              {"id": "75ce-d697-f9a7-504c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 4},
-              {"id": "9dda-e633-8b7e-049f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 9}
+              {"id": "75ce-d697-f9a7-504c", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "min", "value": 4},
+              {"id": "9dda-e633-8b7e-049f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "max", "value": 9}
             ],
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 16}],
             "entryLinks": [
@@ -2709,6 +2709,7 @@
                 "name": "Sonic Blaster",
                 "id": "9b9a-0c02-69e3-2cd7",
                 "collapsible": true,
+                "defaultSelectionEntryId": "666b-4bb9-390c-a435",
                 "hidden": false,
                 "constraints": [
                   {
@@ -2778,8 +2779,8 @@
             "type": "selectionEntry",
             "categoryLinks": [{"name": "Champion", "id": "13ca-9cff-a9dc-e235", "hidden": false, "primary": false, "targetId": "ece9-bfb6-951e-4910"}],
             "constraints": [
-              {"id": "6367-0b27-02ae-fd44-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-              {"id": "6367-0b27-02ae-fd44-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+              {"id": "6367-0b27-02ae-fd44-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "min", "value": 1},
+              {"id": "6367-0b27-02ae-fd44-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": false, "type": "max", "value": 1}
             ],
             "entryLinks": [
               {
@@ -2797,10 +2798,10 @@
               {
                 "type": "and",
                 "modifiers": [
-                  {"affects": "profiles.Unit", "field": "bc55-c58d-b53a-233c", "scope": "model", "type": "increment", "value": 1},
-                  {"field": "name", "scope": "model", "type": "set", "value": "Aspiring Champion"},
-                  {"affects": "profiles.Unit", "field": "name", "scope": "model", "type": "set", "value": "Aspiring Champion"},
-                  {"affects": "profiles.Unit", "field": "a07e-368b-351c-bc54", "scope": "model", "type": "increment", "value": 1}
+                  {"affects": "profiles.Unit", "field": "bc55-c58d-b53a-233c", "scope": "model-self", "type": "increment", "value": 1},
+                  {"field": "name", "scope": "model-self", "type": "set", "value": "Aspiring Champion"},
+                  {"affects": "profiles.Unit", "field": "name", "scope": "model-self", "type": "set", "value": "Aspiring Champion"},
+                  {"affects": "profiles.Unit", "field": "a07e-368b-351c-bc54", "scope": "model-self", "type": "increment", "value": 1}
                 ]
               }
             ],
@@ -2808,7 +2809,7 @@
               {
                 "name": "Bolt Pistol",
                 "id": "7a98-18d0-2369-ae4e",
-                "defaultSelectionEntryId": "c4c4-2d3f-7bce-76fc",
+                "defaultSelectionEntryId": "6773-cea2-3dca-92ec",
                 "hidden": false,
                 "constraints": [
                   {
@@ -2857,7 +2858,7 @@
               {
                 "name": "Chainsword",
                 "id": "0827-75cb-6f82-c554",
-                "defaultSelectionEntryId": "63c9-4530-cf8e-3ebf",
+                "defaultSelectionEntryId": "deb6-950a-69ca-593e",
                 "hidden": false,
                 "constraints": [
                   {

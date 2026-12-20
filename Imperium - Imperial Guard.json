@@ -15,7 +15,7 @@
         "name": "Command Section",
         "id": "14bf-1e5a-9fba-2020",
         "hidden": false,
-        "constraints": [{"id": "aa82-2b57-a929-b348", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "aa82-2b57-a929-b348", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "aa82-2b57-a929-b348",
@@ -23,20 +23,45 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "d27e-0418-3e83-7600",
+                "childId": "68af-f8fc-7892-0da3",
                 "childName": "Tempestus Drop Force",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
           }
         ]
       },
-      {"name": "Company Command Squad", "id": "f4e4-0b15-6307-fb20", "hidden": false},
+      {
+        "name": "Company Command Squad",
+        "id": "f4e4-0b15-6307-fb20",
+        "hidden": false,
+        "constraints": [{"id": "ac3c-c0be-a8d7-9a0c", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "ac3c-c0be-a8d7-9a0c",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "6fa9-025c-ba35-dadd",
+                "childName": "Artillery Company",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {"name": "[Regiment]", "id": "60cd-2858-1bf3-8543", "hidden": false},
       {"name": "Platoon Command Squad", "id": "c60c-b9ec-23f4-a4cc", "hidden": false},
       {"name": "Scion Command Squad", "id": "e784-fcd4-d7d4-6c75", "hidden": false},
@@ -160,13 +185,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a764-5cc4-813d-f86e",
+                "childId": "6fa9-025c-ba35-dadd",
                 "childName": "Artillery Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -177,13 +203,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a764-5cc4-813d-f86e",
+                "childId": "6fa9-025c-ba35-dadd",
                 "childName": "Artillery Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -207,14 +234,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a764-5cc4-813d-f86e",
+                "childId": "6fa9-025c-ba35-dadd",
                 "childName": "Artillery Company",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -260,7 +287,7 @@
         "name": "Air Section",
         "id": "b218-286d-ab1f-892a",
         "hidden": false,
-        "constraints": [{"id": "a070-bd2e-192d-13b8", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "a070-bd2e-192d-13b8", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "a070-bd2e-192d-13b8",
@@ -268,14 +295,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "6b80-004d-2370-9a5c",
+                "childId": "a3c8-e377-ce21-46ef",
                 "childName": "Airborne Company",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -287,7 +314,31 @@
       {"name": "Marauder Bomber", "id": "0ef8-0073-d528-66fd", "hidden": false},
       {"name": "Marauder Destroyer", "id": "d2c6-702a-d580-fa6d", "hidden": false},
       {"name": "Salamander Scout Tank", "id": "a533-2188-eaf3-b3a2", "hidden": false},
-      {"name": "Hippogriff AFV", "id": "7cac-9bf1-f627-ce23", "hidden": false},
+      {
+        "name": "Hippogriff AFV",
+        "id": "7cac-9bf1-f627-ce23",
+        "hidden": false,
+        "constraints": [{"id": "554d-19a3-8dd1-56ef", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "554d-19a3-8dd1-56ef",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "ecc5-1bbe-267d-88b0",
+                "childName": "Mechanized Company",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {"name": "Griffon Mortar Carrier", "id": "ef0f-21a0-ae30-90c2", "hidden": false},
       {"name": "Tauros", "id": "04c4-2f79-835c-f072", "hidden": false},
       {"name": "Krieg Death Riders", "id": "07a2-9c7c-e554-f2af", "hidden": false},
@@ -316,13 +367,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a764-5cc4-813d-f86e",
+                "childId": "6fa9-025c-ba35-dadd",
                 "childName": "Artillery Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -345,13 +397,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a764-5cc4-813d-f86e",
+                "childId": "6fa9-025c-ba35-dadd",
                 "childName": "Artillery Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -362,13 +415,13 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "a764-5cc4-813d-f86e",
+                "childId": "6fa9-025c-ba35-dadd",
                 "childName": "Artillery Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -396,9 +449,9 @@
           {
             "id": "fd24-38af-168f-babb",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -411,13 +464,13 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "c0c0-3e98-b651-9201",
+                "childId": "4557-559f-8aa4-e8dc",
                 "childName": "Armoured Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -437,7 +490,7 @@
         "name": "Storm Trooper Section",
         "id": "7717-9f22-090e-7fbc",
         "hidden": false,
-        "constraints": [{"id": "8c57-2c58-38a9-314b", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "8c57-2c58-38a9-314b", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "8c57-2c58-38a9-314b",
@@ -445,13 +498,13 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "d27e-0418-3e83-7600",
+                "childId": "68af-f8fc-7892-0da3",
                 "childName": "Tempestus Drop Force",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -464,7 +517,7 @@
         "name": "Inf",
         "id": "51ba-6856-5259-841f",
         "hidden": true,
-        "constraints": [{"id": "b7a9-5206-8e1c-131f", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "b7a9-5206-8e1c-131f", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "b7a9-5206-8e1c-131f",
@@ -472,13 +525,13 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "ee6f-cf18-49ef-7ce2",
+                "childId": "eb8e-ec84-052e-af65",
                 "childName": "Infantry Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -504,19 +557,25 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "ee6f-cf18-49ef-7ce2",
+                "childId": "eb8e-ec84-052e-af65",
                 "childName": "Infantry Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
           }
         ]
-      }
+      },
+      {"name": "Airborne Company", "id": "a3c8-e377-ce21-46ef", "hidden": false},
+      {"name": "Armoured Company", "id": "4557-559f-8aa4-e8dc", "hidden": false},
+      {"name": "Artillery Company", "id": "6fa9-025c-ba35-dadd", "hidden": false},
+      {"name": "Infantry Company", "id": "eb8e-ec84-052e-af65", "hidden": false},
+      {"name": "Mechanized Company", "id": "ecc5-1bbe-267d-88b0", "hidden": false},
+      {"name": "Tempestus Drop Force", "id": "68af-f8fc-7892-0da3", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -539,14 +598,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -571,25 +629,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -615,14 +673,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -647,25 +704,25 @@
                 "type": "and",
                 "conditions": [
                   {
-                    "childId": "8ece-2f6b-73af-fab2",
+                    "childId": "b6b2-a364-9912-df88",
                     "childName": "Leman Russ Tank Commander",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
                   },
                   {
-                    "childId": "c0c0-3e98-b651-9201",
+                    "childId": "4557-559f-8aa4-e8dc",
                     "childName": "Armoured Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -681,25 +738,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -724,25 +781,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -767,14 +824,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -804,13 +860,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -836,14 +892,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -865,13 +920,13 @@
             "value": "1fd3-b1af-c0f3-6e26",
             "conditions": [
               {
-                "childId": "d27e-0418-3e83-7600",
+                "childId": "68af-f8fc-7892-0da3",
                 "childName": "Tempestus Drop Force",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -899,13 +954,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -923,25 +978,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -971,13 +1026,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -995,14 +1050,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1027,25 +1081,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1075,13 +1129,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1100,14 +1154,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1137,13 +1190,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1161,14 +1214,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1198,13 +1250,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1222,14 +1274,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1254,25 +1305,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1297,25 +1348,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1347,13 +1398,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a764-5cc4-813d-f86e",
+                    "childId": "6fa9-025c-ba35-dadd",
                     "childName": "Artillery Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1383,13 +1435,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "a764-5cc4-813d-f86e",
+                    "childId": "6fa9-025c-ba35-dadd",
                     "childName": "Artillery Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1420,14 +1473,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "c0c0-3e98-b651-9201",
+                    "childId": "4557-559f-8aa4-e8dc",
                     "childName": "Armoured Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1450,13 +1503,13 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "ee6f-cf18-49ef-7ce2",
+                "childId": "eb8e-ec84-052e-af65",
                 "childName": "Infantry Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -1479,14 +1532,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1508,7 +1560,7 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "96f9-b621-16df-aa8f",
+                "childId": "ecc5-1bbe-267d-88b0",
                 "childName": "Mechanized Company",
                 "field": "selections",
                 "includeChildSelections": true,
@@ -1543,13 +1595,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "c0c0-3e98-b651-9201",
+                    "childId": "4557-559f-8aa4-e8dc",
                     "childName": "Armoured Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1567,25 +1619,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1610,25 +1662,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1658,13 +1710,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1733,13 +1785,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1769,13 +1821,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1793,14 +1845,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1825,25 +1876,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1874,13 +1925,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1905,25 +1956,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -1953,13 +2004,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1972,22 +2023,16 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditionGroups": [
+            "conditions": [
               {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                "childId": "68af-f8fc-7892-0da3",
+                "childName": "Tempestus Drop Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -2009,25 +2054,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2057,13 +2102,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2081,14 +2126,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2113,14 +2157,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2150,13 +2193,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2174,14 +2217,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2211,13 +2253,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2227,23 +2269,6 @@
         ],
         "modifiers": [
           {
-            "field": "9aa6-5bbc-0cab-4e3a",
-            "type": "set",
-            "value": 2,
-            "conditions": [
-              {
-                "childId": "96f9-b621-16df-aa8f",
-                "childName": "Mechanized Company",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "hidden",
             "type": "set",
             "value": true,
@@ -2252,14 +2277,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2284,25 +2308,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2332,13 +2356,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2356,14 +2380,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2388,25 +2411,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2431,23 +2454,23 @@
                 "type": "and",
                 "conditions": [
                   {
-                    "childId": "f929-9ab5-d438-71de",
+                    "childId": "8840-0aa9-06f9-7908",
                     "childName": "Rogal Dorn Heavy Tank Commander",
                     "field": "selections",
-                    "includeChildForces": true,
+                    "includeChildForces": false,
                     "includeChildSelections": true,
-                    "scope": "roster",
+                    "scope": "force",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
                   },
                   {
-                    "childId": "c0c0-3e98-b651-9201",
+                    "childId": "4557-559f-8aa4-e8dc",
                     "childName": "Armoured Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
                     "type": "atLeast",
                     "value": 1
@@ -2465,25 +2488,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2511,14 +2534,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2548,13 +2570,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2572,14 +2594,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2604,25 +2625,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2647,25 +2668,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2690,25 +2711,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2733,14 +2754,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2766,14 +2786,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2803,13 +2822,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2828,14 +2847,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2865,13 +2883,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2890,14 +2908,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2922,14 +2939,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -2959,13 +2975,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -2979,13 +2995,13 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "6b80-004d-2370-9a5c",
+                "childId": "a3c8-e377-ce21-46ef",
                 "childName": "Airborne Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -3002,14 +3018,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3031,13 +3046,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "6b80-004d-2370-9a5c",
+                "childId": "a3c8-e377-ce21-46ef",
                 "childName": "Airborne Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -3065,13 +3080,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3085,13 +3100,14 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "a764-5cc4-813d-f86e",
+                "childId": "6fa9-025c-ba35-dadd",
                 "childName": "Artillery Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -3108,14 +3124,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3137,13 +3152,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "6b80-004d-2370-9a5c",
+                "childId": "a3c8-e377-ce21-46ef",
                 "childName": "Airborne Company",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -3171,13 +3186,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3195,14 +3210,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3227,14 +3241,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3260,14 +3273,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3297,13 +3309,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3321,14 +3333,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3358,13 +3369,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3382,14 +3393,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3419,13 +3429,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3435,23 +3445,6 @@
         ],
         "modifiers": [
           {
-            "field": "c272-a423-098b-9309",
-            "type": "set",
-            "value": 1,
-            "conditions": [
-              {
-                "childId": "a764-5cc4-813d-f86e",
-                "childName": "Artillery Company",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
-          },
-          {
             "field": "hidden",
             "type": "set",
             "value": true,
@@ -3460,14 +3453,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3497,13 +3490,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3522,14 +3515,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3559,13 +3551,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3583,14 +3575,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3620,13 +3611,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3644,14 +3635,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3676,25 +3666,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3724,13 +3714,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3748,25 +3738,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3797,13 +3787,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3821,14 +3811,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3853,14 +3842,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "ee6f-cf18-49ef-7ce2",
+                    "childId": "eb8e-ec84-052e-af65",
                     "childName": "Infantry Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3890,13 +3878,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3914,14 +3902,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -3936,6 +3923,7 @@
         "name": "Crusade Battle Pack",
         "id": "7ca6-9bd7-2074-8dad",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "8aeb-2879-434f-b4a7", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "0479-3ccc-8406-fdfa", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntries": [
@@ -4108,79 +4096,79 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
-                    "type": "and",
+                    "type": "or",
                     "conditions": [
                       {
                         "childId": "8609-c91c-349d-4713",
                         "childName": "Xenos - Leagues of Votann",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "ae00-f16b-1c93-5c92",
                         "childName": "Imperium - Imperial Guard",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "a449-14f8-08a6-5a40",
                         "childName": "Imperium - Space Marines",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "42ee-b2e7-9d9b-3c8b",
                         "childName": "Imperium - Adeptus Mechanicus",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "6dd6-ae0e-57c0-a5f7",
                         "childName": "Imperium - Talons of the Emperor",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "de0d-e9d3-a3b9-cf6d",
                         "childName": "Imperium - Sisters of Battle",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "3a8c-a55f-a279-a31d",
                         "childName": "Imperium - Imperial Agents",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -4435,7 +4423,8 @@
                         ]
                       }
                     ]
-                  }
+                  },
+                  {"field": "category", "scope": "force", "type": "add", "value": "68af-f8fc-7892-0da3"}
                 ]
               },
               {
@@ -4447,7 +4436,10 @@
                 "publicationId": "5b81-795c-38b3-285c",
                 "type": "upgrade",
                 "infoGroups": [{"name": "Restrictions", "id": "d687-7c6d-bef2-813e", "hidden": false}, {"name": "Benifits", "id": "f2f9-991c-074d-18e4", "hidden": false}],
-                "modifiers": [{"affects": "entries.recursive.560f-2dca-57fb-5997", "field": "category", "scope": "force", "type": "add", "value": "51ba-6856-5259-841f"}]
+                "modifiers": [
+                  {"affects": "entries.recursive.560f-2dca-57fb-5997", "field": "category", "scope": "force", "type": "add", "value": "51ba-6856-5259-841f"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "eb8e-ec84-052e-af65"}
+                ]
               },
               {
                 "name": "Mechanized Company",
@@ -4457,7 +4449,8 @@
                 "page": "21",
                 "publicationId": "5b81-795c-38b3-285c",
                 "type": "upgrade",
-                "infoGroups": [{"name": "Restrictions", "id": "e8a4-d3bc-383a-9499", "hidden": false}, {"name": "Benifits", "id": "76ef-7964-fee3-3644", "hidden": false}]
+                "infoGroups": [{"name": "Restrictions", "id": "e8a4-d3bc-383a-9499", "hidden": false}, {"name": "Benifits", "id": "76ef-7964-fee3-3644", "hidden": false}],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "ecc5-1bbe-267d-88b0"}]
               },
               {
                 "name": "Artillery Company",
@@ -4467,7 +4460,8 @@
                 "page": "22",
                 "publicationId": "5b81-795c-38b3-285c",
                 "type": "upgrade",
-                "infoGroups": [{"name": "Restrictions", "id": "8ea2-d31b-0534-458b", "hidden": false}, {"name": "Benifits", "id": "369c-f66d-6fd1-4f0f", "hidden": false}]
+                "infoGroups": [{"name": "Restrictions", "id": "8ea2-d31b-0534-458b", "hidden": false}, {"name": "Benifits", "id": "369c-f66d-6fd1-4f0f", "hidden": false}],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "6fa9-025c-ba35-dadd"}]
               },
               {
                 "name": "Armoured Company",
@@ -4477,7 +4471,8 @@
                 "page": "23",
                 "publicationId": "5b81-795c-38b3-285c",
                 "type": "upgrade",
-                "infoGroups": [{"name": "Restrictions", "id": "fd16-b13d-fefb-c271", "hidden": false}, {"name": "Benifits", "id": "90e6-4c74-28d3-6060", "hidden": false}]
+                "infoGroups": [{"name": "Restrictions", "id": "fd16-b13d-fefb-c271", "hidden": false}, {"name": "Benifits", "id": "90e6-4c74-28d3-6060", "hidden": false}],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "4557-559f-8aa4-e8dc"}]
               },
               {
                 "name": "Airborne Company",
@@ -4487,7 +4482,8 @@
                 "page": "24",
                 "publicationId": "5b81-795c-38b3-285c",
                 "type": "upgrade",
-                "infoGroups": [{"name": "Restrictions", "id": "714c-3c9c-ef47-25a0", "hidden": false}, {"name": "Benifits", "id": "f696-8378-c9f8-db8c", "hidden": false}]
+                "infoGroups": [{"name": "Restrictions", "id": "714c-3c9c-ef47-25a0", "hidden": false}, {"name": "Benifits", "id": "f696-8378-c9f8-db8c", "hidden": false}],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "a3c8-e377-ce21-46ef"}]
               }
             ]
           }
@@ -7138,25 +7134,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -7582,14 +7578,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -7982,25 +7977,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8370,13 +8365,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -8547,14 +8542,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -8865,25 +8859,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -9991,25 +9985,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -10951,13 +10945,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -11129,14 +11123,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -11305,13 +11298,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -11476,14 +11469,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -12323,13 +12315,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -12497,14 +12489,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -12763,13 +12754,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -12940,14 +12931,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -13200,13 +13190,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13376,14 +13366,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -13634,13 +13623,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13813,14 +13802,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -14012,13 +14000,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -14187,14 +14175,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -14314,13 +14301,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -14489,14 +14476,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -15238,13 +15224,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -15430,14 +15416,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -16101,25 +16086,25 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
-                    "childName": "Airborne Company",
+                    "childId": "68af-f8fc-7892-0da3",
+                    "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
+                    "childId": "a3c8-e377-ce21-46ef",
+                    "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -16320,13 +16305,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -16495,14 +16480,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -16717,13 +16701,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -16893,14 +16877,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -17078,13 +17061,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -17254,14 +17237,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -17536,13 +17518,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -17712,14 +17694,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -17910,13 +17891,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -18088,14 +18069,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -18312,13 +18292,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -18487,14 +18467,13 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d27e-0418-3e83-7600",
+                    "childId": "68af-f8fc-7892-0da3",
                     "childName": "Tempestus Drop Force",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
@@ -19226,13 +19205,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -19427,22 +19406,16 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditionGroups": [
+            "conditions": [
               {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                "childId": "68af-f8fc-7892-0da3",
+                "childName": "Tempestus Drop Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -19669,13 +19642,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -19840,22 +19813,16 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditionGroups": [
+            "conditions": [
               {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                "childId": "68af-f8fc-7892-0da3",
+                "childName": "Tempestus Drop Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -20020,13 +19987,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20048,22 +20015,16 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditionGroups": [
+            "conditions": [
               {
-                "type": "or",
-                "conditions": [
-                  {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
-                    "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                "childId": "68af-f8fc-7892-0da3",
+                "childName": "Tempestus Drop Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
               }
             ]
           }
@@ -21780,9 +21741,54 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "96b3-1525-b604-6315", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 0},
-          {"id": "bb7d-cb7d-a145-6cd0-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "bb7d-cb7d-a145-6cd0-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
+          {
+            "id": "96b3-1525-b604-6315",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 0
+          },
+          {
+            "id": "bb7d-cb7d-a145-6cd0-min",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "bb7d-cb7d-a145-6cd0-max",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "68af-f8fc-7892-0da3",
+                "childName": "Tempestus Drop Force",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [{"field": "bb7d-cb7d-a145-6cd0-min", "type": "set", "value": 0}, {"field": "bb7d-cb7d-a145-6cd0-max", "type": "set", "value": 0}]
+          }
         ],
         "modifiers": [
           {
@@ -21791,13 +21797,13 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "d27e-0418-3e83-7600",
+                "childId": "68af-f8fc-7892-0da3",
                 "childName": "Tempestus Drop Force",
                 "field": "selections",
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ],
@@ -21814,23 +21820,6 @@
                 "value": 3
               }
             ]
-          },
-          {
-            "field": "96b3-1525-b604-6315",
-            "type": "set",
-            "value": -1,
-            "conditions": [
-              {
-                "childId": "d27e-0418-3e83-7600",
-                "childName": "Tempestus Drop Force",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "atLeast",
-                "value": 1
-              }
-            ]
           }
         ],
         "rules": [
@@ -21840,26 +21829,7 @@
             "description": "You may only include 1 unit with this special rule for every 3 other units in your army that do not have this special rule.",
             "hidden": false,
             "page": "7",
-            "publicationId": "5b81-795c-38b3-285c",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "d27e-0418-3e83-7600",
-                    "childName": "Tempestus Drop Force",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
+            "publicationId": "5b81-795c-38b3-285c"
           }
         ]
       },
@@ -22473,14 +22443,14 @@
                             "value": true,
                             "conditions": [
                               {
-                                "childId": "96f9-b621-16df-aa8f",
+                                "childId": "ecc5-1bbe-267d-88b0",
                                 "childName": "Mechanized Company",
                                 "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": true,
+                                "includeChildForces": false,
+                                "includeChildSelections": false,
                                 "scope": "force",
                                 "shared": true,
-                                "type": "lessThan",
+                                "type": "notInstanceOf",
                                 "value": 1
                               }
                             ]
@@ -23627,13 +23597,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -23803,13 +23773,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -24415,13 +24385,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -25009,14 +24979,13 @@
                     "value": true,
                     "conditions": [
                       {
-                        "childId": "d27e-0418-3e83-7600",
+                        "childId": "68af-f8fc-7892-0da3",
                         "childName": "Tempestus Drop Force",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
+                        "includeChildSelections": false,
+                        "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -25258,14 +25227,13 @@
                     "value": true,
                     "conditions": [
                       {
-                        "childId": "d27e-0418-3e83-7600",
+                        "childId": "68af-f8fc-7892-0da3",
                         "childName": "Tempestus Drop Force",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
+                        "includeChildSelections": false,
+                        "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -25708,10 +25676,7 @@
           {"name": "[Regiment]", "id": "e1d2-8383-056e-9976", "hidden": false, "primary": false, "targetId": "60cd-2858-1bf3-8543"},
           {"name": "Infantry", "id": "4e89-4483-1808-2382", "hidden": false, "primary": false, "targetId": "560f-2dca-57fb-5997"}
         ],
-        "constraints": [
-          {"id": "77bb-dde5-26c0-0404", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1},
-          {"id": "c272-a423-098b-9309", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}
-        ],
+        "constraints": [{"id": "77bb-dde5-26c0-0404", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 65}],
         "entryLinks": [
           {
@@ -28379,7 +28344,6 @@
           {"name": "Hippogriff AFV", "id": "5450-1608-1a43-42b3", "hidden": false, "primary": false, "targetId": "7cac-9bf1-f627-ce23"},
           {"name": "M31", "id": "93a0-04a8-835a-91d3", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"}
         ],
-        "constraints": [{"id": "9aa6-5bbc-0cab-4e3a", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 100}],
         "infoLinks": [
           {"name": "Scout", "id": "2e01-1d64-f386-95ac", "hidden": false, "targetId": "40e0-db51-99ce-684c", "type": "rule"},
@@ -28788,14 +28752,13 @@
                     "value": true,
                     "conditions": [
                       {
-                        "childId": "ee6f-cf18-49ef-7ce2",
+                        "childId": "eb8e-ec84-052e-af65",
                         "childName": "Infantry Company",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "roster",
+                        "includeChildSelections": false,
+                        "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -31592,7 +31555,7 @@
           {"name": "Imperium", "id": "a166-b8fb-4961-8f66", "hidden": false, "primary": false, "targetId": "cc80-3e62-5e73-265e"},
           {"name": "Fast", "id": "b342-c66d-4b21-d2b6", "hidden": false, "primary": true, "targetId": "d22f-83a4-1032-2783"}
         ],
-        "constraints": [{"id": "9d53-9216-1b5a-5f32", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "9d53-9216-1b5a-5f32", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "entryLinks": [
           {
             "name": "Cyclops Demolition Vehicle",
@@ -31885,13 +31848,13 @@
                     "value": true,
                     "conditions": [
                       {
-                        "childId": "96f9-b621-16df-aa8f",
+                        "childId": "ecc5-1bbe-267d-88b0",
                         "childName": "Mechanized Company",
                         "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "roster",
+                        "includeChildSelections": false,
+                        "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -34948,14 +34911,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "ee6f-cf18-49ef-7ce2",
+                    "childId": "eb8e-ec84-052e-af65",
                     "childName": "Infantry Company",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -36733,13 +36695,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6b80-004d-2370-9a5c",
+                    "childId": "a3c8-e377-ce21-46ef",
                     "childName": "Airborne Company",
                     "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "roster",
+                    "includeChildSelections": false,
+                    "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]

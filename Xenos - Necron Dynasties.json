@@ -869,6 +869,7 @@
         "name": "Crusade Battle Pack",
         "id": "524a-7ac6-fbb1-b5b0",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "40fe-81ad-dff1-4889", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "0a5d-f850-2f8b-d662", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntries": [
@@ -1041,19 +1042,19 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
-                    "type": "and",
+                    "type": "or",
                     "conditions": [
                       {
                         "childId": "a38b-fe0b-9c66-112c",
                         "childName": "Xenos - Necron Dynasties",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]

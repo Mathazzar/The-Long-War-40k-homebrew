@@ -405,6 +405,7 @@
         "name": "Crusade Battle Pack",
         "id": "12c1-3662-029a-d85f",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "9d63-4965-2a0c-0d5f", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "22b4-e018-ad65-3049", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntryLinks": [
@@ -445,39 +446,39 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
-                    "type": "and",
+                    "type": "or",
                     "conditions": [
                       {
                         "childId": "3aba-bea1-7937-1842",
                         "childName": "Xenos - Eldar Harlequins",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "2b4a-c7d5-3030-6002",
                         "childName": "Xenos - Craftworld Eldar",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "4263-1bad-6fa8-e501",
                         "childName": "Xenos - Dark Eldar",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]

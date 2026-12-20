@@ -1552,6 +1552,7 @@
         "name": "Crusade Battle Pack",
         "id": "f171-acf5-ee8b-45aa",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "b14f-7453-3776-7638", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "4661-eca6-6bbb-638a", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntries": [
@@ -1724,19 +1725,19 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
-                    "type": "and",
+                    "type": "or",
                     "conditions": [
                       {
                         "childId": "9870-7fc5-63ff-c540",
                         "childName": "Xenos - Genestealer Cults",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]

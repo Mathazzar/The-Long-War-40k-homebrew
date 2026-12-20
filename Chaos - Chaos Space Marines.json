@@ -1887,6 +1887,7 @@
         "name": "Crusade Battle Pack",
         "id": "2648-cc27-b80a-a8f8",
         "hidden": false,
+        "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "ede6-b454-05fc-722d", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "4fc4-769e-6c8e-e589", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
         "forceEntries": [
@@ -2059,39 +2060,39 @@
               {
                 "field": "hidden",
                 "type": "set",
-                "value": true,
+                "value": false,
                 "conditionGroups": [
                   {
-                    "type": "and",
+                    "type": "or",
                     "conditions": [
                       {
                         "childId": "f634-4ef7-932a-8dfa",
                         "childName": "Chaos - Renegades & Heretics",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "d9aa-9c91-9dd0-6ef3",
                         "childName": "Chaos - Chaos Daemons",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
                         "childId": "d8cd-cdb0-4f9c-c75a",
                         "childName": "Chaos - Chaos Space Marines",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildSelections": false,
                         "scope": "primary-catalogue",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
