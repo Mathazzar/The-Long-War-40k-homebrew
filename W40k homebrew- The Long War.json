@@ -172,7 +172,53 @@
       {"name": "Primarch", "id": "256a-69fd-5b7a-de80", "hidden": false, "page": "51", "publicationId": "2f45-00bc-b53c-c859"},
       {"name": "Titan", "id": "c9bc-22d2-8443-5598", "hidden": false, "page": "52", "publicationId": "2f45-00bc-b53c-c859"},
       {"name": "Faction: Space Marines", "id": "14ac-ce60-d7a3-b846", "hidden": false, "page": "10", "publicationId": "2f45-00bc-b53c-c859"},
-      {"name": "Warlord", "id": "544d-0eb3-a4ab-4540", "hidden": false},
+      {
+        "name": "Warlord",
+        "id": "544d-0eb3-a4ab-4540",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "fabe-263b-a9bb-dbc5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "14a1-6bdb-5d7e-d39a",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "14a1-6bdb-5d7e-d39a",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "420c-57f1-1719-d125",
+                "childName": "W2",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {"name": "Unique", "id": "5537-d172-0654-67ea", "hidden": false},
       {"name": "M41", "id": "4218-e2bd-057a-fe69", "hidden": false},
       {"name": "Faction: Imperial Guard", "id": "c97a-f2a9-b9c5-1141", "hidden": false, "page": "10", "publicationId": "2f45-00bc-b53c-c859"},
@@ -267,7 +313,8 @@
       {"name": "SS", "id": "fe60-8820-fa91-de15", "hidden": true},
       {"name": "SSHS", "id": "8150-6731-5031-bf34", "hidden": true},
       {"name": "SSFt", "id": "317c-563f-2d30-bf2e", "hidden": true},
-      {"name": "Lone Operative", "id": "0de4-1a3e-1ce9-cb1f", "hidden": false}
+      {"name": "Lone Operative", "id": "0de4-1a3e-1ce9-cb1f", "hidden": false},
+      {"name": "W2", "id": "420c-57f1-1719-d125", "hidden": true}
     ],
     "costTypes": [
       {
