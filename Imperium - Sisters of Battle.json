@@ -7,7 +7,7 @@
     "gameSystemRevision": 1,
     "library": false,
     "publicationId": "6f16-791a-3a26-4c72",
-    "revision": 14,
+    "revision": 15,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "0b86-c521-be39-bdb4", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -1936,170 +1936,12 @@
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "8d11-be20-c47c-b1c1", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "3504-bd04-643d-5b61", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
-          {
-            "name": "Crusade Detatchment",
-            "id": "754b-4434-30e6-979a",
-            "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "f0c0-4076-d6e6-5b22", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "3abc-f448-d3b6-6f6b", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "6e6b-9225-e234-e5eb",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "8365-dacf-9ede-64e2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "845e-8bf3-757d-622d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "845e-8bf3-757d-622d",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "2b51-3e47-1257-bf8e",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "0eb9-e054-ec50-a322", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "5821-a969-e2cc-6cdd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "0eb9-e054-ec50-a322",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "3d0e-c372-7a45-d19c", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "0b90-f5f6-7339-0efb",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "c93d-ca23-e841-8581", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "63b0-8468-34de-620c",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "4e0b-5790-0053-e2c6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "6d4c-58f9-9929-24c5",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "82bf-6871-d615-8ce9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "50fb-bc09-5ee2-6fc4",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "456f-695d-2c86-4bd6", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "8a5c-4280-6c8a-2395",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "2890-96b4-1c58-9b3b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "df99-4585-f7ca-cb13", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "2301-37df-af06-7a5a", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "ea45-0e8c-3581-fb1f",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "84ee-d5d1-0cd0-f7ff",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "de0d-e9d3-a3b9-cf6d",
-                    "childName": "Imperium - Sisters of Battle",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "forceEntryLinks": [
           {
             "name": "Allied Detatchment",
             "id": "d434-acba-09df-7485",
             "hidden": false,
+            "sortIndex": 1,
             "targetId": "24ec-3d2c-456d-fe9a",
             "type": "forceEntry",
             "modifiers": [
@@ -2152,6 +1994,33 @@
                         "value": 1
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Crusade Detatchment",
+            "id": "754b-4434-30e6-979a",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "de0d-e9d3-a3b9-cf6d",
+                    "childName": "Imperium - Sisters of Battle",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
                   }
                 ]
               }

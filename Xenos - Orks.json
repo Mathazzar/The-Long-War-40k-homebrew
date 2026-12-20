@@ -8,7 +8,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "3cdc-bfbe-759f-8d6b",
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "[Klan]", "id": "5ee1-b487-b991-0e62", "hidden": false},
@@ -710,144 +710,13 @@
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "ea35-facd-4600-c3f3", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "abfd-cc77-69d5-1fbe", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
+        "forceEntryLinks": [
           {
             "name": "Crusade Detatchment",
             "id": "706d-9179-8bf5-d3bd",
             "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "520b-e921-f787-8683", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "dc64-75a2-128f-c34b", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "9321-e11d-0824-42ab",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "3398-48a1-365f-a6d7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "9cf5-5ba8-2494-ab6d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "9cf5-5ba8-2494-ab6d",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "788e-c57b-082f-5783",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "1517-bf92-e091-3d20", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "da47-7370-5f9d-125e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "1517-bf92-e091-3d20",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "408a-e9bd-93f3-fcfa", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "f691-472b-5875-e4c4",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "cd8d-866b-2a73-9345", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "4c89-886e-612d-76ea",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "9ef3-2e60-4b1d-2f4a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "8ae3-640a-6b55-e8c7",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "7a8b-90e5-c5d9-e3aa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "5baf-5f10-7a41-64a7",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "1f07-fd84-2e6c-3edd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "30b8-0cda-7f28-13e2",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "cfb7-662f-5015-c0e0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "402b-742a-b821-3d2f", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "1139-9792-e324-e7ca", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "0d14-9d97-ce70-d6b5",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "8c8d-569a-2e13-8a65",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
             "modifiers": [
               {
                 "field": "hidden",

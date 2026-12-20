@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "19c4-6ab7-10c5-8fbe",
-    "revision": 15,
+    "revision": 16,
     "type": "catalogue",
     "catalogueLinks": [{"name": "New Catalogue (link)", "id": "569a-9f4d-f22d-da2b", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -22,7 +22,7 @@
         "name": "Deathwatch",
         "id": "762d-113c-b32d-5dbb",
         "hidden": false,
-        "constraints": [{"id": "3d55-02f9-4dc7-5212", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "3d55-02f9-4dc7-5212", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "3d55-02f9-4dc7-5212",
@@ -30,14 +30,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "74f3-1084-5baa-cdfd",
-                "childName": "Ordo Xenos",
+                "childId": "b352-a3f4-ae65-d292",
+                "childName": "[Ordo Xenos]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -100,7 +100,7 @@
         "name": "KT",
         "id": "f28f-44a5-401b-6dbd",
         "hidden": false,
-        "constraints": [{"id": "0876-d156-fe53-aa72", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "0876-d156-fe53-aa72", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "modifiers": [
           {
             "field": "0876-d156-fe53-aa72",
@@ -108,14 +108,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -297,9 +297,9 @@
           {
             "id": "a7c7-a212-80ae-2c88",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
@@ -312,14 +312,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "509d-cf0d-838d-d3f2",
-                "childName": "Ordo Hereticus",
+                "childId": "8837-f637-2e1e-9e53",
+                "childName": "[Ordo Hereticus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -328,7 +328,8 @@
       },
       {"name": "Witch Hunter Convent", "id": "1113-0f4f-6403-7f10", "hidden": false},
       {"name": "Deathwatch Kill Force", "id": "55c8-8500-30a1-0506", "hidden": false},
-      {"name": "Grey Knights Strike Force", "id": "5bc6-58ab-bd7a-0ec1", "hidden": false}
+      {"name": "Grey Knights Strike Force", "id": "5bc6-58ab-bd7a-0ec1", "hidden": false},
+      {"name": "Imperial Knight Household", "id": "8026-128a-e08f-de53", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -441,14 +442,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "8561-ed6a-4998-7cc9",
-                "childName": "Ordo Malleus",
+                "childId": "6eb8-2fe2-48e7-2aa3",
+                "childName": "[Ordo Malleus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -494,14 +495,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "74f3-1084-5baa-cdfd",
-                "childName": "Ordo Xenos",
+                "childId": "b352-a3f4-ae65-d292",
+                "childName": "[Ordo Xenos]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -555,14 +556,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -611,14 +612,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -647,14 +648,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -694,14 +695,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -714,7 +715,7 @@
         "hidden": false,
         "targetId": "b586-a688-5b10-0fe4",
         "type": "selectionEntry",
-        "constraints": [{"id": "bacc-38b4-870a-514f", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 0}],
+        "constraints": [{"id": "bacc-38b4-870a-514f", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "entryLinks": [
           {"name": "Warlord", "id": "3174-4791-4584-a432", "hidden": false, "import": true, "targetId": "a84b-19ab-68d7-9e57", "type": "selectionEntry"},
           {"name": "Relics", "id": "ed44-f6f6-d1ff-61e8", "hidden": false, "import": true, "targetId": "1c86-b9de-3b63-6fbf", "type": "selectionEntryGroup"},
@@ -727,14 +728,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -780,14 +781,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "509d-cf0d-838d-d3f2",
-                "childName": "Ordo Hereticus",
+                "childId": "8837-f637-2e1e-9e53",
+                "childName": "[Ordo Hereticus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -807,14 +808,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -839,14 +840,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -875,14 +876,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -902,12 +903,12 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
                 "type": "atLeast",
                 "value": 1
@@ -933,144 +934,103 @@
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "8c5e-2f53-ac7b-2228", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "1562-0f70-7979-5503", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "ba42-f47d-fa76-abf3",
+            "hidden": false,
+            "sortIndex": 1,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "a449-14f8-08a6-5a40",
+                            "childName": "Imperium - Space Marines",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [
+                      {
+                        "childId": "6eb8-2fe2-48e7-2aa3",
+                        "childName": "[Ordo Malleus]",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
           {
             "name": "Crusade Detatchment",
             "id": "af72-e527-a2c2-8d86",
             "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "7b97-f612-f2af-127c", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "f71d-6613-1db5-81a3", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "3feb-b4fb-aab6-558a",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "f349-5f92-e169-f0f1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "b819-3536-68ff-ca79", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "b819-3536-68ff-ca79",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "967f-f020-7e84-61b8",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "136b-9ecc-8655-d246", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "971f-3e5d-296e-62fb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "136b-9ecc-8655-d246",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "b185-5510-458e-1336", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "05ef-5c61-6f7a-c7ba",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "0f3d-eaec-f15c-aa0c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "228a-6d0a-8c4c-5b19",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "18df-dd46-7ec2-8db1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "3fb4-7c68-0c6f-c117",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "b0fa-ab85-27e0-00bf", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "e2b3-34d5-7520-997b",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "bd05-1b9f-845b-7e2a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "d3cb-e93b-996a-3f0d",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "d35f-fc39-a15b-86bb", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "e95c-43c6-2cd2-59c0", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "642c-e257-628b-8ffa", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "a13c-2a0b-fd5c-bfb5",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "5bfd-c08b-9873-ff41",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -1086,79 +1046,6 @@
                     "shared": true,
                     "type": "notInstanceOf",
                     "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
-        "forceEntryLinks": [
-          {
-            "name": "Allied Detatchment",
-            "id": "ba42-f47d-fa76-abf3",
-            "hidden": false,
-            "targetId": "24ec-3d2c-456d-fe9a",
-            "type": "forceEntry",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
-                "conditionGroups": [
-                  {
-                    "type": "or",
-                    "conditions": [
-                      {
-                        "childId": "3a8c-a55f-a279-a31d",
-                        "childName": "Imperium - Imperial Agents",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "a449-14f8-08a6-5a40",
-                        "childName": "Imperium - Space Marines",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ae00-f16b-1c93-5c92",
-                        "childName": "Imperium - Imperial Guard",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "de0d-e9d3-a3b9-cf6d",
-                        "childName": "Imperium - Sisters of Battle",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "42ee-b2e7-9d9b-3c8b",
-                        "childName": "Imperium - Adeptus Mechanicus",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
                   }
                 ]
               }
@@ -1350,7 +1237,10 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
-                "modifiers": [{"affects": "entries.recursive.b5e2-1434-0c5d-3e0e", "field": "category", "scope": "roster", "type": "add", "value": "f28f-44a5-401b-6dbd"}]
+                "modifiers": [
+                  {"affects": "entries.recursive.b5e2-1434-0c5d-3e0e", "field": "category", "scope": "roster", "type": "add", "value": "f28f-44a5-401b-6dbd"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "8026-128a-e08f-de53"}
+                ]
               }
             ]
           }
@@ -1676,7 +1566,8 @@
                       }
                     ]
                   },
-                  {"affects": "entries.recursive.91ce-fd87-60cf-30ef", "field": "category", "scope": "force", "type": "add", "value": "6eb8-2fe2-48e7-2aa3"}
+                  {"affects": "entries.recursive.91ce-fd87-60cf-30ef", "field": "category", "scope": "force", "type": "add", "value": "6eb8-2fe2-48e7-2aa3"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "6eb8-2fe2-48e7-2aa3"}
                 ],
                 "rules": [
                   {
@@ -1714,7 +1605,8 @@
                       }
                     ]
                   },
-                  {"affects": "entries.recursive.91ce-fd87-60cf-30ef", "field": "category", "scope": "force", "type": "add", "value": "b352-a3f4-ae65-d292"}
+                  {"affects": "entries.recursive.91ce-fd87-60cf-30ef", "field": "category", "scope": "force", "type": "add", "value": "b352-a3f4-ae65-d292"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "b352-a3f4-ae65-d292"}
                 ],
                 "rules": [
                   {
@@ -1753,7 +1645,8 @@
                     ]
                   },
                   {"affects": "entries.recursive.4e69-2b1d-e273-cb0b", "field": "category", "scope": "roster", "type": "add", "value": "ef74-d86f-b5cd-064e"},
-                  {"affects": "entries.recursive.91ce-fd87-60cf-30ef", "field": "category", "scope": "force", "type": "add", "value": "8837-f637-2e1e-9e53"}
+                  {"affects": "entries.recursive.91ce-fd87-60cf-30ef", "field": "category", "scope": "force", "type": "add", "value": "8837-f637-2e1e-9e53"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "8837-f637-2e1e-9e53"}
                 ],
                 "rules": [
                   {
@@ -2573,14 +2466,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -3756,14 +3649,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4008,14 +3901,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4262,14 +4155,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4533,14 +4426,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4745,14 +4638,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "d38d-d0f6-98ee-1934",
+                "childId": "8026-128a-e08f-de53",
                 "childName": "Imperial Knight Household",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4947,14 +4840,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "74f3-1084-5baa-cdfd",
-                "childName": "Ordo Xenos",
+                "childId": "b352-a3f4-ae65-d292",
+                "childName": "[Ordo Xenos]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -5970,14 +5863,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "8561-ed6a-4998-7cc9",
-                "childName": "Ordo Malleus",
+                "childId": "6eb8-2fe2-48e7-2aa3",
+                "childName": "[Ordo Malleus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -6242,14 +6135,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "509d-cf0d-838d-d3f2",
-                "childName": "Ordo Hereticus",
+                "childId": "8837-f637-2e1e-9e53",
+                "childName": "[Ordo Hereticus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -6552,14 +6445,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "509d-cf0d-838d-d3f2",
-                "childName": "Ordo Hereticus",
+                "childId": "8837-f637-2e1e-9e53",
+                "childName": "[Ordo Hereticus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -6837,14 +6730,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "8561-ed6a-4998-7cc9",
-                "childName": "Ordo Malleus",
+                "childId": "6eb8-2fe2-48e7-2aa3",
+                "childName": "[Ordo Malleus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -7139,14 +7032,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "74f3-1084-5baa-cdfd",
-                "childName": "Ordo Xenos",
+                "childId": "b352-a3f4-ae65-d292",
+                "childName": "[Ordo Xenos]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -7304,14 +7197,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "74f3-1084-5baa-cdfd",
-                "childName": "Ordo Xenos",
+                "childId": "b352-a3f4-ae65-d292",
+                "childName": "[Ordo Xenos]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -7563,14 +7456,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "509d-cf0d-838d-d3f2",
-                "childName": "Ordo Hereticus",
+                "childId": "8837-f637-2e1e-9e53",
+                "childName": "[Ordo Hereticus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -9979,14 +9872,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "8561-ed6a-4998-7cc9",
-                "childName": "Ordo Malleus",
+                "childId": "6eb8-2fe2-48e7-2aa3",
+                "childName": "[Ordo Malleus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -10535,14 +10428,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "8561-ed6a-4998-7cc9",
-                "childName": "Ordo Malleus",
+                "childId": "6eb8-2fe2-48e7-2aa3",
+                "childName": "[Ordo Malleus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11049,14 +10942,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "74f3-1084-5baa-cdfd",
-                "childName": "Ordo Xenos",
+                "childId": "b352-a3f4-ae65-d292",
+                "childName": "[Ordo Xenos]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11323,14 +11216,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "509d-cf0d-838d-d3f2",
-                "childName": "Ordo Hereticus",
+                "childId": "8837-f637-2e1e-9e53",
+                "childName": "[Ordo Hereticus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11655,14 +11548,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "8561-ed6a-4998-7cc9",
-                "childName": "Ordo Malleus",
+                "childId": "6eb8-2fe2-48e7-2aa3",
+                "childName": "[Ordo Malleus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -11823,14 +11716,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "8561-ed6a-4998-7cc9",
-                "childName": "Ordo Malleus",
+                "childId": "6eb8-2fe2-48e7-2aa3",
+                "childName": "[Ordo Malleus]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -12031,14 +11924,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "74f3-1084-5baa-cdfd",
-                    "childName": "Ordo Xenos",
+                    "childId": "b352-a3f4-ae65-d292",
+                    "childName": "[Ordo Xenos]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -12058,14 +11951,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "509d-cf0d-838d-d3f2",
-                    "childName": "Ordo Hereticus",
+                    "childId": "8837-f637-2e1e-9e53",
+                    "childName": "[Ordo Hereticus]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -12085,14 +11978,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "8561-ed6a-4998-7cc9",
-                    "childName": "Ordo Malleus",
+                    "childId": "6eb8-2fe2-48e7-2aa3",
+                    "childName": "[Ordo Malleus]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13360,14 +13253,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "d38d-d0f6-98ee-1934",
+                        "childId": "8026-128a-e08f-de53",
                         "childName": "Imperial Knight Household",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       },
                       {
@@ -13377,7 +13270,7 @@
                         "includeChildSelections": false,
                         "scope": "unit",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -20628,14 +20521,14 @@
                 "type": "or",
                 "conditions": [
                   {
-                    "childId": "d38d-d0f6-98ee-1934",
+                    "childId": "8026-128a-e08f-de53",
                     "childName": "Imperial Knight Household",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   },
                   {
@@ -20853,14 +20746,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "d38d-d0f6-98ee-1934",
+                    "childId": "8026-128a-e08f-de53",
                     "childName": "Imperial Knight Household",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -20964,14 +20857,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "d38d-d0f6-98ee-1934",
+                    "childId": "8026-128a-e08f-de53",
                     "childName": "Imperial Knight Household",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -21001,14 +20894,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "d38d-d0f6-98ee-1934",
+                    "childId": "8026-128a-e08f-de53",
                     "childName": "Imperial Knight Household",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
