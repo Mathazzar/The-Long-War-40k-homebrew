@@ -8,7 +8,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "00c7-1ca1-5217-deec",
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "catalogueLinks": [{"name": "New Catalogue (link)", "id": "8b91-df7f-5f7b-b9cc", "importRootEntries": false, "targetId": "7205-e9d7-ba5c-b84c", "type": "catalogue"}],
     "categoryEntries": [
@@ -1401,7 +1401,26 @@
         "hidden": false,
         "targetId": "0dfc-2c96-f2d4-0434",
         "type": "selectionEntry",
-        "categoryLinks": [{"name": "Faction: Dark Eldar", "id": "bdf8-5d4b-5dfc-8881", "hidden": false, "primary": false, "targetId": "1d90-9bce-423e-5c50"}]
+        "categoryLinks": [{"name": "Faction: Dark Eldar", "id": "bdf8-5d4b-5dfc-8881", "hidden": false, "primary": false, "targetId": "1d90-9bce-423e-5c50"}],
+        "modifiers": [
+          {
+            "field": "cbdc-411c-cf55-3186",
+            "type": "set",
+            "value": 0,
+            "conditions": [
+              {
+                "childId": "b874-1dd3-3585-17b3",
+                "childName": "Real Space Raid",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
       },
       {
         "name": "Archon",
@@ -1963,8 +1982,23 @@
                     "modifiers": [
                       {"affects": "entries.forces.recursive.ad25-2b94-85bb-fa8b", "field": "cbdc-411c-cf55-3186", "scope": "force", "type": "set", "value": 0},
                       {"affects": "entries.forces.recursive.ad25-2b94-85bb-fa8b", "field": "category", "scope": "roster", "type": "add", "value": "f1dc-0c00-026e-8028"},
-                      {"field": "category", "scope": "force", "type": "add", "value": "b874-1dd3-3585-17b3"}
+                      {"field": "category", "scope": "force", "type": "add", "value": "b874-1dd3-3585-17b3"},
+                      {"field": "category", "scope": "force", "type": "add", "value": "cebb-72b7-d049-6c10"}
                     ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Restrictions",
+                    "id": "f1b3-2c9d-c016-e859",
+                    "description": "• Your army must include at least 2 different Troops choices.\n• Your army must include at least 2 different HQ choices.\n• Your army must include a Webway Gate.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Benefits",
+                    "id": "163d-3232-7ec1-429f",
+                    "description": "• Do not roll for Night Fighting. Night fighting is automatically in effect for this battle even if Night Fighting is not part of your Battle Packs rules. You may choose if it is Dawn or Dusk.\n• Webway Gates cost 0pts.\n• Each of your HQ units may generate a Warlord trait as if they were your Warlord. All of your HQ units count as your Warlord.",
+                    "hidden": false
                   }
                 ]
               },
@@ -1979,6 +2013,20 @@
                 "modifiers": [
                   {"affects": "entries.forces.recursive.fd7f-23f3-8341-57e0", "field": "hidden", "scope": "roster", "type": "set", "value": true},
                   {"field": "category", "scope": "force", "type": "add", "value": "0173-a2a1-21aa-0de4"}
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "2bc0-2364-2b42-08d7",
+                    "description": "• Archon units become Limited: 3 per Detachment instead of Limited: 1 Per detachment.\n• Kabalite units in your army may include an additional 15 Kabalite models instead of 5 (max 20 models per unit).\n• You gain access to Asdrubael Vect on Dias of Destruction.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "5979-1581-ff94-5b06",
+                    "description": "• Your army may not include units with the Coven Keyword.\n• If Asdrubael Vect on Dias of Destruction is in your army, he must be your warlord.\n• Your army must include at least 1 Archon.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -1999,6 +2047,20 @@
                       {"field": "category", "scope": "force", "type": "add", "value": "098e-628a-f778-44fc"}
                     ]
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "a1a6-e467-3968-5dd2",
+                    "description": "• You may field Kabalite Trueborn as Troops choices.\n• You gain access to Lady Malys below.\n• All weapons in your army with the Poison (x) special rule improve the value of (x) by 1 to a max of 2+.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "3b96-df3e-2a77-5c1c",
+                    "description": "• Your army may only include units with the Kabal or Mercenary Keywords.\n• Your army must include 1 Archon or Lady Malys.\n• You may not include Kabalite units in your army.\n• If Lady Malys is in your army, she must be your Warlord.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -2018,6 +2080,20 @@
                       {"affects": "entries.forces.recursive.6af1-500e-865d-e08f", "field": "category", "scope": "roster", "type": "add", "value": "ded5-f511-8c48-7a6b"},
                       {"affects": "entries.forces.recursive.f360-59eb-d577-6030", "field": "hidden", "scope": "roster", "type": "set", "value": true}
                     ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "3df7-d194-9011-ee25",
+                    "description": "• You gain access to Duke Sliscus below.\n• You may field Razorwing Jetfighters as Elites choices.\n• You may field Voidraven Bombers as Heavy Support choices.\n• You may take units from Codex Supplement Corsairs as part of your Primary Detachment and gain the Dark Eldar keyword and Power from Pain special rule instead of Unrestrained Power.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "1a8c-6f4d-93dc-cde0",
+                    "description": "• Your army must include Duke Sliscus or an Archon. If Duke Sliscus is in your army, he must be your Warlord.\n• Your army must include at least 2 units with the Aircraft type.\n• Your army may only include units with the Kabal or Mercenary keywords or Corsair Keyword.",
+                    "hidden": false
                   }
                 ]
               },
@@ -2047,6 +2123,20 @@
                       {"field": "category", "scope": "force", "type": "add", "value": "2304-f5fe-2567-3098"}
                     ]
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "0b4c-b20a-7e87-38a1",
+                    "description": "• You may field Blood Brides as Troops choices.\n• Hekatarii Blades equipped by units in your army gain the Rending (6+) special rule.\n• Blood Bride units in your army may include an additional 15 Blood Bride models instead of 5 (max 20 models per unit).",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "144e-5116-fcaf-5e59",
+                    "description": "• Your army may only include units with the Wych Cult or Mercenary Keywords.\n• Your army must include 1 Succubus or Lelith Hesperax. If Lelith Hesperax is in your army, she must be your Warlord.\n• Your army must include 2 Blood Brides units.\n• Wych, Succubus and Blood Bride units in your army may not purchase Combat Drugs.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -2065,6 +2155,20 @@
                       {"affects": "entries.forces.recursive.17e9-cbc1-1e06-b609", "field": "hidden", "scope": "roster", "type": "set", "value": true},
                       {"affects": "17e9-cbc1-1e06-b609", "field": "category", "scope": "force", "type": "add", "value": "f382-bc06-2134-a02e"}
                     ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "9c10-ca06-4c3d-bc30",
+                    "description": "• Haemonculus units become Limited: 3 per Detachment instead of Limited: 1 Per detachment.\n• You gain access to Urien Rakarth below.\n• You may field Grotesque units as Troops choices, but they gain the Support Squad special rule.\n• Any Coven unit in your army may purchase Hardened Chitin for 3pts per model. It confers a 4+ Armour Save.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "7557-2c77-271e-6b66",
+                    "description": "• Your army may only include units with the Coven or Mercenary Keywords.\n• Your army must include 1 Haemonclus or Urien Rakarth. If Urien Rakarth is in your army, he must be your Warlord.\n• Your army must include 2 Wracks units and 1 Grotesque unit.",
+                    "hidden": false
                   }
                 ]
               }

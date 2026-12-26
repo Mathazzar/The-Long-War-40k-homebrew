@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 3,
     "library": false,
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "AdaptivePhysiology", "id": "cd3a-500c-6521-abb6", "hidden": true},
@@ -1616,6 +1616,234 @@
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "b14f-7453-3776-7638", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "4661-eca6-6bbb-638a", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "1f2f-6742-09fc-5eb5",
+            "hidden": false,
+            "sortIndex": 0,
+            "categoryLinks": [
+              {"name": "Allegiance", "id": "4841-1f1c-bee8-4cdb", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {"name": "Dedicated Transport", "id": "b4af-22ed-8df9-2220", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "1eeb-69cd-33fa-913f",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "dd04-24e5-daf0-1607", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "cce4-c2e2-9ad0-3220",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "41b7-4a7e-b696-f57c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "c18a-4518-da12-594e",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "6b1f-a7b0-1246-c31c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "ec3f-34b6-207e-49e1",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "d9c6-3207-91c1-b8ae", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d74d-ddea-b335-d8da",
+                        "childName": "Feeder Wave",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "d9c6-3207-91c1-b8ae",
+                        "type": "increment",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7212-ae7b-bd0a-69e5",
+                                "childName": "Average (1500 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "a344-db50-458b-6942",
+                                "childName": "Small (1000 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "field": "d9c6-3207-91c1-b8ae",
+                        "type": "increment",
+                        "value": 2,
+                        "conditions": [
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Free Force Organization", "id": "afed-2a6a-28ef-29fd", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"},
+              {
+                "name": "Heavy",
+                "id": "f633-8dcb-4556-627a",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "8af9-3f67-869c-520e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "HQ",
+                "id": "5ab1-03ea-5b1f-308f",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "d33f-ca6b-4615-b514", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "aa32-ddd2-126e-7c41", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "aa32-ddd2-126e-7c41",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Lord of War", "id": "f491-71fa-a686-021f", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {"name": "Rite of War", "id": "7360-42fa-b306-0b4d", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {
+                "name": "Troop",
+                "id": "8206-6b88-ecc3-4198",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "4044-7e98-87a4-3652", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "a70c-e749-6b27-c928", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "4044-7e98-87a4-3652",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "309e-d4f6-1a96-31d7",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "1fac-09c2-fb1b-c4b4",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "92ed-eaa1-ec06-0f9a",
+                    "childName": "Xenos - Tyranids",
+                    "field": "forces",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "forceEntryLinks": [
           {
             "name": "Allied Detatchment",
@@ -1644,33 +1872,6 @@
                         "value": 1
                       }
                     ]
-                  }
-                ]
-              }
-            ]
-          },
-          {
-            "name": "Crusade Detatchment",
-            "id": "1f2f-6742-09fc-5eb5",
-            "hidden": false,
-            "sortIndex": 0,
-            "targetId": "b8df-5edd-1a96-7abf",
-            "type": "forceEntry",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "92ed-eaa1-ec06-0f9a",
-                    "childName": "Xenos - Tyranids",
-                    "field": "forces",
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
                   }
                 ]
               }
@@ -2469,6 +2670,20 @@
                       {"affects": "entries.forces.recursive.dfdf-01bf-9824-3434", "field": "add-info", "scope": "force", "type": "add", "value": "f6e5-a558-a82c-5982"}
                     ]
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "5e26-2d8d-b2fc-4bf7",
+                    "description": "● You may take Von Ryans Leapers as Troops choices.\n● Genestealer Brood units gain the Deep Strike special rule.\n● You may include 1 Lictor in your army without taking up a Force Organization Slot for each Troops choice in your army.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "e1fc-b32f-8136-fa64",
+                    "description": "● Your army must include at least 2 Genestealer Brood units.\n● Your army warlord must be a Broodlord.\n● Your army must include more Vanguard Keyword units than Assault or Feeder Keyword units.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -2486,6 +2701,20 @@
                       {"affects": "entries.forces.recursive.4e5f-994d-8fbf-50ba", "field": "add-info", "scope": "force", "type": "add", "value": "afef-1361-8dda-9d33"},
                       {"field": "category", "scope": "force", "type": "add", "value": "d3f4-92e4-629e-b9ce"}
                     ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "bb70-1035-58fe-6b4f",
+                    "description": "● At the start of each of your Movement Phases, Hormagaunt units in your army regain D3 lost models.\n● Tyranid Monster type units in your army gain the Outflank Special rule.\n● Once per game, you can summon 1 Spore Mine or Mucolid Spore unit. That unit arrives via the Deep Strike special rule automatically with no deviation.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "3943-3480-bf1d-330a",
+                    "description": "● Your army must include more Assault keyword units than it does Feeder keyword units.\n● Your army must include at least 1 Command keyword units.\n● Your army must include 3 Assault keyword unit for every 1000pts.",
+                    "hidden": false
                   }
                 ]
               },
@@ -2505,6 +2734,20 @@
                       {"affects": "entries.eafa-e544-8b78-0da3", "field": "hidden", "scope": "force", "type": "set", "value": true}
                     ]
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "f713-80b1-d24b-e8a9",
+                    "description": "● You may include an additional Fortification Slot for every 1000pts.\n● You may include Malanthropes as HQ choices.\n● You may include Hive Guard as Troops choices in your army.\n● Sporocysts in your army may be deployed outside of your deployment zone.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "a211-5935-a7f3-252a",
+                    "description": "● You cannot include Vanguard keywords in your army.\n● Your army must include more Feeder Keyword units than Assault Keyword units.\n● One Zoanthrope unit in your army must be upgraded with the Neurothrope upgrade.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -2515,7 +2758,21 @@
                 "page": "20",
                 "publicationId": "845e-2c61-98f7-8572",
                 "type": "upgrade",
-                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "46cf-f8f7-70ef-d12c"}]
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "46cf-f8f7-70ef-d12c"}],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "999e-a102-9f83-0c75",
+                    "description": "● Your army may include Carnifex Broods as Troops choices.\n● You may field Maleceptors as Elites choices.\n● You may field Toxicrene as Elites choices.\n● You may field Haruspex as Elites choices.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "95e7-df71-5e91-448a",
+                    "description": "● Your army must include 2 Monster type units with the Assault Keyword for every 1000pts.\n● Your army must include at least 1 Carnifex Brood.\n● Your warlord must be a Hive Tyrant.",
+                    "hidden": false
+                  }
+                ]
               },
               {
                 "name": "Sky Swarm Assault",
@@ -2525,7 +2782,21 @@
                 "page": "22",
                 "publicationId": "845e-2c61-98f7-8572",
                 "type": "upgrade",
-                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "060a-355e-4e1a-3a9a"}]
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "060a-355e-4e1a-3a9a"}],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "8ca3-4398-b055-a0d0",
+                    "description": "● If the Battle Plan you are using has the Night Fighting rules, those rules are automatically in effect. You may select if the Night Fighting will be Dawn or Dusk.\n● You may field Harpy Broods as Heavy Support Choices.\n● You may field Gargoyles Broods as Troops Choices.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "4290-a30d-4bb9-c495",
+                    "description": "● Your Army must include at least 1 Hive Tyrant with Wings.\n● Your army must include 1 Tyranid Warrior unit with Wings.\n● Your army must include 2 units of Gargoyles.\n● Your army must include more units with the Fly keyword than units without.",
+                    "hidden": false
+                  }
+                ]
               },
               {
                 "name": "Synaptic Nexus",
@@ -2535,7 +2806,21 @@
                 "page": "23",
                 "publicationId": "845e-2c61-98f7-8572",
                 "type": "upgrade",
-                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "47df-cec4-de3b-3c12"}]
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "47df-cec4-de3b-3c12"}],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "d4be-0182-00cd-a2ca",
+                    "description": "• You may field Zoanthropes as Troops choices.\n• You may field Maleceptor as Elites choices.\n• Neurotyrants in your army gain the Warp Blast (see Zoanthropes pg37).",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "4e6b-84aa-2df8-41e7",
+                    "description": "• You must include 2 Hormagaunt units with the Neurogaunt upgrade.\n• You must include 1 Neurotyrant which must be your Warlord.\n• You must include more units with the Synapse special rule than without.",
+                    "hidden": false
+                  }
+                ]
               },
               {
                 "name": "Subterranean Attack wave",
@@ -2545,7 +2830,21 @@
                 "page": "21",
                 "publicationId": "845e-2c61-98f7-8572",
                 "type": "upgrade",
-                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "default-category"}]
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "default-category"}],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "e5da-0970-5ee6-eab7",
+                    "description": "● Trygon units in your army with the Trygon Prime upgrade are HQ choices instead of Fast Attack choices.\n● You may take Trygons as Elite choices instead of Fast Attack Choices.\n● The turn in which a Trygon, Mawloc or Raveners unit arrives from Deep Strike, it gains the benefit of a 4+ Cover Save until the start of the next turn.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "aad6-06f4-5e3a-4fad",
+                    "description": "● Your army must include at least 2 units of Raveners.\n● Your army must include at least 1 Trygon with the Trygon Prime upgrade.\n● Your army must include at least 1 Mawloc.",
+                    "hidden": false
+                  }
+                ]
               }
             ]
           }
