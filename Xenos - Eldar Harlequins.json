@@ -8,7 +8,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "6d0a-fada-b76c-024b",
-    "revision": 4,
+    "revision": 6,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Xenos - Eldar shared rules", "id": "fba9-9664-ad36-0f84", "targetId": "7205-e9d7-ba5c-b84c", "type": "catalogue"}],
     "categoryEntries": [
@@ -247,7 +247,6 @@
       },
       {"name": "Sky Weavers", "id": "16af-8fa7-8d34-819a", "hidden": false},
       {"name": "Void Weaver", "id": "6f7d-628a-3f83-821d", "hidden": false},
-      {"name": "Warlord.", "id": "aff4-f0a5-bc2d-0478", "hidden": false},
       {"name": "Saedath: Cegorach’s Revenge", "id": "88b9-3457-d8c3-80dd", "hidden": false},
       {"name": "Saedath: The Twilight Cavalcade", "id": "ada6-f6ce-506a-293b", "hidden": false},
       {"name": "[Masque of Reapers Mirth]", "id": "da7a-c897-e9fe-b316", "hidden": false},
@@ -275,174 +274,17 @@
       {
         "name": "Crusade Battle Pack",
         "id": "2e20-2d8d-6377-67eb",
+        "childForcesLabel": "Detachment",
         "hidden": false,
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "c76a-9142-a3b8-e58d", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "aab8-65d5-e551-ac9e", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
-          {
-            "name": "Crusade Detatchment",
-            "id": "b898-421c-b710-fca8",
-            "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "b445-3c8a-4a73-ced3", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "84ff-d471-1f78-5dc2", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "c0dd-1995-3cd6-3d79",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "4b80-2b4d-4c57-cac8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "75e0-bc4a-8cf3-b7f3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "75e0-bc4a-8cf3-b7f3",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "20e6-ee75-54f1-8a77",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "c881-20b4-fc7c-f7d4", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "cae3-43b9-bd67-273c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "c881-20b4-fc7c-f7d4",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "703b-392e-f4ca-8cf4", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "2f7c-0e7f-ba8b-80f9",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "ac14-c605-3ff9-91c1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "3152-db82-0506-ba72",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "d0b6-d54c-bbaf-fa0c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "0d5e-8c17-b696-9299",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "8870-80e7-b4e4-27a9", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "a30c-24f0-834f-050b",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "605f-bd69-fa2e-3f52", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "d774-4ded-590f-b6db",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "88ea-0d9b-b054-3098", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "5e90-1520-89a6-b297", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "452c-7a2c-fe52-6e2d", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "ede0-bfad-6932-2804",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "7446-cf01-0050-f4fc",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "3aba-bea1-7937-1842",
-                    "childName": "Xenos - Eldar Harlequins",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "forceEntryLinks": [
           {
             "name": "Allied Detatchment",
             "id": "b516-a4ae-a21a-c6f7",
             "hidden": false,
+            "sortIndex": 1,
             "targetId": "24ec-3d2c-456d-fe9a",
             "type": "forceEntry",
             "modifiers": [
@@ -560,6 +402,33 @@
                         ]
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Crusade Detatchment",
+            "id": "1bec-0646-607d-14d5",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "3aba-bea1-7937-1842",
+                    "childName": "Xenos - Eldar Harlequins",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -808,9 +677,9 @@
                     "type": "and",
                     "modifiers": [
                       {"affects": "entries.recursive.9898-8361-bcc1-d0b9", "field": "add-info", "scope": "force", "type": "add", "value": "7b47-5df7-aa9c-4f63"},
-                      {"affects": "entries.recursive.1f5a-04f4-6ecd-2093", "field": "hidden", "scope": "force", "type": "set", "value": true},
                       {"affects": "entries.recursive.ea46-86bb-77b1-42f1", "field": "add-info", "scope": "force", "type": "add", "value": "7b47-5df7-aa9c-4f63"},
-                      {"field": "category", "scope": "force", "type": "add", "value": "d772-e9c9-eb88-59c5"}
+                      {"field": "category", "scope": "force", "type": "add", "value": "d772-e9c9-eb88-59c5"},
+                      {"field": "category", "scope": "force", "type": "add", "value": "420c-57f1-1719-d125"}
                     ]
                   }
                 ]
@@ -1289,33 +1158,22 @@
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "6947-9ddd-2e01-9787", "field": "hidden", "type": "set", "value": true}]
           },
-          {"name": "Warlord.", "id": "ecfe-2cbd-99cb-ae6e", "hidden": false, "import": true, "targetId": "efd0-b880-7154-68af", "type": "selectionEntry"},
           {
             "name": "Warlord",
             "id": "b55c-8d3a-0f10-1043",
             "hidden": false,
             "import": true,
-            "targetId": "1f5a-04f4-6ecd-2093",
+            "targetId": "383b-52c6-bdf8-3bd5",
             "type": "selectionEntry",
             "modifiers": [
               {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
+                "field": "warning",
+                "type": "add",
+                "value": "{unit} must be your Warlord",
                 "conditionGroups": [
                   {
                     "type": "and",
                     "conditions": [
-                      {
-                        "childId": "efd0-b880-7154-68af",
-                        "childName": "Warlord.",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
                       {
                         "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
@@ -1326,8 +1184,36 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "544d-0eb3-a4ab-4540",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d772-e9c9-eb88-59c5",
+                    "childName": "Saedath: The Heroes Path",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -1597,7 +1483,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 85}],
         "entryLinks": [
-          {"name": "Warlord", "id": "9ab9-80b2-a56d-426c", "hidden": false, "import": true, "targetId": "1f5a-04f4-6ecd-2093", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "9ab9-80b2-a56d-426c", "hidden": false, "import": true, "targetId": "383b-52c6-bdf8-3bd5", "type": "selectionEntry"},
           {
             "name": "Phantasm Psychic Powers",
             "id": "25b1-bded-4c23-bb74",
@@ -2492,34 +2378,40 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 160}],
         "entryLinks": [
           {"name": "Relic", "id": "afe8-3027-410d-eb31", "hidden": false, "import": true, "targetId": "bfc4-a6a0-cb4b-67f0", "type": "selectionEntryGroup"},
-          {"name": "Warlord.", "id": "b714-db41-dcd0-db53", "hidden": false, "targetId": "efd0-b880-7154-68af", "type": "selectionEntry"},
           {"name": "Warlord Trait", "id": "f367-e948-ed02-c16b", "hidden": false, "import": true, "targetId": "3f9e-9fc0-7e4c-4b10", "type": "selectionEntryGroup"},
           {
             "name": "Warlord",
             "id": "3d5b-6fd3-54b2-eb80",
             "hidden": false,
             "import": true,
-            "targetId": "1f5a-04f4-6ecd-2093",
+            "targetId": "383b-52c6-bdf8-3bd5",
             "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d772-e9c9-eb88-59c5",
+                    "childName": "Saedath: The Heroes Path",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "warning",
+                "type": "add",
+                "value": "{unit} must be your Warlord",
                 "conditionGroups": [
                   {
                     "type": "and",
                     "conditions": [
-                      {
-                        "childId": "efd0-b880-7154-68af",
-                        "childName": "Warlord.",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
                       {
                         "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
@@ -2529,6 +2421,17 @@
                         "scope": "force",
                         "shared": true,
                         "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "544d-0eb3-a4ab-4540",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -2826,7 +2729,7 @@
             "id": "ceb5-5310-155a-620f",
             "hidden": false,
             "import": true,
-            "targetId": "1f5a-04f4-6ecd-2093",
+            "targetId": "383b-52c6-bdf8-3bd5",
             "type": "selectionEntry",
             "modifiers": [
               {
@@ -4647,17 +4550,13 @@
         ]
       },
       {
-        "name": "Warlord.",
-        "id": "efd0-b880-7154-68af",
+        "name": "Warlord",
+        "id": "383b-52c6-bdf8-3bd5",
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [
-          {"id": "3c41-b67f-cd39-82ad", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0},
-          {"id": "e465-ce47-1875-9397", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}
-        ],
+        "constraints": [{"id": "6a03-a176-f0ac-779f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
-          {"field": "category", "scope": "unit", "type": "add", "value": "aff4-f0a5-bc2d-0478"},
           {
             "field": "hidden",
             "type": "set",
@@ -4670,25 +4569,33 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "544d-0eb3-a4ab-4540",
-                        "childName": "Warlord",
+                        "childId": "d772-e9c9-eb88-59c5",
+                        "childName": "Saedath: The Heroes Path",
                         "field": "selections",
-                        "includeChildForces": false,
                         "includeChildSelections": false,
-                        "scope": "unit",
+                        "scope": "force",
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
                       },
                       {
-                        "childId": "d772-e9c9-eb88-59c5",
-                        "childName": "Saedath: The Heroes Path",
+                        "childId": "9898-8361-bcc1-d0b9",
+                        "childName": "Solitaire",
                         "field": "selections",
-                        "includeChildForces": false,
                         "includeChildSelections": false,
-                        "scope": "force",
+                        "scope": "unit",
                         "shared": true,
-                        "type": "instanceOf",
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "ea46-86bb-77b1-42f1",
+                        "childName": "Death Jester",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -4696,34 +4603,34 @@
                 ],
                 "conditions": [
                   {
-                    "childId": "d772-e9c9-eb88-59c5",
-                    "childName": "Saedath: The Heroes Path",
+                    "childId": "24ec-3d2c-456d-fe9a",
+                    "childName": "Allied Detatchment",
                     "field": "selections",
-                    "includeChildForces": false,
                     "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "notInstanceOf",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
           },
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
           {
-            "field": "3c41-b67f-cd39-82ad",
-            "type": "set",
-            "value": 1,
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
             "conditions": [
               {
-                "childId": "d772-e9c9-eb88-59c5",
-                "childName": "Saedath: The Heroes Path",
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
                 "field": "selections",
-                "includeChildForces": false,
+                "includeChildForces": true,
                 "includeChildSelections": false,
-                "scope": "force",
+                "scope": "roster",
                 "shared": true,
-                "type": "instanceOf",
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -4743,8 +4650,8 @@
             "id": "df3c-8079-e661-f83e",
             "automatic": true,
             "field": "selections",
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildSelections": false,
+            "scope": "parent",
             "shared": true,
             "type": "max",
             "value": 1

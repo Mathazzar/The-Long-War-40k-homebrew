@@ -8,7 +8,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "3cdc-bfbe-759f-8d6b",
-    "revision": 9,
+    "revision": 11,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "[Klan]", "id": "5ee1-b487-b991-0e62", "hidden": false},
@@ -666,14 +666,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "9448-d81f-ed11-6862",
-                "childName": "Blood Axes",
+                "childId": "eb67-b515-2ae8-89f9",
+                "childName": "[Blood Axes]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -700,154 +700,26 @@
       {"name": "Kult of Speed", "id": "192c-111e-290e-bdec", "hidden": false},
       {"name": "Sneaky Gitz Mob", "id": "6f79-8bb8-5475-94df", "hidden": false},
       {"name": "Squigpede", "id": "5022-2adb-7072-f6a4", "hidden": false},
-      {"name": "Stompa Mob", "id": "2f7d-e624-f772-325f", "hidden": false}
+      {"name": "Stompa Mob", "id": "2f7d-e624-f772-325f", "hidden": false},
+      {"name": "[Bad Moons]", "id": "4e32-12c3-799b-5376", "hidden": false},
+      {"name": "[Death Skullz]", "id": "ce3d-0e7e-1b83-2dd0", "hidden": false}
     ],
     "forceEntries": [
       {
         "name": "Crusade Battle Pack",
         "id": "ae93-24db-5f32-4101",
+        "childForcesLabel": "Detachment",
         "hidden": false,
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "ea35-facd-4600-c3f3", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "abfd-cc77-69d5-1fbe", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
+        "forceEntryLinks": [
           {
             "name": "Crusade Detatchment",
             "id": "706d-9179-8bf5-d3bd",
             "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "520b-e921-f787-8683", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "dc64-75a2-128f-c34b", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "9321-e11d-0824-42ab",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "3398-48a1-365f-a6d7", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "9cf5-5ba8-2494-ab6d", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "9cf5-5ba8-2494-ab6d",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "788e-c57b-082f-5783",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "1517-bf92-e091-3d20", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "da47-7370-5f9d-125e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "1517-bf92-e091-3d20",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "408a-e9bd-93f3-fcfa", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "f691-472b-5875-e4c4",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "cd8d-866b-2a73-9345", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "4c89-886e-612d-76ea",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "9ef3-2e60-4b1d-2f4a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "8ae3-640a-6b55-e8c7",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "7a8b-90e5-c5d9-e3aa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "5baf-5f10-7a41-64a7",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "1f07-fd84-2e6c-3edd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "30b8-0cda-7f28-13e2",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "cfb7-662f-5015-c0e0", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "402b-742a-b821-3d2f", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "1139-9792-e324-e7ca", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "0d14-9d97-ce70-d6b5",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "8c8d-569a-2e13-8a65",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
             "modifiers": [
               {
                 "field": "hidden",
@@ -1179,7 +1051,7 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 115}],
         "entryLinks": [
           {"name": "Machine Rites", "id": "9808-7672-e02c-8601", "hidden": false, "import": true, "targetId": "725e-13ad-f24f-fd74", "type": "selectionEntryGroup"},
-          {"name": "Relic", "id": "94df-5277-0f81-7874", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntry"},
+          {"name": "Relic", "id": "94df-5277-0f81-7874", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntryGroup"},
           {"name": "Warlord Trait", "id": "a3a3-f40d-6e3c-6558", "hidden": false, "import": true, "targetId": "6811-13b0-b926-6e59", "type": "selectionEntryGroup"},
           {"name": "Warlord", "id": "04ed-6664-3dff-bf2f", "hidden": false, "import": true, "targetId": "a1b6-3685-2a30-b520", "type": "selectionEntry"}
         ],
@@ -1901,40 +1773,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "f53a-ca05-f25e-3771-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "f53a-ca05-f25e-3771-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "f53a-ca05-f25e-3771-min", "type": "set", "value": 1}, {"field": "f53a-ca05-f25e-3771-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -1984,40 +1838,22 @@
                 "type": "rule"
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "5af5-d46b-44e0-b699-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "5af5-d46b-44e0-b699-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "5af5-d46b-44e0-b699-min", "type": "set", "value": 1}, {"field": "5af5-d46b-44e0-b699-max", "type": "set", "value": 1}]
               }
             ]
           }
@@ -2043,10 +1879,7 @@
         ],
         "constraints": [{"id": "d44f-aefd-5237-3190", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 600}],
-        "entryLinks": [
-          {"name": "Machine Rites", "id": "af91-2475-78c7-b5a3", "hidden": false, "import": true, "targetId": "725e-13ad-f24f-fd74", "type": "selectionEntryGroup"},
-          {"name": "Relic", "id": "2c01-58ec-2819-2f68", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntry"}
-        ],
+        "entryLinks": [{"name": "Machine Rites", "id": "af91-2475-78c7-b5a3", "hidden": false, "import": true, "targetId": "725e-13ad-f24f-fd74", "type": "selectionEntryGroup"}],
         "infoLinks": [
           {"name": "Super Heavy (x)", "id": "895b-b1a0-8286-b90a", "hidden": false, "targetId": "35dc-0e82-3125-fe6f", "type": "rule"},
           {"name": "Relentless", "id": "3005-66cc-8ba3-6f7a", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
@@ -2783,7 +2616,8 @@
                 "infoLinks": [
                   {"name": "No Muckin About!", "id": "67fd-ba22-542b-9b21", "hidden": false, "targetId": "696e-4321-8f4a-91b0", "type": "rule"},
                   {"name": "Rowdy Fighters", "id": "d472-c797-2b73-98a4", "hidden": false, "targetId": "fe7b-1a10-539f-f56c", "type": "rule"}
-                ]
+                ],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "e71c-b010-98f4-5ff9"}]
               },
               {
                 "name": "Bad Moons",
@@ -2792,6 +2626,7 @@
                 "import": true,
                 "type": "upgrade",
                 "infoLinks": [{"name": "Armed to da Teef", "id": "5217-6507-966a-68cd", "hidden": false, "targetId": "2106-d708-6e27-b053", "type": "rule"}],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "4e32-12c3-799b-5376"}],
                 "rules": [
                   {
                     "name": "Pretentchas Gitz",
@@ -2809,6 +2644,7 @@
                 "import": true,
                 "type": "upgrade",
                 "infoLinks": [{"name": "Smart Boyz", "id": "4b5a-7b07-5416-ffa2", "hidden": false, "targetId": "adea-8d35-6459-42fd", "type": "rule"}],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "eb67-b515-2ae8-89f9"}],
                 "rules": [
                   {"name": "Da Plan Ladz", "id": "2233-9c07-1d82-01c9", "description": "Your army must include at least 1 unit of Kommandos for every 1000pts.", "hidden": false}
                 ]
@@ -2822,7 +2658,8 @@
                 "infoLinks": [
                   {"name": "Lucky Blue Gitz", "id": "64e6-8960-44bd-69bb", "hidden": false, "targetId": "f5b3-e531-9623-0852", "type": "rule"},
                   {"name": "Diz is ours! Zog off!", "id": "1542-86c1-70be-3024", "hidden": false, "targetId": "74f2-6715-ff2b-0880", "type": "rule"}
-                ]
+                ],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "ce3d-0e7e-1b83-2dd0"}]
               },
               {
                 "name": "Evil Sunz",
@@ -2831,7 +2668,10 @@
                 "import": true,
                 "type": "upgrade",
                 "infoLinks": [{"name": "Stunt Driva’s!", "id": "d72e-1b68-a565-9689", "hidden": false, "targetId": "1d54-7528-424c-9148", "type": "rule"}],
-                "modifiers": [{"affects": "entries.recursive.560f-2dca-57fb-5997", "field": "category", "scope": "force", "type": "add", "value": "e2b8-9ff5-22c8-934c"}],
+                "modifiers": [
+                  {"affects": "entries.recursive.560f-2dca-57fb-5997", "field": "category", "scope": "force", "type": "add", "value": "e2b8-9ff5-22c8-934c"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "2074-5adf-d16b-c280"}
+                ],
                 "rules": [
                   {
                     "name": "Gotta go Fasta",
@@ -2850,7 +2690,8 @@
                 "infoLinks": [
                   {"name": "Savage Ferocity", "id": "d8a3-0197-5e88-c7a9", "hidden": false, "targetId": "d25b-84a8-7bfc-df1a", "type": "rule"},
                   {"name": "Da Old Ways", "id": "2059-3fe0-adf6-96b3", "hidden": false, "targetId": "dc31-0597-3a54-a994", "type": "rule"}
-                ]
+                ],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "7773-d277-f242-7f94"}]
               }
             ]
           }
@@ -2875,7 +2716,7 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 95}],
         "entryLinks": [
           {"name": "Warlord Trait", "id": "241c-faa8-614f-b1e1", "hidden": false, "import": true, "targetId": "6811-13b0-b926-6e59", "type": "selectionEntryGroup"},
-          {"name": "Relic", "id": "1a66-a0a1-61ed-76f4", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntry"},
+          {"name": "Relic", "id": "1a66-a0a1-61ed-76f4", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntryGroup"},
           {"name": "Warlord", "id": "0cfc-19b8-4662-e04d", "hidden": false, "import": true, "targetId": "a1b6-3685-2a30-b520", "type": "selectionEntry"}
         ],
         "infoLinks": [
@@ -3119,7 +2960,7 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 100}],
         "entryLinks": [
           {"name": "Warlord Trait", "id": "bf3d-c1bf-360e-049f", "hidden": false, "import": true, "targetId": "6811-13b0-b926-6e59", "type": "selectionEntryGroup"},
-          {"name": "Relic", "id": "027c-a325-9990-73ad", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntry"},
+          {"name": "Relic", "id": "027c-a325-9990-73ad", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntryGroup"},
           {"name": "Warlord", "id": "688f-2473-d843-8b4e", "hidden": false, "import": true, "targetId": "a1b6-3685-2a30-b520", "type": "selectionEntry"}
         ],
         "infoLinks": [
@@ -3290,7 +3131,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 40}],
         "entryLinks": [
-          {"name": "Relic", "id": "7eac-a372-6ebe-202d", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntry"},
+          {"name": "Relic", "id": "7eac-a372-6ebe-202d", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntryGroup"},
           {"name": "Warlord Trait", "id": "ce63-009a-dc50-f66c", "hidden": false, "import": true, "targetId": "6811-13b0-b926-6e59", "type": "selectionEntryGroup"},
           {"name": "Warlord", "id": "9d9a-f6ea-a9ba-e44e", "hidden": false, "import": true, "targetId": "a1b6-3685-2a30-b520", "type": "selectionEntry"}
         ],
@@ -3851,7 +3692,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 70}],
         "entryLinks": [
-          {"name": "Relic", "id": "dfdb-d544-f379-58b0", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntry"},
+          {"name": "Relic", "id": "dfdb-d544-f379-58b0", "hidden": false, "import": true, "targetId": "e114-12e7-f9a2-009c", "type": "selectionEntryGroup"},
           {"name": "Machine Rites", "id": "e7b2-1d6a-d835-cb95", "hidden": false, "import": true, "targetId": "725e-13ad-f24f-fd74", "type": "selectionEntryGroup"},
           {"name": "Warlord Trait", "id": "e30a-a65e-e19c-d16b", "hidden": false, "import": true, "targetId": "6811-13b0-b926-6e59", "type": "selectionEntryGroup"},
           {"name": "Warlord", "id": "0046-4244-bcc4-72fc", "hidden": false, "import": true, "targetId": "a1b6-3685-2a30-b520", "type": "selectionEntry"}
@@ -4060,14 +3901,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "e573-222d-df6b-a830",
-                "childName": "Goffs",
+                "childId": "e71c-b010-98f4-5ff9",
+                "childName": "[Goffs]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4235,40 +4076,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "98e0-476f-ed0d-7e56-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "98e0-476f-ed0d-7e56-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "98e0-476f-ed0d-7e56-min", "type": "set", "value": 1}, {"field": "98e0-476f-ed0d-7e56-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -4319,14 +4142,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "e573-222d-df6b-a830",
-                "childName": "Goffs",
+                "childId": "e71c-b010-98f4-5ff9",
+                "childName": "[Goffs]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4361,40 +4184,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "7aa9-4898-886e-6e3a-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "7aa9-4898-886e-6e3a-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "7aa9-4898-886e-6e3a-min", "type": "set", "value": 1}, {"field": "7aa9-4898-886e-6e3a-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -4608,14 +4413,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "9448-d81f-ed11-6862",
-                "childName": "Blood Axes",
+                "childId": "eb67-b515-2ae8-89f9",
+                "childName": "[Blood Axes]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4651,40 +4456,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "5f79-d10d-442e-ad69-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "5f79-d10d-442e-ad69-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "5f79-d10d-442e-ad69-min", "type": "set", "value": 1}, {"field": "5f79-d10d-442e-ad69-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -4841,14 +4628,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "dfda-6383-ec41-ae5e",
-                "childName": "Evil Sunz",
+                "childId": "2074-5adf-d16b-c280",
+                "childName": "[Evil Sunz]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -4884,40 +4671,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "2b42-1f2a-f543-c255-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "2b42-1f2a-f543-c255-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "2b42-1f2a-f543-c255-min", "type": "set", "value": 1}, {"field": "2b42-1f2a-f543-c255-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -5102,40 +4871,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "94ef-9c9c-a9e7-ca51-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "94ef-9c9c-a9e7-ca51-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "94ef-9c9c-a9e7-ca51-min", "type": "set", "value": 1}, {"field": "94ef-9c9c-a9e7-ca51-max", "type": "set", "value": 1}]
               }
             ]
           },
@@ -5159,14 +4910,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "c148-aad0-3d7a-7b36",
-                "childName": "Snake Bites",
+                "childId": "7773-d277-f242-7f94",
+                "childName": "[Snake Bites]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -5338,14 +5089,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "c148-aad0-3d7a-7b36",
-                "childName": "Snake Bites",
+                "childId": "7773-d277-f242-7f94",
+                "childName": "[Snake Bites]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -5469,40 +5220,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "bbae-4ab5-5241-fc9a",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "1214-9450-95c5-7237",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "bbae-4ab5-5241-fc9a", "type": "set", "value": 1}, {"field": "1214-9450-95c5-7237", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -5559,14 +5292,14 @@
             "value": true,
             "conditions": [
               {
-                "childId": "e573-222d-df6b-a830",
-                "childName": "Goffs",
+                "childId": "e71c-b010-98f4-5ff9",
+                "childName": "[Goffs]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -5601,40 +5334,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "8ba5-4bc9-8d14-25de",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "da73-92e8-6d36-176a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
-                    "scope": "parent",
+                    "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "67ca-68fc-7a85-cc98",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "da73-92e8-6d36-176a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "8ba5-4bc9-8d14-25de", "type": "set", "value": 1}, {"field": "67ca-68fc-7a85-cc98", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -13244,14 +12959,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "c148-aad0-3d7a-7b36",
-                    "childName": "Snake Bites",
+                    "childId": "7773-d277-f242-7f94",
+                    "childName": "[Snake Bites]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13271,14 +12986,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "e573-222d-df6b-a830",
-                    "childName": "Goffs",
+                    "childId": "e71c-b010-98f4-5ff9",
+                    "childName": "[Goffs]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13298,14 +13013,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "9dca-8e74-04e1-27a7",
-                    "childName": "Bad Moons",
+                    "childId": "4e32-12c3-799b-5376",
+                    "childName": "[Bad Moons]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13325,14 +13040,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "dfda-6383-ec41-ae5e",
-                    "childName": "Evil Sunz",
+                    "childId": "2074-5adf-d16b-c280",
+                    "childName": "[Evil Sunz]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13352,14 +13067,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "470b-f990-708f-6f06",
-                    "childName": "Death Skullz",
+                    "childId": "ce3d-0e7e-1b83-2dd0",
+                    "childName": "[Death Skullz]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13379,14 +13094,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "9448-d81f-ed11-6862",
-                    "childName": "Blood Axes",
+                    "childId": "eb67-b515-2ae8-89f9",
+                    "childName": "[Blood Axes]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -13919,317 +13634,6 @@
         "constraints": [{"id": "0865-5f07-bf4c-7cb5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
         "rules": [{"name": "Force Field", "id": "f379-81c2-e96e-e067", "description": "A model with this Wargear has a 5+ Invulnerable save.", "hidden": false, "page": ""}]
-      },
-      {
-        "name": "Relic",
-        "id": "e114-12e7-f9a2-009c",
-        "collapsible": true,
-        "hidden": false,
-        "import": true,
-        "page": "",
-        "type": "upgrade",
-        "constraints": [
-          {"id": "1df3-ca21-7481-5fd7-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "1df3-ca21-7481-5fd7-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-        ],
-        "entryLinks": [
-          {
-            "name": "Relics",
-            "id": "66ba-95cb-373a-0bcf",
-            "hidden": false,
-            "import": true,
-            "targetId": "99d6-0f88-4709-a6b2",
-            "type": "selectionEntryGroup",
-            "selectionEntries": [
-              {
-                "name": "Da Dead Shint Shoota",
-                "id": "1919-f97a-fade-eafd",
-                "hidden": false,
-                "import": true,
-                "page": "9",
-                "publicationId": "3cdc-bfbe-759f-8d6b",
-                "type": "upgrade",
-                "constraints": [
-                  {"id": "da35-165c-3133-e328", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1},
-                  {
-                    "id": "f7bf-4d7b-23ab-ff36",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "message": "{parent} must have a shoota or kustom shoota equipped to take {this}",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 0
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
-                "modifiers": [
-                  {
-                    "field": "f7bf-4d7b-23ab-ff36",
-                    "type": "set",
-                    "value": 1,
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "c871-832b-6574-8e04",
-                            "childName": "Power Klaw and Kustom Shoota",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "4b67-bb25-bba6-f3ee",
-                            "childName": "Shoota",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "8a6f-0a27-f339-2c89",
-                            "childName": "Kustom Shoota",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "9a8f-08ad-0184-d414",
-                            "childName": "Shoota and Close Combat Weapon",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          },
-                          {
-                            "childId": "c871-832b-6574-8e04",
-                            "childName": "Power Klaw and Kustom Shoota",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "unit",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Da Dead Shiny Shoota",
-                    "id": "0bed-f7c0-347b-cbc0",
-                    "hidden": false,
-                    "typeId": "4425-e2ff-1ce0-83c1",
-                    "typeName": "Ranged Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
-                      {"name": "A", "$text": "6", "typeId": "0048-3de8-a98b-d7dd"},
-                      {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
-                      {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
-                      {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
-                      {"name": "Rules", "$text": "Linked", "typeId": "ba87-19e9-d692-6e30"}
-                    ]
-                  }
-                ],
-                "rules": [{"name": "Da Dead Shint Shoota", "id": "fa6c-4419-d0d1-b8b8", "description": "may exchange its Shoota or Kustom Shoota for this relic", "hidden": false}]
-              },
-              {
-                "name": "Da Krushin Armour",
-                "id": "bb10-b113-743d-73cc",
-                "hidden": false,
-                "import": true,
-                "page": "10",
-                "publicationId": "3cdc-bfbe-759f-8d6b",
-                "type": "upgrade",
-                "constraints": [{"id": "6926-cd02-5bd5-4049", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 25}],
-                "modifiers": [{"affects": "entries.recursive.profiles.Unit", "field": "c9ff-af68-092c-c4b3", "scope": "unit", "type": "set", "value": "2"}],
-                "rules": [
-                  {
-                    "name": "Da Krushin Armour",
-                    "id": "679d-9230-e879-4591",
-                    "description": "A model equipped with this Relic gains the Hammer of Wrath (3) special rule and a 2+ Armour Save. Once per game, a model with this Relic can re-roll a failed Charge roll.",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "The Super Cybork Body",
-                "id": "1904-e168-b068-2aa9",
-                "hidden": false,
-                "import": true,
-                "page": "9",
-                "publicationId": "3cdc-bfbe-759f-8d6b",
-                "type": "upgrade",
-                "constraints": [
-                  {
-                    "id": "ee2d-4f72-c3cd-6c99",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": true,
-                    "scope": "force",
-                    "shared": true,
-                    "type": "max",
-                    "value": 1
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
-                "rules": [
-                  {
-                    "name": "The Super Cybork Body",
-                    "id": "a084-6cd9-e77b-e322",
-                    "description": "A model equipped with this Relic gains the Feel no Pain (4+) special rule.",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Headwoppa’s Killchoppa",
-                "id": "4ec8-b62b-795c-5cfb",
-                "hidden": false,
-                "import": true,
-                "page": "9",
-                "publicationId": "3cdc-bfbe-759f-8d6b",
-                "type": "upgrade",
-                "constraints": [
-                  {"id": "714a-2fac-6410-9936", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1},
-                  {
-                    "id": "fabf-e083-94af-9be0",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "message": "{parent} must have a big choppa equipped to take {this}",
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "max",
-                    "value": 0
-                  }
-                ],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
-                "modifiers": [
-                  {
-                    "field": "fabf-e083-94af-9be0",
-                    "type": "set",
-                    "value": 1,
-                    "conditions": [
-                      {
-                        "childId": "e31a-0240-6bc0-0d29",
-                        "childName": "Big Choppa",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "profiles": [
-                  {
-                    "name": "Headwoppa’s Killchoppa",
-                    "id": "361d-a9cf-9d2c-9d49",
-                    "hidden": false,
-                    "typeId": "8fa1-1cd9-5ae1-0e93",
-                    "typeName": "Melee Weapons",
-                    "characteristics": [
-                      {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
-                      {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
-                      {"name": "Strength", "$text": "+2", "typeId": "a10f-8fce-fc56-cafc"},
-                      {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
-                      {"name": "Rules", "$text": "Master-Crafted, Swift Strike", "typeId": "cc29-b1e7-88e5-c90f"}
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Da Fixer Upperz",
-                "id": "c9b6-cc8c-139a-9538",
-                "hidden": false,
-                "import": true,
-                "page": "9",
-                "publicationId": "3cdc-bfbe-759f-8d6b",
-                "type": "upgrade",
-                "constraints": [{"id": "acb4-7004-5cbc-dea9", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
-                "entryLinks": [
-                  {
-                    "name": "Machine Rites",
-                    "id": "346c-bf16-a0af-4274",
-                    "hidden": false,
-                    "import": true,
-                    "targetId": "725e-13ad-f24f-fd74",
-                    "type": "selectionEntryGroup",
-                    "modifiers": [
-                      {
-                        "field": "hidden",
-                        "type": "set",
-                        "value": true,
-                        "conditions": [
-                          {
-                            "childId": "6b3b-eb7a-a56b-0aa2",
-                            "childName": "TP",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "unit",
-                            "shared": true,
-                            "type": "instanceOf",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                ],
-                "modifierGroups": [
-                  {
-                    "type": "and",
-                    "modifiers": [{"affects": "self.entries.recursive.4e5d-faf2-2d62-c81c", "field": "cbdc-411c-cf55-3186", "scope": "unit", "type": "set", "value": 0}]
-                  }
-                ],
-                "rules": [
-                  {
-                    "name": "Da Fixer Upperz",
-                    "id": "3cf5-02a2-0f7c-e633",
-                    "description": "A model equipped with this Relic gains the Battle-Smith (1) special rule and knows the I Can Fix It! Machine Rite. If the bearer already has the Battle-Smith (x) special rule, increase the value of (x) by 1.",
-                    "hidden": false
-                  }
-                ]
-              },
-              {
-                "name": "Da Lucky Stikk",
-                "id": "1328-0636-245d-be85",
-                "hidden": false,
-                "import": true,
-                "page": "9",
-                "publicationId": "3cdc-bfbe-759f-8d6b",
-                "type": "upgrade",
-                "constraints": [{"id": "383b-a439-f5dc-5b8a", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
-                "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
-                "rules": [
-                  {
-                    "name": "Da Lucky Stikk",
-                    "id": "483f-4122-fd2f-ff0a",
-                    "description": "A model equipped with this Relic may re-roll 1 Hit Roll, Wound Roll, Penetration Roll or Save Roll per Phase.",
-                    "hidden": false
-                  }
-                ]
-              }
-            ]
-          }
-        ]
       },
       {
         "name": "Fightin Juice",
@@ -17016,7 +16420,7 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "659a-5137-28cd-1f43",
+                        "childId": "5022-2adb-7072-f6a4",
                         "childName": "Squigpede",
                         "field": "selections",
                         "includeChildSelections": false,
@@ -17050,6 +16454,24 @@
                     "value": 1
                   }
                 ]
+              }
+            ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
               }
             ]
           }
@@ -17801,6 +17223,312 @@
             "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}]
           },
           {"name": "Skorcha", "id": "e3c1-e45f-62de-7ec0", "hidden": false, "import": true, "targetId": "c67c-8857-f466-8968", "type": "selectionEntry"}
+        ]
+      },
+      {
+        "name": "Relic",
+        "id": "e114-12e7-f9a2-009c",
+        "collapsible": true,
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "0a89-2b2a-65a2-e4bf",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "selectionEntries": [
+          {
+            "name": "Da Dead Shint Shoota",
+            "id": "7fe1-034a-c643-4f32",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "3cdc-bfbe-759f-8d6b",
+            "type": "upgrade",
+            "constraints": [
+              {"id": "ed8f-6aef-c629-9e47", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1},
+              {
+                "id": "fbdf-0054-5d94-890e",
+                "field": "selections",
+                "includeChildSelections": false,
+                "message": "{parent} must have a shoota or kustom shoota equipped to take {this}",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 0
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "modifiers": [
+              {
+                "field": "fbdf-0054-5d94-890e",
+                "type": "set",
+                "value": 1,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "c871-832b-6574-8e04",
+                        "childName": "Power Klaw and Kustom Shoota",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "4b67-bb25-bba6-f3ee",
+                        "childName": "Shoota",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "8a6f-0a27-f339-2c89",
+                        "childName": "Kustom Shoota",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "9a8f-08ad-0184-d414",
+                        "childName": "Shoota and Close Combat Weapon",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c871-832b-6574-8e04",
+                        "childName": "Power Klaw and Kustom Shoota",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Da Dead Shiny Shoota",
+                "id": "7bdd-ea0a-abdf-0e10",
+                "hidden": false,
+                "typeId": "4425-e2ff-1ce0-83c1",
+                "typeName": "Ranged Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Assault", "typeId": "96e6-b391-984f-0904"},
+                  {"name": "A", "$text": "6", "typeId": "0048-3de8-a98b-d7dd"},
+                  {"name": "Range", "$text": "18", "typeId": "83a1-168d-3aa3-97f8"},
+                  {"name": "Strength", "$text": "5", "typeId": "4e85-0d56-33e2-acca"},
+                  {"name": "AP", "$text": "5", "typeId": "1fa3-547b-b56c-c34e"},
+                  {"name": "Rules", "$text": "Linked", "typeId": "ba87-19e9-d692-6e30"}
+                ]
+              }
+            ],
+            "rules": [{"name": "Da Dead Shint Shoota", "id": "54e0-4333-cc08-d821", "description": "may exchange its Shoota or Kustom Shoota for this relic", "hidden": false}]
+          },
+          {
+            "name": "Da Fixer Upperz",
+            "id": "bb20-d8d1-16c7-c577",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "3cdc-bfbe-759f-8d6b",
+            "type": "upgrade",
+            "constraints": [{"id": "68a7-a199-1fa0-9188", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 20}],
+            "entryLinks": [
+              {
+                "name": "Machine Rites",
+                "id": "5e6f-eed7-2f44-e574",
+                "hidden": false,
+                "import": true,
+                "targetId": "725e-13ad-f24f-fd74",
+                "type": "selectionEntryGroup",
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "6b3b-eb7a-a56b-0aa2",
+                        "childName": "TP",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "modifierGroups": [
+              {
+                "type": "and",
+                "modifiers": [{"affects": "self.entries.recursive.4e5d-faf2-2d62-c81c", "field": "cbdc-411c-cf55-3186", "scope": "unit", "type": "set", "value": 0}]
+              }
+            ],
+            "rules": [
+              {
+                "name": "Da Fixer Upperz",
+                "id": "dc11-5269-a1ce-2494",
+                "description": "A model equipped with this Relic gains the Battle-Smith (1) special rule and knows the I Can Fix It! Machine Rite. If the bearer already has the Battle-Smith (x) special rule, increase the value of (x) by 1.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Da Krushin Armour",
+            "id": "9947-d74f-b697-c6b8",
+            "hidden": false,
+            "import": true,
+            "page": "10",
+            "publicationId": "3cdc-bfbe-759f-8d6b",
+            "type": "upgrade",
+            "constraints": [{"id": "b236-181d-d251-c1c1", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 25}],
+            "modifiers": [{"affects": "entries.recursive.profiles.Unit", "field": "c9ff-af68-092c-c4b3", "scope": "unit", "type": "set", "value": "2"}],
+            "rules": [
+              {
+                "name": "Da Krushin Armour",
+                "id": "e996-c5e5-cd55-73f9",
+                "description": "A model equipped with this Relic gains the Hammer of Wrath (3) special rule and a 2+ Armour Save. Once per game, a model with this Relic can re-roll a failed Charge roll.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Da Lucky Stikk",
+            "id": "5baa-4d4f-a248-58dd",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "3cdc-bfbe-759f-8d6b",
+            "type": "upgrade",
+            "constraints": [{"id": "9ebb-dc6f-29ee-69b1", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1}],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 5}],
+            "rules": [
+              {
+                "name": "Da Lucky Stikk",
+                "id": "beff-c7a0-bacd-0167",
+                "description": "A model equipped with this Relic may re-roll 1 Hit Roll, Wound Roll, Penetration Roll or Save Roll per Phase.",
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "name": "Headwoppa’s Killchoppa",
+            "id": "ad7c-b16e-5ebe-1c39",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "3cdc-bfbe-759f-8d6b",
+            "type": "upgrade",
+            "constraints": [
+              {"id": "156e-9caa-4cb4-a671", "field": "selections", "includeChildSelections": true, "scope": "force", "shared": true, "type": "max", "value": 1},
+              {
+                "id": "ccdb-2005-a0d2-1578",
+                "field": "selections",
+                "includeChildSelections": false,
+                "message": "{parent} must have a big choppa equipped to take {this}",
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 0
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+            "modifiers": [
+              {
+                "field": "ccdb-2005-a0d2-1578",
+                "type": "set",
+                "value": 1,
+                "conditions": [
+                  {
+                    "childId": "e31a-0240-6bc0-0d29",
+                    "childName": "Big Choppa",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "unit",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ],
+            "profiles": [
+              {
+                "name": "Headwoppa’s Killchoppa",
+                "id": "4784-c92b-3abc-6d32",
+                "hidden": false,
+                "typeId": "8fa1-1cd9-5ae1-0e93",
+                "typeName": "Melee Weapons",
+                "characteristics": [
+                  {"name": "Type", "$text": "Melee", "typeId": "ebe7-bb49-849c-9994"},
+                  {"name": "Range", "$text": "Melee", "typeId": "181e-655a-ab11-3e00"},
+                  {"name": "Strength", "$text": "+2", "typeId": "a10f-8fce-fc56-cafc"},
+                  {"name": "AP", "$text": "2", "typeId": "65af-3e5a-1d24-5a74"},
+                  {"name": "Rules", "$text": "Master-Crafted, Swift Strike", "typeId": "cc29-b1e7-88e5-c90f"}
+                ]
+              }
+            ]
+          },
+          {
+            "name": "The Super Cybork Body",
+            "id": "714c-03fd-2299-ca1d",
+            "hidden": false,
+            "import": true,
+            "page": "9",
+            "publicationId": "3cdc-bfbe-759f-8d6b",
+            "type": "upgrade",
+            "constraints": [
+              {
+                "id": "799b-4892-a875-2cc1",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
+            "rules": [
+              {
+                "name": "The Super Cybork Body",
+                "id": "eec3-9457-4fdb-50a1",
+                "description": "A model equipped with this Relic gains the Feel no Pain (4+) special rule.",
+                "hidden": false
+              }
+            ]
+          }
         ]
       }
     ]

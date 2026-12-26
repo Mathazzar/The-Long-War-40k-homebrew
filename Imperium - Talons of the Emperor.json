@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "dc2f-4748-e72e-f22e",
-    "revision": 8,
+    "revision": 10,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "ebc0-ca6c-2f5c-465b", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -65,7 +65,31 @@
           }
         ]
       },
-      {"name": "Shield Captain", "id": "9fa3-ff5a-3f7f-2be5", "hidden": false},
+      {
+        "name": "Shield Captain",
+        "id": "9fa3-ff5a-3f7f-2be5",
+        "hidden": false,
+        "constraints": [{"id": "857b-e5c4-47c6-b231", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}],
+        "modifiers": [
+          {
+            "field": "857b-e5c4-47c6-b231",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "5a6e-ef9d-8933-abe0",
+                "childName": "The Kataphrktoi",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {"name": "Knight-Centura", "id": "1639-0fdf-2a86-9b14", "hidden": false},
       {
         "name": "Sisters of Silence",
@@ -397,7 +421,6 @@
       {"name": "Expurgators", "id": "3ba3-8b20-e419-caa3", "hidden": false},
       {"name": "Orion Assault Dropship", "id": "f38d-e7b5-ada5-1ff3", "hidden": false},
       {"name": "Ares Gunship", "id": "09a6-3cda-017c-dc8b", "hidden": false},
-      {"name": "Warlord.", "id": "93c0-5de8-cfae-e8ed", "hidden": false},
       {"name": "Chamber of Judgement", "id": "0297-9304-ffef-6b24", "hidden": false},
       {"name": "Chamber of Oblivion", "id": "58f1-7e65-a72b-44b7", "hidden": false},
       {"name": "Chamber of Vigilance", "id": "2e68-4ebc-ebe5-3448", "hidden": false},
@@ -409,174 +432,17 @@
       {
         "name": "Crusade Battle Pack",
         "id": "03c6-f809-a12b-8843",
+        "childForcesLabel": "Detachment",
         "hidden": false,
         "import": false,
         "categoryLinks": [{"name": "Configuration", "id": "1368-33cb-fef2-d45b", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
         "constraints": [{"id": "4ab3-6e5c-f641-00a7", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
-        "forceEntries": [
-          {
-            "name": "Crusade Detatchment",
-            "id": "7d87-41ce-74f4-466f",
-            "hidden": false,
-            "categoryLinks": [
-              {"name": "Rite of War", "id": "37e1-a877-63d5-447f", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
-              {"name": "Allegiance", "id": "5374-61fa-dba9-60ca", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
-              {
-                "name": "HQ",
-                "id": "bd7c-6bdd-c39f-9334",
-                "hidden": false,
-                "targetId": "32ec-1b0c-3325-937c",
-                "tracked": true,
-                "constraints": [
-                  {"id": "16f4-8ece-875b-57f8", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
-                  {"id": "f578-9da0-1100-7283", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
-                ],
-                "modifiers": [
-                  {
-                    "field": "f578-9da0-1100-7283",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "56bb-ccc5-5fb7-3101",
-                        "childName": "SSHQ",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {
-                "name": "Troop",
-                "id": "1f41-7560-09e5-a315",
-                "hidden": false,
-                "targetId": "9f3a-4892-68dc-2701",
-                "tracked": true,
-                "constraints": [
-                  {"id": "89b1-cdfa-f0ce-6558", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
-                  {"id": "0d84-c965-ac0e-48d2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
-                ],
-                "modifiers": [
-                  {
-                    "field": "89b1-cdfa-f0ce-6558",
-                    "type": "increment",
-                    "value": 1,
-                    "repeats": [
-                      {
-                        "childId": "b083-5347-5eda-25b2",
-                        "childName": "SST",
-                        "field": "selections",
-                        "includeChildSelections": true,
-                        "repeats": 1,
-                        "roundUp": false,
-                        "scope": "force",
-                        "shared": true,
-                        "value": 1
-                      }
-                    ]
-                  }
-                ]
-              },
-              {"name": "Dedicated Transport", "id": "cf31-9925-6167-ad32", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
-              {
-                "name": "Elite",
-                "id": "7a86-1b95-a467-1541",
-                "hidden": false,
-                "targetId": "f907-c80d-2520-e7f7",
-                "tracked": true,
-                "constraints": [{"id": "8ebb-ca52-fb7a-47bc", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
-              },
-              {
-                "name": "Fast",
-                "id": "880b-36bc-5d48-468c",
-                "hidden": false,
-                "targetId": "d22f-83a4-1032-2783",
-                "tracked": true,
-                "constraints": [{"id": "673b-6499-4cc9-7969", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Heavy",
-                "id": "e028-0c35-cb9e-6290",
-                "hidden": false,
-                "targetId": "c831-e8d6-bb33-52b3",
-                "tracked": true,
-                "constraints": [{"id": "7308-f028-3430-df78", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
-              },
-              {
-                "name": "Flyer",
-                "id": "c9ca-c24d-b94d-3348",
-                "hidden": false,
-                "targetId": "2285-8753-500e-a8f0",
-                "tracked": true,
-                "constraints": [{"id": "f2b4-ee9d-995b-550c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {
-                "name": "Fortification",
-                "id": "6500-d0f7-4f65-3682",
-                "hidden": false,
-                "targetId": "afd1-1404-6ffb-02d8",
-                "tracked": true,
-                "constraints": [{"id": "98d2-01bc-508a-53b1", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
-              },
-              {"name": "Lord of War", "id": "4dab-6f97-8525-2070", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
-              {"name": "Free Force Organization", "id": "d2e1-565e-51ca-c6a5", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
-            ],
-            "constraints": [
-              {
-                "id": "e70f-6110-f5e5-0106",
-                "automatic": true,
-                "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
-                "scope": "roster",
-                "shared": true,
-                "type": "min",
-                "value": 1
-              },
-              {
-                "id": "7482-1eed-f079-18f7",
-                "automatic": true,
-                "field": "forces",
-                "includeChildForces": true,
-                "includeChildSelections": false,
-                "scope": "roster",
-                "shared": true,
-                "type": "max",
-                "value": 1
-              }
-            ],
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "6dd6-ae0e-57c0-a5f7",
-                    "childName": "Imperium - Talons of the Emperor",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "primary-catalogue",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
-        ],
         "forceEntryLinks": [
           {
             "name": "Allied Detatchment",
             "id": "a567-1158-10e5-f90f",
             "hidden": false,
+            "sortIndex": 1,
             "targetId": "24ec-3d2c-456d-fe9a",
             "type": "forceEntry",
             "modifiers": [
@@ -639,6 +505,33 @@
                         "value": 1
                       }
                     ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Crusade Detatchment",
+            "id": "7d87-41ce-74f4-466f",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6dd6-ae0e-57c0-a5f7",
+                    "childName": "Imperium - Talons of the Emperor",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -850,9 +743,10 @@
                   {
                     "type": "and",
                     "modifiers": [
-                      {"affects": "self.entries.forces.recursive.unit", "field": "hidden", "scope": "roster", "type": "set", "value": true},
-                      {"affects": "self.entries.forces.recursive.f917-2287-ecc5-67fa", "field": "hidden", "scope": "roster", "type": "set", "value": false},
-                      {"field": "category", "scope": "force", "type": "add", "value": "0297-9304-ffef-6b24"}
+                      {"affects": "entries.unit", "field": "hidden", "scope": "force", "type": "set", "value": true},
+                      {"affects": "entries.f917-2287-ecc5-67fa", "field": "hidden", "scope": "force", "type": "set", "value": false},
+                      {"field": "category", "scope": "force", "type": "add", "value": "0297-9304-ffef-6b24"},
+                      {"field": "category", "scope": "force", "type": "add", "value": "420c-57f1-1719-d125"}
                     ]
                   }
                 ]
@@ -865,7 +759,70 @@
                 "page": "15",
                 "publicationId": "dc2f-4748-e72e-f22e",
                 "type": "upgrade",
-                "modifiers": [{"field": "category", "type": "add", "value": "c522-6db9-a9d4-0972"}]
+                "modifiers": [
+                  {"field": "category", "scope": "force", "type": "add", "value": "c522-6db9-a9d4-0972"},
+                  {"field": "category", "scope": "force", "type": "add", "value": "420c-57f1-1719-d125"},
+                  {
+                    "field": "error",
+                    "type": "add",
+                    "value": "Your second Warlord must not have the Custodes Keyword",
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "c812-27e9-0867-30f3",
+                            "childName": "The Hykanatoi",
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ],
+                        "localConditionGroups": [
+                          {
+                            "field": "selections",
+                            "includeChildForces": false,
+                            "includeChildSelections": false,
+                            "repeats": 1,
+                            "scope": "force",
+                            "type": "atLeast",
+                            "value": 2,
+                            "conditionGroups": [
+                              {
+                                "type": "and",
+                                "conditions": [
+                                  {
+                                    "childId": "544d-0eb3-a4ab-4540",
+                                    "childName": "Warlord",
+                                    "field": "selections",
+                                    "includeChildSelections": false,
+                                    "scope": "self",
+                                    "shared": true,
+                                    "type": "instanceOf",
+                                    "value": 1
+                                  },
+                                  {
+                                    "childId": "17a6-9b1b-6610-defe",
+                                    "childName": "Custodes",
+                                    "field": "selections",
+                                    "includeChildSelections": false,
+                                    "scope": "self",
+                                    "shared": true,
+                                    "type": "instanceOf",
+                                    "value": 1
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
               },
               {
                 "name": "The Kataphrktoi",
@@ -1325,34 +1282,70 @@
           {"name": "M31", "id": "7d32-af1a-2094-3060", "hidden": false, "primary": false, "targetId": "a253-8c73-fb02-3cd5"},
           {"name": "Shield Captain", "id": "413c-1e9f-6c2d-beb8", "hidden": false, "primary": false, "targetId": "9fa3-ff5a-3f7f-2be5"}
         ],
-        "constraints": [
-          {"id": "1740-4a95-04bf-db28", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1},
-          {"id": "857b-e5c4-47c6-b231", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0}
-        ],
+        "constraints": [{"id": "1740-4a95-04bf-db28", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 105}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "0f6d-3352-27b1-1b66",
+            "hidden": false,
+            "import": true,
+            "targetId": "8d5b-1249-8270-f73e",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "warning",
+                "type": "add",
+                "value": "Your Warlord must be a Shield Captain",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "544d-0eb3-a4ab-4540",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "sortIndex": 2,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "cbd9-35f8-e6a0-c54b",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "sortIndex": 3,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c522-6db9-a9d4-0972",
+                        "childName": "The Hykanatoi",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "sortIndex": 1,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {"name": "Warlord Trait", "id": "3994-5c2b-00a6-1f1a", "hidden": false, "import": true, "targetId": "c6f4-fb30-e407-766c", "type": "selectionEntryGroup"}
+        ],
         "infoLinks": [
           {"name": "Emperors Own", "id": "2694-824d-6d40-ddc1", "hidden": false, "targetId": "54ae-4d42-12bc-3f73", "type": "rule"},
           {"name": "The Sodality", "id": "3cd0-d51d-3552-d064", "hidden": false, "targetId": "9d36-17c3-cf2e-c059", "type": "rule"},
           {"name": "Last Stand", "id": "363d-113d-d6c8-7322", "hidden": false, "targetId": "d7a2-f172-14b5-a04c", "type": "rule"}
-        ],
-        "modifiers": [
-          {
-            "field": "857b-e5c4-47c6-b231",
-            "type": "set",
-            "value": 1,
-            "conditions": [
-              {
-                "childId": "5a6e-ef9d-8933-abe0",
-                "childName": "The Kataphrktoi",
-                "field": "selections",
-                "includeChildSelections": false,
-                "scope": "force",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 1
-              }
-            ]
-          }
         ],
         "rules": [{"name": "Captain", "id": "741d-ec1a-1039-716d", "comment": "todo: No profile provided in reference", "hidden": false}],
         "selectionEntries": [
@@ -1486,7 +1479,16 @@
                         "type": "selectionEntry",
                         "constraints": [
                           {"id": "1a3d-efbf-f168-273f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
-                          {"id": "60c2-8487-c1cc-4d2e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 0}
+                          {
+                            "id": "60c2-8487-c1cc-4d2e",
+                            "automatic": true,
+                            "field": "selections",
+                            "includeChildSelections": false,
+                            "scope": "parent",
+                            "shared": true,
+                            "type": "min",
+                            "value": 0
+                          }
                         ],
                         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
                         "entryLinks": [
@@ -1623,7 +1625,6 @@
         "entryLinks": [
           {"name": "Warlord Trait", "id": "54a4-61c2-c71e-6b66", "hidden": false, "import": true, "targetId": "c6f4-fb30-e407-766c", "type": "selectionEntryGroup"},
           {"name": "Warlord", "id": "7f82-c68c-6866-959a", "hidden": false, "import": true, "targetId": "8d5b-1249-8270-f73e", "type": "selectionEntry"},
-          {"name": "Warlord.", "id": "dd0e-17e3-b71a-14fd", "hidden": false, "import": true, "targetId": "a4ec-5329-ad94-acce", "type": "selectionEntry"},
           {
             "name": "Force Organization: Free",
             "id": "f9dd-8a03-073a-64fe",
@@ -1868,7 +1869,6 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 75}],
         "entryLinks": [
-          {"name": "Warlord.", "id": "851e-c574-8209-5716", "hidden": false, "import": true, "targetId": "a4ec-5329-ad94-acce", "type": "selectionEntry"},
           {"name": "Warlord Trait", "id": "2b03-46ae-81ef-efb2", "hidden": false, "import": true, "targetId": "c6f4-fb30-e407-766c", "type": "selectionEntryGroup"},
           {"name": "Warlord", "id": "0376-b07f-a3a2-96e6", "hidden": false, "import": true, "targetId": "8d5b-1249-8270-f73e", "type": "selectionEntry"},
           {
@@ -2254,8 +2254,7 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 55}],
         "entryLinks": [
           {"name": "Warlord", "id": "e865-e016-0100-aac4", "hidden": false, "import": true, "targetId": "8d5b-1249-8270-f73e", "type": "selectionEntry"},
-          {"name": "Warlord Trait", "id": "8d2f-18eb-4f7f-0985", "hidden": false, "import": true, "targetId": "c6f4-fb30-e407-766c", "type": "selectionEntryGroup"},
-          {"name": "Warlord.", "id": "8b14-e160-be70-5172", "hidden": false, "import": true, "targetId": "a4ec-5329-ad94-acce", "type": "selectionEntry"}
+          {"name": "Warlord Trait", "id": "8d2f-18eb-4f7f-0985", "hidden": false, "import": true, "targetId": "c6f4-fb30-e407-766c", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Character", "id": "ce6e-f905-76d8-86aa", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -2355,7 +2354,63 @@
           {"name": "Trajin Valoris", "id": "728c-aedf-b966-84d7", "hidden": false, "primary": false, "targetId": "531d-4f15-ab35-11bc"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 185}],
-        "entryLinks": [{"name": "Warlord", "id": "cbd9-35f8-e6a0-c54b", "hidden": false, "import": true, "targetId": "8d5b-1249-8270-f73e", "type": "selectionEntry"}],
+        "entryLinks": [
+          {
+            "name": "Warlord",
+            "id": "cbd9-35f8-e6a0-c54b",
+            "hidden": false,
+            "import": true,
+            "targetId": "8d5b-1249-8270-f73e",
+            "type": "selectionEntry",
+            "modifiers": [
+              {
+                "field": "warning",
+                "type": "add",
+                "value": "Your Warlord must be a Shield Captain",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "544d-0eb3-a4ab-4540",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "sortIndex": 2,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0f6d-3352-27b1-1b66",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildSelections": true,
+                        "scope": "force",
+                        "shared": true,
+                        "sortIndex": 3,
+                        "type": "lessThan",
+                        "value": 1
+                      },
+                      {
+                        "childId": "c522-6db9-a9d4-0972",
+                        "childName": "The Hykanatoi",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "sortIndex": 1,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
         "infoLinks": [
           {"name": "Emperors Own", "id": "2566-3fdd-57be-ed69", "hidden": false, "targetId": "54ae-4d42-12bc-3f73", "type": "rule"},
           {"name": "Character", "id": "1fcb-197e-e554-eb2e", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -2380,8 +2435,26 @@
             "import": true,
             "type": "upgrade",
             "constraints": [
-              {"id": "bbfb-0657-9edf-47a4-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 0},
-              {"id": "bbfb-0657-9edf-47a4-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 0}
+              {
+                "id": "bbfb-0657-9edf-47a4-min",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "min",
+                "value": 0
+              },
+              {
+                "id": "bbfb-0657-9edf-47a4-max",
+                "automatic": true,
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "parent",
+                "shared": true,
+                "type": "max",
+                "value": 0
+              }
             ],
             "modifiers": [
               {
@@ -6333,14 +6406,10 @@
       {
         "name": "Warlord",
         "id": "8d5b-1249-8270-f73e",
-        "comment": "1st Warlord",
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [
-          {"id": "daa3-514e-a39d-43f8", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
-          {"id": "a600-5c62-5403-c4b9", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
-        ],
+        "constraints": [{"id": "a600-5c62-5403-c4b9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {
             "field": "hidden",
@@ -6350,44 +6419,6 @@
               {
                 "type": "or",
                 "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "544d-0eb3-a4ab-4540",
-                        "childName": "Warlord",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "0297-9304-ffef-6b24",
-                        "childName": "Chamber of Judgement",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "544d-0eb3-a4ab-4540",
-                        "childName": "Warlord",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "atLeast",
-                        "value": 1
-                      }
-                    ]
-                  },
                   {
                     "type": "and",
                     "conditions": [
@@ -6414,33 +6445,6 @@
                         "value": 1
                       }
                     ]
-                  },
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "9fa3-ff5a-3f7f-2be5",
-                        "childName": "Shield Captain",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "c522-6db9-a9d4-0972",
-                        "childName": "The Hykanatoi",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      }
-                    ]
                   }
                 ],
                 "conditions": [
@@ -6458,7 +6462,25 @@
               }
             ]
           },
-          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"}
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -8203,115 +8225,6 @@
             ]
           }
         ]
-      },
-      {
-        "name": "Warlord.",
-        "id": "a4ec-5329-ad94-acce",
-        "comment": "2nd Warlord",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [{"id": "e10c-4338-3304-9493", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditionGroups": [
-              {
-                "type": "or",
-                "conditionGroups": [
-                  {
-                    "type": "and",
-                    "conditions": [
-                      {
-                        "childId": "c522-6db9-a9d4-0972",
-                        "childName": "The Hykanatoi",
-                        "field": "selections",
-                        "includeChildForces": false,
-                        "includeChildSelections": false,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "0297-9304-ffef-6b24",
-                        "childName": "Chamber of Judgement",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      }
-                    ]
-                  },
-                  {
-                    "type": "and",
-                    "conditionGroups": [
-                      {
-                        "type": "or",
-                        "conditions": [
-                          {
-                            "childId": "c522-6db9-a9d4-0972",
-                            "childName": "The Hykanatoi",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "instanceOf",
-                            "value": 1
-                          },
-                          {
-                            "childId": "0297-9304-ffef-6b24",
-                            "childName": "Chamber of Judgement",
-                            "field": "selections",
-                            "includeChildForces": false,
-                            "includeChildSelections": false,
-                            "scope": "force",
-                            "shared": true,
-                            "type": "instanceOf",
-                            "value": 1
-                          }
-                        ]
-                      }
-                    ],
-                    "conditions": [
-                      {
-                        "childId": "544d-0eb3-a4ab-4540",
-                        "childName": "Warlord",
-                        "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
-                        "scope": "force",
-                        "shared": true,
-                        "type": "lessThan",
-                        "value": 1
-                      }
-                    ]
-                  }
-                ],
-                "conditions": [
-                  {
-                    "childId": "544d-0eb3-a4ab-4540",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildForces": false,
-                    "includeChildSelections": false,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "instanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
-          {"field": "category", "scope": "unit", "type": "add", "value": "93c0-5de8-cfae-e8ed"}
-        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -8644,31 +8557,16 @@
             "field": "hidden",
             "type": "set",
             "value": true,
-            "conditionGroups": [
+            "conditions": [
               {
-                "type": "and",
-                "conditions": [
-                  {
-                    "childId": "93c0-5de8-cfae-e8ed",
-                    "childName": "Warlord.",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  },
-                  {
-                    "childId": "544d-0eb3-a4ab-4540",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "unit",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
               }
             ]
           },

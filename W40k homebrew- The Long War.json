@@ -5,7 +5,7 @@
     "battleScribeVersion": "2.03",
     "library": true,
     "publicationId": "2f45-00bc-b53c-c859",
-    "revision": 26,
+    "revision": 28,
     "type": "gameSystem",
     "categoryEntries": [
       {"name": "Default Category", "id": "default-category"},
@@ -172,7 +172,53 @@
       {"name": "Primarch", "id": "256a-69fd-5b7a-de80", "hidden": false, "page": "51", "publicationId": "2f45-00bc-b53c-c859"},
       {"name": "Titan", "id": "c9bc-22d2-8443-5598", "hidden": false, "page": "52", "publicationId": "2f45-00bc-b53c-c859"},
       {"name": "Faction: Space Marines", "id": "14ac-ce60-d7a3-b846", "hidden": false, "page": "10", "publicationId": "2f45-00bc-b53c-c859"},
-      {"name": "Warlord", "id": "544d-0eb3-a4ab-4540", "hidden": false},
+      {
+        "name": "Warlord",
+        "id": "544d-0eb3-a4ab-4540",
+        "hidden": false,
+        "constraints": [
+          {
+            "id": "fabe-263b-a9bb-dbc5",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "min",
+            "value": 1
+          },
+          {
+            "id": "14a1-6bdb-5d7e-d39a",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": false,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "14a1-6bdb-5d7e-d39a",
+            "type": "set",
+            "value": 2,
+            "conditions": [
+              {
+                "childId": "420c-57f1-1719-d125",
+                "childName": "W2",
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "atLeast",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
       {"name": "Unique", "id": "5537-d172-0654-67ea", "hidden": false},
       {"name": "M41", "id": "4218-e2bd-057a-fe69", "hidden": false},
       {"name": "Faction: Imperial Guard", "id": "c97a-f2a9-b9c5-1141", "hidden": false, "page": "10", "publicationId": "2f45-00bc-b53c-c859"},
@@ -267,7 +313,8 @@
       {"name": "SS", "id": "fe60-8820-fa91-de15", "hidden": true},
       {"name": "SSHS", "id": "8150-6731-5031-bf34", "hidden": true},
       {"name": "SSFt", "id": "317c-563f-2d30-bf2e", "hidden": true},
-      {"name": "Lone Operative", "id": "0de4-1a3e-1ce9-cb1f", "hidden": false}
+      {"name": "Lone Operative", "id": "0de4-1a3e-1ce9-cb1f", "hidden": false},
+      {"name": "W2", "id": "420c-57f1-1719-d125", "hidden": true}
     ],
     "costTypes": [
       {
@@ -402,6 +449,26 @@
                   {"field": "tracked", "type": "set", "value": false}
                 ]
               }
+            ],
+            "modifiers": [
+              {
+                "field": "66e9-fc5a-c0ff-73c0",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "56bb-ccc5-5fb7-3101",
+                    "childName": "SSHQ",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
             ]
           },
           {
@@ -433,6 +500,26 @@
                   {"field": "1343-7ff6-e3ec-0e45", "type": "set", "value": 0},
                   {"field": "baea-4f7e-0662-1533", "type": "set", "value": 0},
                   {"field": "tracked", "type": "set", "value": false}
+                ]
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "baea-4f7e-0662-1533",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "b083-5347-5eda-25b2",
+                    "childName": "SST",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "force",
+                    "shared": true,
+                    "value": 1
+                  }
                 ]
               }
             ]
@@ -841,7 +928,7 @@
                     "childId": "56bb-ccc5-5fb7-3101",
                     "childName": "SSHQ",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "repeats": 1,
                     "roundUp": false,
                     "scope": "force",
@@ -872,7 +959,7 @@
                     "childId": "b083-5347-5eda-25b2",
                     "childName": "SST",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "repeats": 1,
                     "roundUp": false,
                     "scope": "force",
@@ -1980,33 +2067,6 @@
                   {"name": "LD", "$text": "6", "typeId": "bc55-c58d-b53a-233c"},
                   {"name": "Sv", "$text": "", "typeId": "c9ff-af68-092c-c4b3"}
                 ]
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "name": "Warlord",
-        "id": "da73-92e8-6d36-176a",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "categoryLinks": [{"name": "Warlord", "id": "810a-8696-26f1-337c", "hidden": false, "primary": true, "targetId": "544d-0eb3-a4ab-4540"}],
-        "modifiers": [
-          {
-            "field": "hidden",
-            "type": "set",
-            "value": true,
-            "conditions": [
-              {
-                "childId": "24ec-3d2c-456d-fe9a",
-                "childName": "Allied Detatchment",
-                "field": "selections",
-                "includeChildSelections": true,
-                "scope": "force",
-                "shared": true,
-                "type": "instanceOf",
-                "value": 1
               }
             ]
           }
