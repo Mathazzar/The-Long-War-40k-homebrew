@@ -7,7 +7,7 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "37ca-6494-9a87-a7cb",
-    "revision": 9,
+    "revision": 10,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Chaos - shared rules", "id": "63e7-0886-105d-c2d6", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"}],
     "categoryEntries": [
@@ -2977,7 +2977,7 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 370}],
         "entryLinks": [
           {"name": "Psychic Powers", "id": "b83f-6fb7-c38c-69a7", "hidden": false, "import": true, "targetId": "b112-82f8-c4f4-5ade", "type": "selectionEntryGroup"},
-          {"name": "Warlord", "id": "1caa-0dc6-7be2-03df", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "1caa-0dc6-7be2-03df", "hidden": false, "import": true, "targetId": "8112-5c05-c575-89ac", "type": "selectionEntry"},
           {"name": "Warlord Trait", "id": "3854-a6aa-d443-19ff", "hidden": false, "import": true, "targetId": "c401-8fa7-6f47-fa19", "type": "selectionEntryGroup"},
           {"name": "Relic", "id": "bb41-e173-a374-5845", "hidden": false, "import": true, "targetId": "8683-f3e7-182c-a032", "type": "selectionEntryGroup"}
         ],
@@ -4057,8 +4057,7 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "8a5a-f353-0654-4509", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
-          {"id": "ecc5-d68f-c530-0bd9", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1},
+          {"id": "ecc5-d68f-c530-0bd9", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
           {"id": "e332-7fc1-8dd0-5fab", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 0}
         ],
         "modifiers": [
@@ -4154,6 +4153,24 @@
                 "scope": "unit",
                 "shared": true,
                 "type": "instanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
                 "value": 1
               }
             ]

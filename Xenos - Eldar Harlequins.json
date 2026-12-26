@@ -8,7 +8,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "6d0a-fada-b76c-024b",
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Xenos - Eldar shared rules", "id": "fba9-9664-ad36-0f84", "targetId": "7205-e9d7-ba5c-b84c", "type": "catalogue"}],
     "categoryEntries": [
@@ -247,7 +247,6 @@
       },
       {"name": "Sky Weavers", "id": "16af-8fa7-8d34-819a", "hidden": false},
       {"name": "Void Weaver", "id": "6f7d-628a-3f83-821d", "hidden": false},
-      {"name": "Warlord.", "id": "aff4-f0a5-bc2d-0478", "hidden": false},
       {"name": "Saedath: Cegorach’s Revenge", "id": "88b9-3457-d8c3-80dd", "hidden": false},
       {"name": "Saedath: The Twilight Cavalcade", "id": "ada6-f6ce-506a-293b", "hidden": false},
       {"name": "[Masque of Reapers Mirth]", "id": "da7a-c897-e9fe-b316", "hidden": false},
@@ -678,9 +677,9 @@
                     "type": "and",
                     "modifiers": [
                       {"affects": "entries.recursive.9898-8361-bcc1-d0b9", "field": "add-info", "scope": "force", "type": "add", "value": "7b47-5df7-aa9c-4f63"},
-                      {"affects": "entries.recursive.1f5a-04f4-6ecd-2093", "field": "hidden", "scope": "force", "type": "set", "value": true},
                       {"affects": "entries.recursive.ea46-86bb-77b1-42f1", "field": "add-info", "scope": "force", "type": "add", "value": "7b47-5df7-aa9c-4f63"},
-                      {"field": "category", "scope": "force", "type": "add", "value": "d772-e9c9-eb88-59c5"}
+                      {"field": "category", "scope": "force", "type": "add", "value": "d772-e9c9-eb88-59c5"},
+                      {"field": "category", "scope": "force", "type": "add", "value": "420c-57f1-1719-d125"}
                     ]
                   }
                 ]
@@ -1159,33 +1158,22 @@
             "type": "selectionEntryGroup",
             "modifiers": [{"affects": "6947-9ddd-2e01-9787", "field": "hidden", "type": "set", "value": true}]
           },
-          {"name": "Warlord.", "id": "ecfe-2cbd-99cb-ae6e", "hidden": false, "import": true, "targetId": "efd0-b880-7154-68af", "type": "selectionEntry"},
           {
             "name": "Warlord",
             "id": "b55c-8d3a-0f10-1043",
             "hidden": false,
             "import": true,
-            "targetId": "1f5a-04f4-6ecd-2093",
+            "targetId": "383b-52c6-bdf8-3bd5",
             "type": "selectionEntry",
             "modifiers": [
               {
-                "field": "hidden",
-                "type": "set",
-                "value": false,
+                "field": "warning",
+                "type": "add",
+                "value": "{unit} must be your Warlord",
                 "conditionGroups": [
                   {
                     "type": "and",
                     "conditions": [
-                      {
-                        "childId": "efd0-b880-7154-68af",
-                        "childName": "Warlord.",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
                       {
                         "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
@@ -1196,8 +1184,36 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
+                      },
+                      {
+                        "childId": "544d-0eb3-a4ab-4540",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
                       }
                     ]
+                  }
+                ]
+              },
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d772-e9c9-eb88-59c5",
+                    "childName": "Saedath: The Heroes Path",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
                   }
                 ]
               }
@@ -1467,7 +1483,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 85}],
         "entryLinks": [
-          {"name": "Warlord", "id": "9ab9-80b2-a56d-426c", "hidden": false, "import": true, "targetId": "1f5a-04f4-6ecd-2093", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "9ab9-80b2-a56d-426c", "hidden": false, "import": true, "targetId": "383b-52c6-bdf8-3bd5", "type": "selectionEntry"},
           {
             "name": "Phantasm Psychic Powers",
             "id": "25b1-bded-4c23-bb74",
@@ -2362,34 +2378,40 @@
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 160}],
         "entryLinks": [
           {"name": "Relic", "id": "afe8-3027-410d-eb31", "hidden": false, "import": true, "targetId": "bfc4-a6a0-cb4b-67f0", "type": "selectionEntryGroup"},
-          {"name": "Warlord.", "id": "b714-db41-dcd0-db53", "hidden": false, "targetId": "efd0-b880-7154-68af", "type": "selectionEntry"},
           {"name": "Warlord Trait", "id": "f367-e948-ed02-c16b", "hidden": false, "import": true, "targetId": "3f9e-9fc0-7e4c-4b10", "type": "selectionEntryGroup"},
           {
             "name": "Warlord",
             "id": "3d5b-6fd3-54b2-eb80",
             "hidden": false,
             "import": true,
-            "targetId": "1f5a-04f4-6ecd-2093",
+            "targetId": "383b-52c6-bdf8-3bd5",
             "type": "selectionEntry",
             "modifiers": [
               {
                 "field": "hidden",
                 "type": "set",
-                "value": false,
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "d772-e9c9-eb88-59c5",
+                    "childName": "Saedath: The Heroes Path",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {
+                "field": "warning",
+                "type": "add",
+                "value": "{unit} must be your Warlord",
                 "conditionGroups": [
                   {
                     "type": "and",
                     "conditions": [
-                      {
-                        "childId": "efd0-b880-7154-68af",
-                        "childName": "Warlord.",
-                        "field": "selections",
-                        "includeChildSelections": false,
-                        "scope": "unit",
-                        "shared": true,
-                        "type": "notInstanceOf",
-                        "value": 1
-                      },
                       {
                         "childId": "d772-e9c9-eb88-59c5",
                         "childName": "Saedath: The Heroes Path",
@@ -2399,6 +2421,17 @@
                         "scope": "force",
                         "shared": true,
                         "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "544d-0eb3-a4ab-4540",
+                        "childName": "Warlord",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -2696,7 +2729,7 @@
             "id": "ceb5-5310-155a-620f",
             "hidden": false,
             "import": true,
-            "targetId": "1f5a-04f4-6ecd-2093",
+            "targetId": "383b-52c6-bdf8-3bd5",
             "type": "selectionEntry",
             "modifiers": [
               {
@@ -4517,17 +4550,13 @@
         ]
       },
       {
-        "name": "Warlord.",
-        "id": "efd0-b880-7154-68af",
+        "name": "Warlord",
+        "id": "383b-52c6-bdf8-3bd5",
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [
-          {"id": "3c41-b67f-cd39-82ad", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "min", "value": 0},
-          {"id": "e465-ce47-1875-9397", "field": "selections", "includeChildSelections": false, "scope": "force", "shared": true, "type": "max", "value": 1}
-        ],
+        "constraints": [{"id": "6a03-a176-f0ac-779f", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
-          {"field": "category", "scope": "unit", "type": "add", "value": "aff4-f0a5-bc2d-0478"},
           {
             "field": "hidden",
             "type": "set",
@@ -4540,25 +4569,33 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "544d-0eb3-a4ab-4540",
-                        "childName": "Warlord",
+                        "childId": "d772-e9c9-eb88-59c5",
+                        "childName": "Saedath: The Heroes Path",
                         "field": "selections",
-                        "includeChildForces": false,
                         "includeChildSelections": false,
-                        "scope": "unit",
+                        "scope": "force",
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
                       },
                       {
-                        "childId": "d772-e9c9-eb88-59c5",
-                        "childName": "Saedath: The Heroes Path",
+                        "childId": "9898-8361-bcc1-d0b9",
+                        "childName": "Solitaire",
                         "field": "selections",
-                        "includeChildForces": false,
                         "includeChildSelections": false,
-                        "scope": "force",
+                        "scope": "unit",
                         "shared": true,
-                        "type": "instanceOf",
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "ea46-86bb-77b1-42f1",
+                        "childName": "Death Jester",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -4566,34 +4603,34 @@
                 ],
                 "conditions": [
                   {
-                    "childId": "d772-e9c9-eb88-59c5",
-                    "childName": "Saedath: The Heroes Path",
+                    "childId": "24ec-3d2c-456d-fe9a",
+                    "childName": "Allied Detatchment",
                     "field": "selections",
-                    "includeChildForces": false,
                     "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "notInstanceOf",
+                    "type": "instanceOf",
                     "value": 1
                   }
                 ]
               }
             ]
           },
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
           {
-            "field": "3c41-b67f-cd39-82ad",
-            "type": "set",
-            "value": 1,
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
             "conditions": [
               {
-                "childId": "d772-e9c9-eb88-59c5",
-                "childName": "Saedath: The Heroes Path",
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
                 "field": "selections",
-                "includeChildForces": false,
+                "includeChildForces": true,
                 "includeChildSelections": false,
-                "scope": "force",
+                "scope": "roster",
                 "shared": true,
-                "type": "instanceOf",
+                "type": "lessThan",
                 "value": 1
               }
             ]
@@ -4613,8 +4650,8 @@
             "id": "df3c-8079-e661-f83e",
             "automatic": true,
             "field": "selections",
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildSelections": false,
+            "scope": "parent",
             "shared": true,
             "type": "max",
             "value": 1

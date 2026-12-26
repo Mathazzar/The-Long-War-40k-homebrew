@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 3,
     "library": false,
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "AdaptivePhysiology", "id": "cd3a-500c-6521-abb6", "hidden": true},
@@ -18,29 +18,79 @@
           {
             "id": "6dd1-0dc9-7693-7c3b",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "message": "Your army must include more Feeder Keyword units than Assault Keyword units.",
             "scope": "force",
             "shared": true,
             "type": "min",
             "value": 0
+          },
+          {
+            "id": "73ee-e98e-d21c-eb66",
+            "field": "selections",
+            "includeChildSelections": false,
+            "message": "Your army must include more Assault units than it does Feeder units.",
+            "scope": "force",
+            "shared": true,
+            "type": "max",
+            "value": -1
+          }
+        ],
+        "modifierGroups": [
+          {
+            "type": "and",
+            "conditions": [
+              {
+                "childId": "d74d-ddea-b335-d8da",
+                "childName": "Feeder Wave",
+                "field": "selections",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {"field": "6dd1-0dc9-7693-7c3b", "type": "increment", "value": 1},
+              {
+                "field": "6dd1-0dc9-7693-7c3b",
+                "type": "increment",
+                "value": 1,
+                "repeats": [
+                  {
+                    "childId": "857c-1319-c73a-89ef",
+                    "childName": "Assault",
+                    "field": "selections",
+                    "includeChildForces": true,
+                    "includeChildSelections": true,
+                    "repeats": 1,
+                    "roundUp": false,
+                    "scope": "roster",
+                    "shared": true,
+                    "value": 1
+                  }
+                ]
+              }
+            ]
           }
         ],
         "modifiers": [
           {
-            "field": "6dd1-0dc9-7693-7c3b",
+            "field": "73ee-e98e-d21c-eb66",
             "type": "increment",
             "value": 1,
             "conditions": [
               {
-                "childId": "2e90-febd-b449-59f8",
-                "childName": "Feeder Wave",
+                "childId": "d3f4-92e4-629e-b9ce",
+                "childName": "Assault Wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -49,11 +99,10 @@
                 "childId": "857c-1319-c73a-89ef",
                 "childName": "Assault",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildSelections": false,
                 "repeats": 1,
                 "roundUp": false,
-                "scope": "roster",
+                "scope": "force",
                 "shared": true,
                 "value": 1
               }
@@ -84,14 +133,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "8053-abcb-0557-e294",
+                "childId": "377c-5efe-4bb6-9f20",
                 "childName": "Vanguard Wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -146,14 +195,14 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "f852-58f4-9d04-49e0",
+                "childId": "d3f4-92e4-629e-b9ce",
                 "childName": "Assault Wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -217,14 +266,14 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "b992-5bd2-a6be-01eb",
+                "childId": "46cf-f8f7-70ef-d12c",
                 "childName": "Chitinous Armoured Spearhead",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -351,14 +400,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "f852-58f4-9d04-49e0",
+                "childId": "d3f4-92e4-629e-b9ce",
                 "childName": "Assault Wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -386,14 +435,14 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "f3d0-e66f-9893-eeef",
+                "childId": "060a-355e-4e1a-3a9a",
                 "childName": "Sky Swarm Assault",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -448,8 +497,8 @@
           {
             "id": "4473-13d8-d165-9a02",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -461,11 +510,11 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "1100-8ff9-6c2e-9add",
+                "childId": "47df-cec4-de3b-3c12",
                 "childName": "Synaptic Nexus",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
                 "type": "atLeast",
@@ -637,8 +686,8 @@
           {
             "id": "fcc0-0f62-ae6c-de05",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -652,14 +701,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "1100-8ff9-6c2e-9add",
+                "childId": "47df-cec4-de3b-3c12",
                 "childName": "Synaptic Nexus",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -690,14 +739,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "f3d0-e66f-9893-eeef",
+                "childId": "060a-355e-4e1a-3a9a",
                 "childName": "Sky Swarm Assault",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -712,8 +761,8 @@
           {
             "id": "4ceb-4ce3-f230-74b2",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -727,14 +776,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "f36e-0ab3-3eb2-13c4",
+                "childId": "6853-35d4-afcb-34e6",
                 "childName": "Subterranean Attack wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -750,8 +799,8 @@
           {
             "id": "4c08-d324-67f9-5a80",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -765,14 +814,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "8053-abcb-0557-e294",
+                "childId": "377c-5efe-4bb6-9f20",
                 "childName": "Vanguard Wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -802,14 +851,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "2e90-febd-b449-59f8",
+                "childId": "d74d-ddea-b335-d8da",
                 "childName": "Feeder Wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -836,8 +885,8 @@
           {
             "id": "0609-098f-e7bc-359a",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -851,14 +900,14 @@
             "value": 2,
             "conditions": [
               {
-                "childId": "f3d0-e66f-9893-eeef",
+                "childId": "060a-355e-4e1a-3a9a",
                 "childName": "Sky Swarm Assault",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -875,8 +924,8 @@
           {
             "id": "c16b-59e4-4a20-7964",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -890,14 +939,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "f36e-0ab3-3eb2-13c4",
+                "childId": "6853-35d4-afcb-34e6",
                 "childName": "Subterranean Attack wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -912,8 +961,8 @@
           {
             "id": "30de-5546-66f5-4642",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
+            "includeChildForces": false,
+            "includeChildSelections": false,
             "scope": "force",
             "shared": true,
             "type": "min",
@@ -927,14 +976,14 @@
             "value": 1,
             "conditions": [
               {
-                "childId": "f36e-0ab3-3eb2-13c4",
+                "childId": "6853-35d4-afcb-34e6",
                 "childName": "Subterranean Attack wave",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ]
@@ -952,7 +1001,18 @@
       {"name": "Hierodule", "id": "c31c-4303-71bb-cd64", "hidden": false},
       {"name": "Hierophant Bio-Titan", "id": "811b-b1fd-c798-5942", "hidden": false},
       {"name": "Harridan", "id": "827e-8528-7d13-4887", "hidden": false},
-      {"name": "Sporocyst", "id": "ee4f-2172-719a-122d", "hidden": false}
+      {"name": "Sporocyst", "id": "ee4f-2172-719a-122d", "hidden": false},
+      {"name": "Assault Wave", "id": "d3f4-92e4-629e-b9ce", "hidden": false},
+      {"name": "Chitinous Armoured Spearhead", "id": "46cf-f8f7-70ef-d12c", "hidden": false},
+      {"name": "Sky Swarm Assault", "id": "060a-355e-4e1a-3a9a", "hidden": false},
+      {"name": "Subterranean Attack wave", "id": "6853-35d4-afcb-34e6", "hidden": false},
+      {"name": "Synaptic Nexus", "id": "47df-cec4-de3b-3c12", "hidden": false},
+      {"name": "Feeder Wave", "id": "d74d-ddea-b335-d8da", "hidden": false},
+      {"name": "Vanguard Wave", "id": "377c-5efe-4bb6-9f20", "hidden": false},
+      {"name": "[Gorgon]", "id": "610b-758d-d9fc-4b84", "hidden": false},
+      {"name": "[Hydra]", "id": "caa2-7fd2-1844-1e7d", "hidden": false},
+      {"name": "[Jormangandr]", "id": "04d9-3062-9554-bdf3", "hidden": false},
+      {"name": "[Kronos]", "id": "4174-663b-150e-4018", "hidden": false}
     ],
     "entryLinks": [
       {"name": "Barbgaunt Brood", "id": "4a12-31e7-1f48-7154", "hidden": false, "targetId": "bff9-31e2-6620-175a", "type": "selectionEntry"},
@@ -1027,13 +1087,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "1100-8ff9-6c2e-9add",
+                    "childId": "47df-cec4-de3b-3c12",
                     "childName": "Synaptic Nexus",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1064,14 +1124,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "8053-abcb-0557-e294",
+                    "childId": "377c-5efe-4bb6-9f20",
                     "childName": "Vanguard Wave",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1101,14 +1161,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "b992-5bd2-a6be-01eb",
+                    "childId": "46cf-f8f7-70ef-d12c",
                     "childName": "Chitinous Armoured Spearhead",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1169,13 +1229,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "f3d0-e66f-9893-eeef",
+                    "childId": "060a-355e-4e1a-3a9a",
                     "childName": "Sky Swarm Assault",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1219,14 +1279,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "f36e-0ab3-3eb2-13c4",
+                        "childId": "6853-35d4-afcb-34e6",
                         "childName": "Subterranean Attack wave",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -1259,14 +1319,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "b992-5bd2-a6be-01eb",
+                    "childId": "46cf-f8f7-70ef-d12c",
                     "childName": "Chitinous Armoured Spearhead",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1298,13 +1358,13 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "f3d0-e66f-9893-eeef",
+                    "childId": "060a-355e-4e1a-3a9a",
                     "childName": "Sky Swarm Assault",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1337,14 +1397,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "b992-5bd2-a6be-01eb",
+                    "childId": "46cf-f8f7-70ef-d12c",
                     "childName": "Chitinous Armoured Spearhead",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1380,14 +1440,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "8053-abcb-0557-e294",
+                    "childId": "377c-5efe-4bb6-9f20",
                     "childName": "Vanguard Wave",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1436,14 +1496,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "2e90-febd-b449-59f8",
+                    "childId": "d74d-ddea-b335-d8da",
                     "childName": "Feeder Wave",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1473,14 +1533,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "2e90-febd-b449-59f8",
+                    "childId": "d74d-ddea-b335-d8da",
                     "childName": "Feeder Wave",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -1510,28 +1570,28 @@
                 "value": true,
                 "conditionGroups": [
                   {
-                    "type": "or",
+                    "type": "and",
                     "conditions": [
                       {
-                        "childId": "1100-8ff9-6c2e-9add",
+                        "childId": "47df-cec4-de3b-3c12",
                         "childName": "Synaptic Nexus",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       },
                       {
-                        "childId": "b992-5bd2-a6be-01eb",
+                        "childId": "46cf-f8f7-70ef-d12c",
                         "childName": "Chitinous Armoured Spearhead",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -1781,13 +1841,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "ea21-cf8c-be1b-0c6c",
-                "childName": "Behemoth",
+                "childId": "332e-602a-a2ca-cc91",
+                "childName": "[Behemoth]",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "parent",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -1804,13 +1864,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "6849-b9ca-c392-99ff",
-                "childName": "Leviathan",
+                "childId": "3f20-1d78-3f0b-55fe",
+                "childName": "[Leviathan]",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "parent",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -1823,13 +1883,13 @@
             "value": true,
             "conditions": [
               {
-                "childId": "ca97-1dd6-f0c0-e552",
-                "childName": "Kraken",
+                "childId": "ffcd-7770-a12a-58da",
+                "childName": "[Kraken]",
                 "field": "selections",
-                "includeChildSelections": true,
-                "scope": "parent",
+                "includeChildSelections": false,
+                "scope": "force",
                 "shared": true,
-                "type": "lessThan",
+                "type": "notInstanceOf",
                 "value": 1
               }
             ]
@@ -2034,7 +2094,8 @@
                         ]
                       }
                     ]
-                  }
+                  },
+                  {"field": "category", "scope": "force", "type": "add", "value": "332e-602a-a2ca-cc91"}
                 ],
                 "rules": [
                   {
@@ -2104,7 +2165,8 @@
                         ]
                       }
                     ]
-                  }
+                  },
+                  {"field": "category", "scope": "force", "type": "add", "value": "ffcd-7770-a12a-58da"}
                 ],
                 "rules": [
                   {
@@ -2124,7 +2186,8 @@
                 "infoLinks": [
                   {"name": "Synaptic Focus", "id": "2b57-5824-e7bc-464d", "hidden": false, "targetId": "7c8e-574c-1f05-899b", "type": "rule"},
                   {"name": "Synaptic Chain", "id": "dc0e-9773-f83c-98a4", "hidden": false, "targetId": "2618-2813-b886-bd27", "type": "rule"}
-                ]
+                ],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "3f20-1d78-3f0b-55fe"}]
               },
               {
                 "name": "Jormangandr",
@@ -2185,7 +2248,8 @@
                         ]
                       }
                     ]
-                  }
+                  },
+                  {"field": "category", "scope": "force", "type": "add", "value": "04d9-3062-9554-bdf3"}
                 ],
                 "rules": [
                   {
@@ -2302,7 +2366,8 @@
                         ]
                       }
                     ]
-                  }
+                  },
+                  {"field": "category", "scope": "force", "type": "add", "value": "caa2-7fd2-1844-1e7d"}
                 ],
                 "rules": [{"name": "The Many Headed Beast", "id": "1415-b1fa-61f8-ddcc", "description": "A Hydra army must have 3 Troops choices for every 1000pts.", "hidden": false}]
               },
@@ -2313,6 +2378,7 @@
                 "import": true,
                 "type": "upgrade",
                 "infoLinks": [{"name": "Hyper Adaptive Biology", "id": "3e1d-520c-d0fc-b4b8", "hidden": false, "targetId": "d760-c55c-cad7-ec0e", "type": "rule"}],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "610b-758d-d9fc-4b84"}],
                 "rules": [
                   {
                     "name": "Sustainable Consumption",
@@ -2331,7 +2397,8 @@
                 "infoLinks": [
                   {"name": "The Shadow Hunt", "id": "17f3-54fb-a34b-e6fe", "hidden": false, "targetId": "47aa-12e6-d9cd-0d46", "type": "rule"},
                   {"name": "The Deepest Shadow", "id": "7ef9-859b-da61-a0fd", "hidden": false, "targetId": "06aa-7870-422c-388c", "type": "rule"}
-                ]
+                ],
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "4174-663b-150e-4018"}]
               }
             ]
           }
@@ -2394,7 +2461,15 @@
                 "page": "17",
                 "publicationId": "845e-2c61-98f7-8572",
                 "type": "upgrade",
-                "modifiers": [{"affects": "entries.forces.recursive.dfdf-01bf-9824-3434", "field": "add-info", "scope": "force", "type": "add", "value": "f6e5-a558-a82c-5982"}]
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {"field": "category", "scope": "force", "type": "add", "value": "377c-5efe-4bb6-9f20"},
+                      {"affects": "entries.forces.recursive.dfdf-01bf-9824-3434", "field": "add-info", "scope": "force", "type": "add", "value": "f6e5-a558-a82c-5982"}
+                    ]
+                  }
+                ]
               },
               {
                 "name": "Assault Wave",
@@ -2404,58 +2479,12 @@
                 "page": "18",
                 "publicationId": "845e-2c61-98f7-8572",
                 "type": "upgrade",
-                "modifiers": [
-                  {"affects": "entries.forces.recursive.4e5f-994d-8fbf-50ba", "field": "add-info", "scope": "force", "type": "add", "value": "afef-1361-8dda-9d33"},
+                "modifierGroups": [
                   {
-                    "field": "error",
-                    "scope": "force",
-                    "type": "add",
-                    "value": "Your army must include more Assault units than it does Feeder units.",
-                    "conditionGroups": [
-                      {
-                        "type": "and",
-                        "conditionGroups": [
-                          {
-                            "type": "greaterOrEqual",
-                            "conditions": [
-                              {
-                                "childId": "6f93-fd6e-628a-ba47",
-                                "childName": "Feeder",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": true,
-                                "scope": "roster",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              },
-                              {
-                                "childId": "857c-1319-c73a-89ef",
-                                "childName": "Assault",
-                                "field": "selections",
-                                "includeChildForces": true,
-                                "includeChildSelections": true,
-                                "scope": "roster",
-                                "shared": true,
-                                "type": "atLeast",
-                                "value": 1
-                              }
-                            ]
-                          }
-                        ],
-                        "conditions": [
-                          {
-                            "childId": "f852-58f4-9d04-49e0",
-                            "childName": "Assault Wave",
-                            "field": "selections",
-                            "includeChildSelections": true,
-                            "scope": "parent",
-                            "shared": true,
-                            "type": "atLeast",
-                            "value": 1
-                          }
-                        ]
-                      }
+                    "type": "and",
+                    "modifiers": [
+                      {"affects": "entries.forces.recursive.4e5f-994d-8fbf-50ba", "field": "add-info", "scope": "force", "type": "add", "value": "afef-1361-8dda-9d33"},
+                      {"field": "category", "scope": "force", "type": "add", "value": "d3f4-92e4-629e-b9ce"}
                     ]
                   }
                 ]
@@ -2468,7 +2497,15 @@
                 "page": "19",
                 "publicationId": "845e-2c61-98f7-8572",
                 "type": "upgrade",
-                "modifiers": [{"affects": "entries.forces.recursive.eafa-e544-8b78-0da3", "field": "hidden", "scope": "roster", "type": "set", "value": true}]
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "modifiers": [
+                      {"field": "category", "scope": "force", "type": "add", "value": "d74d-ddea-b335-d8da"},
+                      {"affects": "entries.eafa-e544-8b78-0da3", "field": "hidden", "scope": "force", "type": "set", "value": true}
+                    ]
+                  }
+                ]
               },
               {
                 "name": "Chitinous Armoured Spearhead",
@@ -2477,7 +2514,8 @@
                 "import": true,
                 "page": "20",
                 "publicationId": "845e-2c61-98f7-8572",
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "46cf-f8f7-70ef-d12c"}]
               },
               {
                 "name": "Sky Swarm Assault",
@@ -2486,7 +2524,8 @@
                 "import": true,
                 "page": "22",
                 "publicationId": "845e-2c61-98f7-8572",
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "060a-355e-4e1a-3a9a"}]
               },
               {
                 "name": "Synaptic Nexus",
@@ -2495,7 +2534,8 @@
                 "import": true,
                 "page": "23",
                 "publicationId": "845e-2c61-98f7-8572",
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "47df-cec4-de3b-3c12"}]
               },
               {
                 "name": "Subterranean Attack wave",
@@ -2504,7 +2544,8 @@
                 "import": true,
                 "page": "21",
                 "publicationId": "845e-2c61-98f7-8572",
-                "type": "upgrade"
+                "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "default-category"}]
               }
             ]
           }
@@ -3567,14 +3608,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "96b5-12dd-72bb-5612",
-                    "childName": "Kronos",
+                    "childId": "4174-663b-150e-4018",
+                    "childName": "[Kronos]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3593,14 +3634,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "e9b0-f6e5-53f2-b377",
-                    "childName": "Jormangandr",
+                    "childId": "04d9-3062-9554-bdf3",
+                    "childName": "[Jormangandr]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3619,14 +3660,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "eb74-5f7a-8af0-e3fd",
-                    "childName": "Hydra",
+                    "childId": "caa2-7fd2-1844-1e7d",
+                    "childName": "[Hydra]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3645,14 +3686,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "cae6-d731-caee-bb5d",
-                    "childName": "Gorgon",
+                    "childId": "610b-758d-d9fc-4b84",
+                    "childName": "[Gorgon]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3674,14 +3715,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "ea21-cf8c-be1b-0c6c",
-                    "childName": "Behemoth",
+                    "childId": "332e-602a-a2ca-cc91",
+                    "childName": "[Behemoth]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3701,14 +3742,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "6849-b9ca-c392-99ff",
-                    "childName": "Leviathan",
+                    "childId": "3f20-1d78-3f0b-55fe",
+                    "childName": "[Leviathan]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3728,14 +3769,14 @@
                 "value": true,
                 "conditions": [
                   {
-                    "childId": "ca97-1dd6-f0c0-e552",
-                    "childName": "Kraken",
+                    "childId": "ffcd-7770-a12a-58da",
+                    "childName": "[Kraken]",
                     "field": "selections",
-                    "includeChildForces": true,
-                    "includeChildSelections": true,
+                    "includeChildForces": false,
+                    "includeChildSelections": false,
                     "scope": "force",
                     "shared": true,
-                    "type": "lessThan",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
                 ]
@@ -3946,10 +3987,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [
-          {"id": "8e8f-a7ad-d154-97d9", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
-          {"id": "60ba-bc1e-3d40-99bf", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
-        ],
+        "constraints": [{"id": "60ba-bc1e-3d40-99bf", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {
             "field": "hidden",
@@ -3974,14 +4012,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "1100-8ff9-6c2e-9add",
+                        "childId": "47df-cec4-de3b-3c12",
                         "childName": "Synaptic Nexus",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -4001,14 +4039,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "8053-abcb-0557-e294",
+                        "childId": "377c-5efe-4bb6-9f20",
                         "childName": "Vanguard Wave",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -4028,14 +4066,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "b992-5bd2-a6be-01eb",
+                        "childId": "46cf-f8f7-70ef-d12c",
                         "childName": "Chitinous Armoured Spearhead",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ]
@@ -4056,7 +4094,25 @@
               }
             ]
           },
-          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"}
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -9368,14 +9424,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "1100-8ff9-6c2e-9add",
+                        "childId": "47df-cec4-de3b-3c12",
                         "childName": "Synaptic Nexus",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ],
@@ -11315,14 +11371,14 @@
                     "type": "and",
                     "conditions": [
                       {
-                        "childId": "f36e-0ab3-3eb2-13c4",
+                        "childId": "6853-35d4-afcb-34e6",
                         "childName": "Subterranean Attack wave",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "instanceOf",
                         "value": 1
                       }
                     ],
@@ -12495,14 +12551,14 @@
                     "value": 1,
                     "conditions": [
                       {
-                        "childId": "2e90-febd-b449-59f8",
+                        "childId": "d74d-ddea-b335-d8da",
                         "childName": "Feeder Wave",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "atLeast",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]

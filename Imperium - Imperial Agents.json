@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "19c4-6ab7-10c5-8fbe",
-    "revision": 16,
+    "revision": 17,
     "type": "catalogue",
     "catalogueLinks": [{"name": "New Catalogue (link)", "id": "569a-9f4d-f22d-da2b", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -13238,10 +13238,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [
-          {"id": "d8e7-f708-b0a9-60c4", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
-          {"id": "6ce8-5fc5-405d-fc3e", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
-        ],
+        "constraints": [{"id": "6ce8-5fc5-405d-fc3e", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "modifiers": [
           {
             "field": "hidden",
@@ -13293,7 +13290,25 @@
               }
             ]
           },
-          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"}
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {

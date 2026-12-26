@@ -7,7 +7,7 @@
     "gameSystemRevision": 1,
     "library": false,
     "publicationId": "6f16-791a-3a26-4c72",
-    "revision": 15,
+    "revision": 16,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "0b86-c521-be39-bdb4", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -6722,21 +6722,11 @@
         "type": "upgrade",
         "constraints": [
           {
-            "id": "620f-33f6-8c44-56cd",
-            "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
-            "shared": true,
-            "type": "min",
-            "value": 1
-          },
-          {
             "id": "fb1a-c02a-1344-ddda",
             "field": "selections",
-            "includeChildForces": true,
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildForces": false,
+            "includeChildSelections": false,
+            "scope": "parent",
             "shared": true,
             "type": "max",
             "value": 1
@@ -6804,18 +6794,19 @@
           },
           {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
           {
-            "field": "620f-33f6-8c44-56cd",
-            "type": "set",
-            "value": 0,
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
             "conditions": [
               {
-                "childId": "de0d-e9d3-a3b9-cf6d",
-                "childName": "Imperium - Sisters of Battle",
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
                 "field": "selections",
+                "includeChildForces": true,
                 "includeChildSelections": false,
-                "scope": "primary-catalogue",
+                "scope": "roster",
                 "shared": true,
-                "type": "notInstanceOf",
+                "type": "lessThan",
                 "value": 1
               }
             ]

@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "b130-8bb7-8c88-c520",
-    "revision": 6,
+    "revision": 7,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Imperium - Imperial Guard", "id": "07c6-d097-6732-93db", "targetId": "ae00-f16b-1c93-5c92", "type": "catalogue"},
@@ -221,7 +221,14 @@
       {"name": "Deliverance Blood Surge", "id": "4ddf-1518-b6db-3921", "hidden": false},
       {"name": "Heart of the Cult", "id": "accf-bc36-96f3-f80e", "hidden": false},
       {"name": "Jackal Pack", "id": "bc3d-b778-d1fa-64d2", "hidden": false},
-      {"name": "Warriors of the Star God", "id": "62e1-6980-2389-b230", "hidden": false}
+      {"name": "Warriors of the Star God", "id": "62e1-6980-2389-b230", "hidden": false},
+      {"name": "[Agri World]", "id": "60c1-a396-b79d-c589", "hidden": false},
+      {"name": "[Death World]", "id": "b86c-6e80-dc79-c8e2", "hidden": false},
+      {"name": "[Forge World]", "id": "efdd-37f7-eeb8-6d71", "hidden": false},
+      {"name": "[Hive World]", "id": "1306-3f95-44a1-ea21", "hidden": false},
+      {"name": "[Mining World]", "id": "cf03-de47-1fa4-125e", "hidden": false},
+      {"name": "[Shrine World]", "id": "89c6-9589-0846-93e4", "hidden": false},
+      {"name": "[Void Station]", "id": "2133-4b33-fb98-bdd8", "hidden": false}
     ],
     "entryLinks": [
       {
@@ -1023,6 +1030,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "efdd-37f7-eeb8-6d71"}],
                 "rules": [
                   {
                     "name": "Forge World",
@@ -1038,6 +1046,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "1306-3f95-44a1-ea21"}],
                 "rules": [
                   {
                     "name": "Hive World",
@@ -1053,6 +1062,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "b86c-6e80-dc79-c8e2"}],
                 "rules": [
                   {
                     "name": "Death World",
@@ -1068,6 +1078,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "60c1-a396-b79d-c589"}],
                 "rules": [
                   {
                     "name": "Agri World",
@@ -1083,6 +1094,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "89c6-9589-0846-93e4"}],
                 "rules": [
                   {
                     "name": "Shrine World",
@@ -1103,7 +1115,8 @@
                     "type": "and",
                     "modifiers": [
                       {"affects": "entries.recursive.fa9d-896e-a495-babb.profiles.Unit", "field": "0ad1-8e51-6f8f-ec14", "scope": "force", "type": "increment", "value": 1},
-                      {"affects": "entries.recursive.560f-2dca-57fb-5997.profiles.Unit", "field": "0ad1-8e51-6f8f-ec14", "scope": "force", "type": "increment", "value": 1}
+                      {"affects": "entries.recursive.560f-2dca-57fb-5997.profiles.Unit", "field": "0ad1-8e51-6f8f-ec14", "scope": "force", "type": "increment", "value": 1},
+                      {"field": "category", "scope": "force", "type": "add", "value": "cf03-de47-1fa4-125e"}
                     ]
                   }
                 ],
@@ -1122,6 +1135,7 @@
                 "hidden": false,
                 "import": true,
                 "type": "upgrade",
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "2133-4b33-fb98-bdd8"}],
                 "rules": [
                   {
                     "name": "Void Station",
@@ -8804,14 +8818,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "938f-5989-6f1c-108c",
-                        "childName": "Shrine World",
+                        "childId": "89c6-9589-0846-93e4",
+                        "childName": "[Shrine World]",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -8854,14 +8868,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "f974-1f72-4547-6b0d",
-                        "childName": "Hive World",
+                        "childId": "1306-3f95-44a1-ea21",
+                        "childName": "[Hive World]",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -8904,14 +8918,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "85fc-4b3b-d6d4-aa65",
-                        "childName": "Death World",
+                        "childId": "b86c-6e80-dc79-c8e2",
+                        "childName": "[Death World]",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -8954,14 +8968,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "37bf-aa15-4380-432a",
-                        "childName": "Agri World",
+                        "childId": "60c1-a396-b79d-c589",
+                        "childName": "[Agri World]",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -9003,14 +9017,14 @@
                         "value": 1
                       },
                       {
-                        "childId": "9d58-ca6f-be19-582d",
-                        "childName": "Mining World",
+                        "childId": "cf03-de47-1fa4-125e",
+                        "childName": "[Mining World]",
                         "field": "selections",
-                        "includeChildForces": true,
-                        "includeChildSelections": true,
+                        "includeChildForces": false,
+                        "includeChildSelections": false,
                         "scope": "force",
                         "shared": true,
-                        "type": "lessThan",
+                        "type": "notInstanceOf",
                         "value": 1
                       }
                     ]
@@ -9173,14 +9187,14 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "6443-d620-f51f-5e85",
-                "childName": "Void Station",
+                "childId": "2133-4b33-fb98-bdd8",
+                "childName": "[Void Station]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],
@@ -9305,10 +9319,7 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [
-          {"id": "6d6c-0250-592d-8152", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
-          {"id": "c83a-ec59-2886-fb39", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
-        ],
+        "constraints": [{"id": "c83a-ec59-2886-fb39", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
         "modifierGroups": [
           {
             "comment": "Anointed Throng",
@@ -9388,7 +9399,25 @@
               }
             ]
           },
-          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"}
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
@@ -11273,14 +11302,14 @@
             "type": "and",
             "conditions": [
               {
-                "childId": "8cac-3de3-3c6d-b3b8",
-                "childName": "Forge World",
+                "childId": "efdd-37f7-eeb8-6d71",
+                "childName": "[Forge World]",
                 "field": "selections",
-                "includeChildForces": true,
-                "includeChildSelections": true,
+                "includeChildForces": false,
+                "includeChildSelections": false,
                 "scope": "force",
                 "shared": true,
-                "type": "atLeast",
+                "type": "instanceOf",
                 "value": 1
               }
             ],

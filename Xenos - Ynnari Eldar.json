@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 12,
     "library": false,
-    "revision": 4,
+    "revision": 5,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Xenos - Dark Eldar", "id": "cb45-980b-bbd6-a62f", "importRootEntries": false, "targetId": "4263-1bad-6fa8-e501", "type": "catalogue"},
@@ -1387,10 +1387,38 @@
         "import": true,
         "type": "upgrade",
         "constraints": [
-          {"id": "7c27-9500-6dc4-0b60", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "min", "value": 1},
-          {"id": "b3e0-43fb-c83f-d454", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}
+          {
+            "id": "b3e0-43fb-c83f-d454",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
         ],
-        "modifiers": [{"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"}]
+        "modifiers": [
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [

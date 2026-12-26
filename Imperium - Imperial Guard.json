@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "5b81-795c-38b3-285c",
-    "revision": 18,
+    "revision": 19,
     "type": "catalogue",
     "catalogueLinks": [{"name": "New Catalogue (link)", "id": "bf05-3f00-89ae-d163", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -1071,6 +1071,10 @@
         "hidden": false,
         "targetId": "f3ce-0d87-a157-ae55",
         "type": "selectionEntry",
+        "entryLinks": [
+          {"name": "Warlord Trait", "id": "d2f5-2735-c92d-4594", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"},
+          {"name": "Warlord", "id": "c3f3-c9d5-4e00-d651", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"}
+        ],
         "modifiers": [
           {
             "field": "hidden",
@@ -1732,33 +1736,7 @@
         "targetId": "f4e3-84c6-4ecb-c696",
         "type": "selectionEntry",
         "entryLinks": [
-          {
-            "name": "Warlord Trait",
-            "id": "83f4-b75c-a19c-733b",
-            "hidden": false,
-            "import": true,
-            "targetId": "bf4b-cbce-cfac-ddce",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "544d-0eb3-a4ab-4540",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "notInstanceOf",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          },
+          {"name": "Warlord Trait", "id": "83f4-b75c-a19c-733b", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"},
           {"name": "Relic", "id": "2ece-3e96-73f2-d5e8", "hidden": false, "import": true, "targetId": "7486-e3dc-24c1-e3cb", "type": "selectionEntryGroup"}
         ]
       },
@@ -3381,7 +3359,8 @@
                 ]
               }
             ]
-          }
+          },
+          {"name": "Relic", "id": "959a-5837-6e87-b11c", "hidden": false, "import": true, "targetId": "7486-e3dc-24c1-e3cb", "type": "selectionEntryGroup"}
         ],
         "modifiers": [
           {
@@ -6836,7 +6815,7 @@
           {"name": "Vehicle", "id": "f37f-6758-37e8-e4f9", "hidden": false, "primary": false, "targetId": "0177-02e2-2373-23eb"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 140}],
-        "entryLinks": [{"name": "Warlord", "id": "3aab-71b5-9cf7-ef56", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}],
+        "entryLinks": [{"name": "Warlord", "id": "3aab-71b5-9cf7-ef56", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"}],
         "infoGroups": [
           {
             "name": "Regiment Allegiance",
@@ -7213,40 +7192,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "fba2-d995-55c8-6d81-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "3aab-71b5-9cf7-ef56",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "fba2-d995-55c8-6d81-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "3aab-71b5-9cf7-ef56",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "fba2-d995-55c8-6d81-min", "type": "set", "value": 1}, {"field": "fba2-d995-55c8-6d81-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -7279,7 +7240,7 @@
           {"name": "Cavalry", "id": "07ab-626a-59e3-3a1d", "hidden": false, "primary": false, "targetId": "ba7d-58f2-ee40-fc55"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 85}],
-        "entryLinks": [{"name": "Warlord", "id": "2c34-bf00-bea6-594b", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}],
+        "entryLinks": [{"name": "Warlord", "id": "2c34-bf00-bea6-594b", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"}],
         "infoGroups": [
           {
             "name": "Regiment Allegiance",
@@ -7586,40 +7547,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "f8e9-d3b2-9ce2-65ea-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "2c34-bf00-bea6-594b",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "f8e9-d3b2-9ce2-65ea-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "2c34-bf00-bea6-594b",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "f8e9-d3b2-9ce2-65ea-max", "type": "set", "value": 1}, {"field": "f8e9-d3b2-9ce2-65ea-min", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -7651,34 +7594,8 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 80}],
         "entryLinks": [
-          {"name": "Warlord", "id": "ddee-c2fa-1a9d-b4f4", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {
-            "name": "Warlord Trait",
-            "id": "1755-8cdc-c31b-ffb4",
-            "hidden": false,
-            "import": true,
-            "targetId": "bf4b-cbce-cfac-ddce",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "ddee-c2fa-1a9d-b4f4",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
+          {"name": "Warlord", "id": "ddee-c2fa-1a9d-b4f4", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
+          {"name": "Warlord Trait", "id": "1755-8cdc-c31b-ffb4", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"}
         ],
         "infoGroups": [
           {
@@ -8183,44 +8100,26 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "3ecc-fccc-5166-496c-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "c96d-13b3-99dc-a3ac",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "3ecc-fccc-5166-496c-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "c96d-13b3-99dc-a3ac",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "3ecc-fccc-5166-496c-min", "type": "set", "value": 1}, {"field": "3ecc-fccc-5166-496c-max", "type": "set", "value": 1}]
               }
             ]
           },
-          {"name": "Warlord", "id": "c96d-13b3-99dc-a3ac", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "c96d-13b3-99dc-a3ac", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Grav-Chutes",
             "id": "9128-e3ce-b069-9392",
@@ -12170,7 +12069,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 95}],
         "entryLinks": [
-          {"name": "Warlord", "id": "5973-c8a9-51af-1da6", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "5973-c8a9-51af-1da6", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Grav-Chutes",
             "id": "b0cb-16e6-1cc1-5fdf",
@@ -12542,40 +12441,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "00f4-4e2a-b630-e143-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "5973-c8a9-51af-1da6",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "00f4-4e2a-b630-e143-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "5973-c8a9-51af-1da6",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "00f4-4e2a-b630-e143-min", "type": "set", "value": 1}, {"field": "00f4-4e2a-b630-e143-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -12609,7 +12490,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 75}],
         "entryLinks": [
-          {"name": "Warlord", "id": "3704-6390-47d0-0d2a", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "3704-6390-47d0-0d2a", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Grav-Chutes",
             "id": "fa32-0d69-e907-ca60",
@@ -12912,40 +12793,22 @@
               {"id": "7c75-8dd3-01f2-02ac-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 0},
               {"id": "7c75-8dd3-01f2-02ac-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 0}
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "7c75-8dd3-01f2-02ac-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "3704-6390-47d0-0d2a",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
                     "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "7c75-8dd3-01f2-02ac-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "3704-6390-47d0-0d2a",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": false,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "7c75-8dd3-01f2-02ac-min", "type": "set", "value": 1}, {"field": "7c75-8dd3-01f2-02ac-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -12979,7 +12842,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 65}],
         "entryLinks": [
-          {"name": "Warlord", "id": "9011-ec22-07b2-2602", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "9011-ec22-07b2-2602", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Draconian Disciplinarian",
             "id": "94fa-f3ba-16f8-3fd1",
@@ -13009,40 +12872,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "407b-6dc3-399b-54a4-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "9011-ec22-07b2-2602",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "407b-6dc3-399b-54a4-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "9011-ec22-07b2-2602",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "407b-6dc3-399b-54a4-min", "type": "set", "value": 1}, {"field": "407b-6dc3-399b-54a4-max", "type": "set", "value": 1}]
               }
             ]
           },
@@ -13472,7 +13317,7 @@
             "defaultAmount": "1",
             "hidden": false,
             "import": true,
-            "targetId": "da73-92e8-6d36-176a",
+            "targetId": "ed56-c12c-50fa-6373",
             "type": "selectionEntry",
             "constraints": [
               {"id": "58cc-6589-e717-9227-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
@@ -13807,7 +13652,7 @@
             "constraints": [
               {
                 "id": "3a17-1a2e-7d39-68fc-min",
-                "automatic": true,
+                "automatic": false,
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -13817,7 +13662,7 @@
               },
               {
                 "id": "3a17-1a2e-7d39-68fc-max",
-                "automatic": true,
+                "automatic": false,
                 "field": "selections",
                 "includeChildSelections": false,
                 "scope": "parent",
@@ -16916,7 +16761,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 140}],
         "entryLinks": [
-          {"name": "Warlord", "id": "add2-404f-faf3-bdef", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "add2-404f-faf3-bdef", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Grav-Chutes",
             "id": "b556-fedd-4470-efb9",
@@ -17306,40 +17151,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "de4d-29a2-dd8f-e9b0-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "add2-404f-faf3-bdef",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "de4d-29a2-dd8f-e9b0-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "add2-404f-faf3-bdef",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "de4d-29a2-dd8f-e9b0-max", "type": "set", "value": 1}, {"field": "de4d-29a2-dd8f-e9b0-min", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -17373,7 +17200,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 75}],
         "entryLinks": [
-          {"name": "Warlord", "id": "dbca-d005-9e86-f48e", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "dbca-d005-9e86-f48e", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Grav-Chutes",
             "id": "bc67-1a2b-4ce8-96c6",
@@ -17679,40 +17506,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "0c9d-a5a5-f4e1-0d03-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "dbca-d005-9e86-f48e",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "0c9d-a5a5-f4e1-0d03-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "dbca-d005-9e86-f48e",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "0c9d-a5a5-f4e1-0d03-max", "type": "set", "value": 1}, {"field": "0c9d-a5a5-f4e1-0d03-min", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -17746,7 +17555,7 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 75}],
         "entryLinks": [
-          {"name": "Warlord", "id": "3d22-968a-5b54-46a1", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "3d22-968a-5b54-46a1", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Grav-Chutes",
             "id": "43d8-440d-a3c1-2f6c",
@@ -18081,40 +17890,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "3869-927d-1db8-fb4c-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "3d22-968a-5b54-46a1",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "instanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "3869-927d-1db8-fb4c-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "3d22-968a-5b54-46a1",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "3869-927d-1db8-fb4c-max", "type": "set", "value": 1}, {"field": "3869-927d-1db8-fb4c-min", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -25577,7 +25368,7 @@
               }
             ]
           },
-          {"name": "Warlord", "id": "ba81-ba12-b7cb-0dec", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
+          {"name": "Warlord", "id": "ba81-ba12-b7cb-0dec", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
           {
             "name": "Vetran",
             "id": "2a1d-3aa2-1e21-9dea",
@@ -25686,33 +25477,7 @@
               }
             ]
           },
-          {
-            "name": "Warlord Trait",
-            "id": "91e4-4cb5-574a-a085",
-            "hidden": false,
-            "import": true,
-            "targetId": "bf4b-cbce-cfac-ddce",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "ba81-ba12-b7cb-0dec",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
+          {"name": "Warlord Trait", "id": "91e4-4cb5-574a-a085", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Character", "id": "2c56-8620-6c24-de9e", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -29001,34 +28766,8 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 130}],
         "entryLinks": [
-          {"name": "Warlord", "id": "8a58-909b-f06f-b69c", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {
-            "name": "Warlord Trait",
-            "id": "5721-77af-4a47-4ccc",
-            "hidden": false,
-            "import": true,
-            "targetId": "bf4b-cbce-cfac-ddce",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "8a58-909b-f06f-b69c",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
+          {"name": "Warlord", "id": "8a58-909b-f06f-b69c", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
+          {"name": "Warlord Trait", "id": "5721-77af-4a47-4ccc", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Character", "id": "99ba-683a-cca2-e0e9", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -29233,7 +28972,7 @@
           {"name": "Cavalry", "id": "bd2f-8416-e4a7-2cad", "hidden": false, "primary": false, "targetId": "ba7d-58f2-ee40-fc55"}
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 120}],
-        "entryLinks": [{"name": "Warlord", "id": "90e9-64c6-7be3-0121", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}],
+        "entryLinks": [{"name": "Warlord", "id": "90e9-64c6-7be3-0121", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"}],
         "infoLinks": [
           {"name": "Supreme Commander", "id": "35b6-27f3-0b73-d5c5", "hidden": false, "targetId": "563e-63e5-718c-ccce", "type": "rule"},
           {"name": "Character", "id": "5068-af6e-c6c1-3adf", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -29380,40 +29119,22 @@
                 "value": 0
               }
             ],
-            "modifiers": [
+            "modifierGroups": [
               {
-                "field": "86e5-a119-62c9-eacd-min",
-                "type": "set",
-                "value": 1,
+                "type": "and",
                 "conditions": [
                   {
-                    "childId": "90e9-64c6-7be3-0121",
+                    "childId": "544d-0eb3-a4ab-4540",
                     "childName": "Warlord",
                     "field": "selections",
-                    "includeChildSelections": true,
+                    "includeChildSelections": false,
                     "scope": "unit",
                     "shared": true,
-                    "type": "atLeast",
+                    "type": "notInstanceOf",
                     "value": 1
                   }
-                ]
-              },
-              {
-                "field": "86e5-a119-62c9-eacd-max",
-                "type": "set",
-                "value": 1,
-                "conditions": [
-                  {
-                    "childId": "90e9-64c6-7be3-0121",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "unit",
-                    "shared": true,
-                    "type": "atLeast",
-                    "value": 1
-                  }
-                ]
+                ],
+                "modifiers": [{"field": "86e5-a119-62c9-eacd-min", "type": "set", "value": 1}, {"field": "86e5-a119-62c9-eacd-max", "type": "set", "value": 1}]
               }
             ],
             "rules": [
@@ -31033,34 +30754,8 @@
               }
             ]
           },
-          {"name": "Warlord", "id": "554e-c687-bbb5-e04d", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {
-            "name": "Warlord Trait",
-            "id": "b6b8-ae7b-ce17-98e4",
-            "hidden": false,
-            "import": true,
-            "targetId": "bf4b-cbce-cfac-ddce",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "554e-c687-bbb5-e04d",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
+          {"name": "Warlord", "id": "554e-c687-bbb5-e04d", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
+          {"name": "Warlord Trait", "id": "b6b8-ae7b-ce17-98e4", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Character", "id": "dadc-131b-8b53-d8c1", "hidden": false, "targetId": "6fc6-d895-fab7-0c9a", "type": "rule"},
@@ -32259,34 +31954,8 @@
               }
             ]
           },
-          {"name": "Warlord", "id": "6240-4dd1-c5f9-238c", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {
-            "name": "Warlord Trait",
-            "id": "971a-7c6d-5c08-d2c1",
-            "hidden": false,
-            "import": true,
-            "targetId": "bf4b-cbce-cfac-ddce",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "6240-4dd1-c5f9-238c",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
+          {"name": "Warlord", "id": "6240-4dd1-c5f9-238c", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
+          {"name": "Warlord Trait", "id": "971a-7c6d-5c08-d2c1", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Stalling Machine Spirit", "id": "c391-f280-8170-2fce", "hidden": false, "targetId": "0ed7-8559-ccfc-f7c2", "type": "rule"},
@@ -32317,34 +31986,8 @@
         ],
         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 70}],
         "entryLinks": [
-          {"name": "Warlord", "id": "71fa-4d4d-1075-2dcd", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"},
-          {
-            "name": "Warlord Trait",
-            "id": "7cf2-c8af-3d1d-c56b",
-            "hidden": false,
-            "import": true,
-            "targetId": "bf4b-cbce-cfac-ddce",
-            "type": "selectionEntryGroup",
-            "modifiers": [
-              {
-                "field": "hidden",
-                "type": "set",
-                "value": true,
-                "conditions": [
-                  {
-                    "childId": "71fa-4d4d-1075-2dcd",
-                    "childName": "Warlord",
-                    "field": "selections",
-                    "includeChildSelections": true,
-                    "scope": "parent",
-                    "shared": true,
-                    "type": "lessThan",
-                    "value": 1
-                  }
-                ]
-              }
-            ]
-          }
+          {"name": "Warlord", "id": "71fa-4d4d-1075-2dcd", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"},
+          {"name": "Warlord Trait", "id": "7cf2-c8af-3d1d-c56b", "hidden": false, "import": true, "targetId": "bf4b-cbce-cfac-ddce", "type": "selectionEntryGroup"}
         ],
         "infoLinks": [
           {"name": "Fade & Fire", "id": "5a4a-b32c-9228-c7ff", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
@@ -36784,7 +36427,7 @@
             "constraints": [{"id": "f636-1d61-775f-64b5", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}]
           },
           {"name": "Auxiliary Troops", "id": "5c12-6bd8-5fed-9730", "hidden": false, "import": true, "targetId": "491c-bfd9-f93a-ac14", "type": "selectionEntry"},
-          {"name": "Warlord", "id": "64fd-c2a8-3e9c-f82e", "hidden": false, "import": true, "targetId": "da73-92e8-6d36-176a", "type": "selectionEntry"}
+          {"name": "Warlord", "id": "64fd-c2a8-3e9c-f82e", "hidden": false, "import": true, "targetId": "ed56-c12c-50fa-6373", "type": "selectionEntry"}
         ],
         "infoLinks": [
           {"name": "Officer (x)", "id": "5734-ba77-5532-396f", "hidden": false, "targetId": "6147-10c3-9462-def2", "type": "rule"},
@@ -38805,6 +38448,110 @@
           {"name": "Firing Protocols (x)", "id": "8a89-1191-8ab1-491f", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
           {"name": "Fade & Fire", "id": "8773-e9c6-4e84-bbfd", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"}
         ]
+      },
+      {
+        "name": "Warlord",
+        "id": "ed56-c12c-50fa-6373",
+        "hidden": false,
+        "import": true,
+        "type": "upgrade",
+        "categoryLinks": [{"name": "Warlord", "id": "7a6a-4341-2fc4-576e", "hidden": false, "primary": true, "targetId": "544d-0eb3-a4ab-4540"}],
+        "constraints": [{"id": "3419-783d-14e2-7b71", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditionGroups": [
+              {
+                "type": "or",
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "32ec-1b0c-3325-937c",
+                        "childName": "HQ",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "d6f4-f5a3-6dc4-1418",
+                        "childName": "Free Force Organization",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  },
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "4557-559f-8aa4-e8dc",
+                        "childName": "Armoured Company",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      },
+                      {
+                        "childId": "0177-02e2-2373-23eb",
+                        "childName": "Vehicle",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "unit",
+                        "shared": true,
+                        "type": "notInstanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ],
+                "conditions": [
+                  {
+                    "childId": "24ec-3d2c-456d-fe9a",
+                    "childName": "Allied Detatchment",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "instanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {"field": "category", "scope": "unit", "type": "add", "value": "544d-0eb3-a4ab-4540"},
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Roster requires 1 selection of Warlord",
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
       }
     ],
     "sharedSelectionEntryGroups": [
@@ -38819,8 +38566,8 @@
             "id": "f2fc-c57d-1325-cf8f",
             "automatic": true,
             "field": "selections",
-            "includeChildSelections": true,
-            "scope": "roster",
+            "includeChildSelections": false,
+            "scope": "parent",
             "shared": true,
             "type": "max",
             "value": 1
@@ -38830,6 +38577,25 @@
           {"name": "Draconian Disciplinarian", "id": "c1e0-dbef-0806-7e10", "hidden": false, "import": true, "targetId": "d065-3e96-bf5e-0af9", "type": "selectionEntry"},
           {"name": "Master of Command", "id": "39f0-dfec-0903-467a", "hidden": false, "import": true, "targetId": "1cb9-6a30-2235-65a6", "type": "selectionEntry"},
           {"name": "Grand Strategist", "id": "9e41-6319-7639-b395", "hidden": false, "import": true, "targetId": "d119-170b-a3dc-ce8b", "type": "selectionEntry"}
+        ],
+        "modifiers": [
+          {
+            "field": "hidden",
+            "type": "set",
+            "value": true,
+            "conditions": [
+              {
+                "childId": "544d-0eb3-a4ab-4540",
+                "childName": "Warlord",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "unit",
+                "shared": true,
+                "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          }
         ]
       },
       {
