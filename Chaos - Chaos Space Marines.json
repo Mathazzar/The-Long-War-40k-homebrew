@@ -7,7 +7,7 @@
     "gameSystemRevision": 9,
     "library": false,
     "publicationId": "cd32-7680-79bc-f6c6",
-    "revision": 11,
+    "revision": 12,
     "type": "catalogue",
     "catalogueLinks": [
       {"name": "Chaos - shared rules", "id": "e987-556f-6a19-3a66", "targetId": "168b-7a05-c2ee-575e", "type": "catalogue"},
@@ -2246,23 +2246,23 @@
                       {
                         "childId": "205a-c2b1-551c-544c",
                         "childName": "Coils of the Hydra",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildForces": true,
                         "includeChildSelections": false,
                         "scope": "roster",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "lessThan",
                         "value": 1
                       },
                       {
                         "childId": "d6d6-4cc1-45e4-a22e",
                         "childName": "Butcher Horde",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildForces": true,
                         "includeChildSelections": false,
                         "scope": "roster",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "lessThan",
                         "value": 1
                       }
                     ]
@@ -2865,6 +2865,20 @@
                       }
                     ]
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "47aa-eaf3-749b-ea7f",
+                    "description": "● You may field Raptors as Troops choices instead of Fast Attack choices.\n● You may field Heldrakes as Heavy Support choices instead of Flyer choices.\n● You may field Hell Blades as Fast Attack choices instead of Flyer choices.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "a65d-5aa0-77e8-b6bb",
+                    "description": "● Your army must include at least 2 units of Raptors.\n● Your Warlord must be equipped with a Jump Pack or Wings.\n● Your army may not include more Heavy Support Choices than it does Fast Attack Choices.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -2937,6 +2951,20 @@
                       }
                     ]
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "21bc-54d1-5f35-64cf",
+                    "description": "● You may field Possessed as Troops choices.\n● You may field Warp Talons as Elite choices.\n● During deployment, you may select 1 additional unit in your army to roll on the Chaos Boons table.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "3f55-92b0-b906-01c6",
+                    "description": "● Your army must include at least 2 units of Possessed.\n● Your army must include at least 1 Chaos Lord, upgraded to a Master of Possessions.\n● Your army must include more units with the Infantry type than any other type.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -2955,6 +2983,20 @@
                       {"affects": "self.entries.forces.recursive.4e5f-994d-8fbf-50ba", "field": "category", "scope": "roster", "type": "add", "value": "8fbe-309c-5b05-e162"},
                       {"field": "category", "scope": "force", "type": "add", "value": "4bc0-da36-5c66-6bac"}
                     ]
+                  }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "2790-7176-8087-c3e6",
+                    "description": "● You may field Venom Crawlers as Troops choices with the Support Squad special rule.\n● You may field Fiend Packs as Elite choices.\n● Defiler units gain the Battle Smith (1) special rule but may only attempt to perform the Rite of Corruption.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "5823-c89b-3fe9-44a7",
+                    "description": "● Your army must include at least 2 units of Daemon Engines.\n● Your army must include at least 1 Chaos Champion, upgraded to a Warp Smith.\n● Your army must include more units with the Monster type than any other type.",
+                    "hidden": false
                   }
                 ]
               },
@@ -2999,6 +3041,20 @@
                       }
                     ]
                   }
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "5c9e-350f-29e6-9fd4",
+                    "description": "● Land Raiders in your army gain the Move Through Cover special rule.\n● The Rhino APC increases its Firing Ports (1) special rule to Firing Ports (2).\n● Rhino APC units gain the Battle Smith (1) special rule but may only attempt to perform the Rite of Repair.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "5249-048e-02c0-5e44",
+                    "description": "● Your army must include at least 1 Land Raider.\n● All Infantry units in your army must begin the game embarked in a Transport or placed in reserves.\n● For every Infantry type unit in your army with the Despoiler keyword, you must include 1 Vehicle type unit with the Transport keywords.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -3009,7 +3065,21 @@
                 "page": "31",
                 "publicationId": "cd32-7680-79bc-f6c6",
                 "type": "upgrade",
-                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "077e-7cd1-1886-086f"}]
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "077e-7cd1-1886-086f"}],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "1ad2-03eb-6079-96fc",
+                    "description": "● Any unit with the Terminator or Veteran Keywords may be taken as Troops choices instead of as their regular choice.\n● You can select one Chaos Space Marine Infantry or Cavalry unit that does not have the Veteran keyword to include in your army. It gains the Veteran keyword.\n● While your Warlord is alive, any unit that can draw visibility to your Warlord from your army may use the Warlord’s Leadership (LD) characteristic for Pinning and Panic tests.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "9fdc-e756-4a25-1f84",
+                    "description": "● Your army must include at least 2 Chosen units.\n● All Troops choices in your army must have the Terminator or Veteran keyword.\n● If your Warlord is slain, you lose D3 Victory Points at the end of the game.",
+                    "hidden": false
+                  }
+                ]
               }
             ]
           }

@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 12,
     "library": true,
-    "revision": 5,
+    "revision": 6,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "Eldar", "id": "81ca-5e36-e460-bc33", "hidden": false},
@@ -267,7 +267,19 @@
         "hidden": false,
         "import": true,
         "type": "upgrade",
-        "constraints": [{"id": "0557-77cf-5ac2-752a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}],
+        "constraints": [
+          {"id": "0557-77cf-5ac2-752a", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1},
+          {
+            "id": "084e-d474-a717-0ffe",
+            "automatic": true,
+            "field": "selections",
+            "includeChildSelections": false,
+            "scope": "parent",
+            "shared": true,
+            "type": "min",
+            "value": 0
+          }
+        ],
         "modifiers": [
           {
             "field": "hidden",
@@ -301,6 +313,24 @@
                 "scope": "roster",
                 "shared": true,
                 "type": "lessThan",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "comment": "Dark Eldar; Real Space Raid",
+            "field": "084e-d474-a717-0ffe",
+            "type": "set",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "cebb-72b7-d049-6c10",
+                "childName": "W-1",
+                "field": "selections",
+                "includeChildSelections": true,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
