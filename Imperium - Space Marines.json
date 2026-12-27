@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "1606-03fb-e01d-e0cf",
-    "revision": 28,
+    "revision": 29,
     "type": "catalogue",
     "catalogueLinks": [
       {
@@ -10612,12 +10612,12 @@
                               {
                                 "childId": "41ca-4b23-3628-28b8",
                                 "childName": "[Space Wolves]",
-                                "field": "selections",
+                                "field": "forces",
                                 "includeChildForces": true,
                                 "includeChildSelections": false,
                                 "scope": "roster",
                                 "shared": true,
-                                "type": "notInstanceOf",
+                                "type": "lessThan",
                                 "value": 1
                               },
                               {
@@ -10682,12 +10682,12 @@
                           {
                             "childId": "62b1-3564-27e6-ebbb",
                             "childName": "[Minotaurs]",
-                            "field": "selections",
+                            "field": "forces",
                             "includeChildForces": true,
                             "includeChildSelections": false,
                             "scope": "roster",
                             "shared": true,
-                            "type": "notInstanceOf",
+                            "type": "lessThan",
                             "value": 1
                           },
                           {
@@ -10707,12 +10707,12 @@
                       {
                         "childId": "6e84-25be-0f58-4c5e",
                         "childName": "[Dark Angels]",
-                        "field": "selections",
+                        "field": "forces",
                         "includeChildForces": true,
                         "includeChildSelections": false,
                         "scope": "roster",
                         "shared": true,
-                        "type": "notInstanceOf",
+                        "type": "lessThan",
                         "value": 1
                       }
                     ]
@@ -11168,6 +11168,20 @@
                     ]
                   },
                   {"field": "category", "scope": "force", "type": "add", "value": "c17b-f536-22f6-85d0"}
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "183b-79c5-6ce6-2047",
+                    "description": "• At the beginning of each Battle Round, you may select one of the following benefits. A different benefit must be selected each Round:\no All Space Marine units gain Hatred (Infantry).\no All Space Marine units gain the Night Vision special rule.\no All Space Marine units may re-roll hit rolls of 1 with ‘Chain’ and ‘Bolt’ Weapons.\no All Space Marine units gain the Hammer of Wrath (1) special rule. If they already have the Hammer of Wrath (x) special rule, they increase the value of X by 1.\no All Space Marine units gain the Sprint (2) special rule.\no All ‘Flame’, ‘Melta’, ‘Plasma’, ‘Bio-Plasma’, ‘Las’ weapons have -1 to Wound rolls against Space Marine units.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "88bb-aa30-d881-f1df",
+                    "description": "• Your army may not select an Allegiance.\n• Your army must may only include the following units:\no Space Marine Captain.\no Space Marine Lieutenant.\no Tactical Squad.\no Bladeguard Veterans.\no Redemptor Dreadnought.\no Drop Pod.\no Impulsor.\no Bike Squad.\no Reiver Squad.\no Invader ATV.\no Inceptor Squad.\no Storm Speeder.\no Suppressor Squad.\no Firestrike Servo Turret.\no Weapon Support Squad.\no Gravis Support Squad.\no Gladiator Assault Tank.\no Repulsor.\no Repulsor Executioner.\no Hammerfall Bunker.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -11178,7 +11192,21 @@
                 "page": "27",
                 "publicationId": "1606-03fb-e01d-e0cf",
                 "type": "upgrade",
-                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "9211-15dd-0899-a400"}]
+                "modifiers": [{"field": "category", "scope": "force", "type": "add", "value": "9211-15dd-0899-a400"}],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "e7fb-4892-8425-2c6a",
+                    "description": "• You may place more than 50% of your army in reserves.\n• You may field Assault Marines as Troops choices instead of Fast Attack choices.\n• Drop Pod units in your army may always set to Overwatch.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "6b14-28e2-a26c-4377",
+                    "description": "• All units in this force must begin deployment in a Drop Pod Dedicated Transports unless they have the Deep Strike or Infiltrate special rule.\n• Your army may not include Vehicles type units with the Fire Support or Close Support keywords.\n• Your army must include more Infantry units with the Battle Line and Close Support Keyword than the Fire Support Keyword.",
+                    "hidden": false
+                  }
+                ]
               },
               {
                 "name": "Armoured Support",
@@ -11209,6 +11237,20 @@
                     ]
                   },
                   {"field": "category", "scope": "force", "type": "add", "value": "d192-300d-6e29-cd79"}
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "240f-1fde-7028-bc09",
+                    "description": "• You may field Predator Tanks as Elites choices instead of Heavy Support choices.\n• You may field Stalker AA Tanks as Elites choices.\n• You may select 1 Predator Tank or Gladiator Tank in your army to be upgraded to a Tank Commander. That Tank Commander gains +1 to its Ballistic Skill (BS), Attacks (A) and Leadership (LD) characteristics. The Tank Commander must be your Warlord. It gains the Character Keyword.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "e848-9de2-c158-96fa",
+                    "description": "• Your army must include more Vehicle type units with the Fire Support keyword than Vehicle type units with the Close Support Keyword.\n• Your army must include at least 2 Vehicle type unit per 1000pts.\n• Your army must include1 unit with the Tech-Priest Keyword per 1000pts.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -11222,6 +11264,20 @@
                 "modifiers": [
                   {"affects": "entries.recursive.443e-8295-c60e-0b05", "field": "category", "scope": "force", "type": "add", "value": "5a72-5b02-8cc1-81ea"},
                   {"field": "category", "scope": "force", "type": "add", "value": "3bf0-4fc8-dea1-90ac"}
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "e0cb-db96-71ea-3f59",
+                    "description": "• You may take 1 Rhino APC per unit instead of per 1 Troops or Elites choice.\n• Rhino APC’s in your army gain Firing Ports (2).\n• Razorback IFV and Impulsor units in your army gain the Outflank special rule.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "8d49-eeb2-fcc5-4580",
+                    "description": "• All Infantry units in your army must begin the game embarked in a Transport.\n• For every Infantry type unit in your army with the Battle Line keyword, you must include 1 unit with the Transport keyword.\n• Your army may not contain any Dreadnought units.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -11266,6 +11322,20 @@
                     ]
                   },
                   {"field": "category", "scope": "force", "type": "add", "value": "7f5d-3fa3-1e92-3228"}
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "2385-a302-a5ea-653b",
+                    "description": "• You may field Incursors as an Elites choice.\n• You may field the Invictor Tactical Warsuit as a Heavy Support choice.\n• Infiltrators ignore the Support Squad special rule in your army.",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "1b53-1de2-4358-9290",
+                    "description": "• Your army may not include Infantry units that are not equipped with either Phobos or Scout Armour except for Suppressor Squads.\n• Your army may not include any Vehicle or Walker units that do not have the Scout, Outflank or Infiltrate special rules.\n• Your army must include at least 2 units of Infiltrators per 1,000pts.",
+                    "hidden": false
+                  }
                 ]
               },
               {
@@ -11300,6 +11370,20 @@
                     ]
                   },
                   {"field": "category", "scope": "force", "type": "add", "value": "9260-3868-91a5-46cc"}
+                ],
+                "rules": [
+                  {
+                    "name": "Benefits",
+                    "id": "3b98-cbd1-dba1-f509",
+                    "description": "• Any unit with the Terminator or Veteran Keywords may be taken as Troops choices instead of as their regular choice.\n• You may select one Space Marine Infantry or Bike unit that does not have the Veteran keyword to include in your army. It gains the Veteran keyword.\n• Any unit that can draw visibility to your warlord or their attached unit may use the Warlord’s Leadership (LD) characteristic instead of their own for Pinning and Panic tests",
+                    "hidden": false
+                  },
+                  {
+                    "name": "Restrictions",
+                    "id": "c7f6-a1df-5033-63be",
+                    "description": "• Your army must include at least 2 Veteran Squad units.\n• All Troops choices in your army must have the Terminator or Veteran keyword.\n• If your Warlord is slain, you lose D3 Victory Points at the end of the game.",
+                    "hidden": false
+                  }
                 ]
               }
             ]
@@ -41233,7 +41317,18 @@
         "defaultSelectionEntryId": "none",
         "hidden": false,
         "import": false,
-        "constraints": [{"id": "81ae-e9a0-a457-02fb", "field": "selections", "includeChildSelections": true, "scope": "roster", "shared": true, "type": "max", "value": 1}],
+        "constraints": [
+          {
+            "id": "81ae-e9a0-a457-02fb",
+            "field": "selections",
+            "includeChildForces": true,
+            "includeChildSelections": true,
+            "scope": "roster",
+            "shared": true,
+            "type": "max",
+            "value": 1
+          }
+        ],
         "entryLinks": [
           {
             "name": "Salamanders Warlord Traits",
@@ -41330,6 +41425,23 @@
                 "scope": "unit",
                 "shared": true,
                 "type": "notInstanceOf",
+                "value": 1
+              }
+            ]
+          },
+          {
+            "field": "81ae-e9a0-a457-02fb",
+            "type": "increment",
+            "value": 1,
+            "conditions": [
+              {
+                "childId": "8f85-78a8-f644-e32b",
+                "childName": "The Reforged",
+                "field": "selections",
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "instanceOf",
                 "value": 1
               }
             ]
