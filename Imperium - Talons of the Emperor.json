@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "dc2f-4748-e72e-f22e",
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "ebc0-ca6c-2f5c-465b", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -452,59 +452,65 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
-                    "conditions": [
+                    "type": "and",
+                    "conditionGroups": [
                       {
-                        "childId": "6dd6-ae0e-57c0-a5f7",
-                        "childName": "Imperium - Talons of the Emperor",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ae00-f16b-1c93-5c92",
-                        "childName": "Imperium - Imperial Guard",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "de0d-e9d3-a3b9-cf6d",
-                        "childName": "Imperium - Sisters of Battle",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "42ee-b2e7-9d9b-3c8b",
-                        "childName": "Imperium - Adeptus Mechanicus",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3a8c-a55f-a279-a31d",
-                        "childName": "Imperium - Imperial Agents",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6dd6-ae0e-57c0-a5f7",
+                            "childName": "Imperium - Talons of the Emperor",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
-                    ]
+                    ],
+                    "conditions": [{"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -656,6 +662,1026 @@
                 ]
               }
             ]
+          }
+        ]
+      },
+      {
+        "name": "Crucible Battle Pack",
+        "id": "b5cb-f867-5163-526a",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "66bf-2228-423c-68f6", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "1826-cf2d-1091-dc6b", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntryLinks": [
+          {
+            "name": "Crucible Detatchment",
+            "id": "884a-1ade-bc66-afd6",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "ccc2-a3c8-c006-2bd4",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6dd6-ae0e-57c0-a5f7",
+                    "childName": "Imperium - Talons of the Emperor",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "1826-cf2d-1091-dc6b",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1826-cf2d-1091-dc6b",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1826-cf2d-1091-dc6b",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1826-cf2d-1091-dc6b",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Void War Battle Pack",
+        "id": "dade-57ef-2377-b506",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "0a8f-140a-6523-7a92", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "68dc-2de6-122e-91d3", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "812a-e1e9-4f5b-0a47",
+            "hidden": false,
+            "sortIndex": 1,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6dd6-ae0e-57c0-a5f7",
+                            "childName": "Imperium - Talons of the Emperor",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Void Detatchment",
+            "id": "d413-cc20-37e7-e824",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "8f24-f218-6486-ad1e",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6dd6-ae0e-57c0-a5f7",
+                    "childName": "Imperium - Talons of the Emperor",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "68dc-2de6-122e-91d3",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "68dc-2de6-122e-91d3",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "68dc-2de6-122e-91d3",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "68dc-2de6-122e-91d3",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shadow of War Battle Pack",
+        "id": "20b3-517e-ce8b-7e32",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "7197-6625-fa7a-7d18", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "ae09-5367-2d9d-efd3", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntryLinks": [
+          {
+            "name": "Shadow Detatchment",
+            "id": "39e7-8375-74b8-c4c5",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "dcca-bccf-10f6-35c7",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6dd6-ae0e-57c0-a5f7",
+                    "childName": "Imperium - Talons of the Emperor",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "ae09-5367-2d9d-efd3",
+            "type": "set",
+            "value": 800,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "ae09-5367-2d9d-efd3",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "ae09-5367-2d9d-efd3",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "ae09-5367-2d9d-efd3",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "War Games Battle Pack",
+        "id": "615d-4ed6-f74a-be97",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "6778-a080-fb5a-51bd", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "1ee5-b5a9-af2f-fe01", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntryLinks": [
+          {
+            "name": "Crusade Detatchment",
+            "id": "f9e8-74de-60ec-de52",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6dd6-ae0e-57c0-a5f7",
+                    "childName": "Imperium - Talons of the Emperor",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {"field": "name", "type": "set", "value": "War Games Detachment"}
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "1ee5-b5a9-af2f-fe01",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1ee5-b5a9-af2f-fe01",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1ee5-b5a9-af2f-fe01",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "1ee5-b5a9-af2f-fe01",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maelstrom Battle Pack",
+        "id": "8c90-6d99-4e35-5387",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "f2cf-7f53-b7b3-64e4", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "9d6d-1859-5c91-779e", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "5b4a-b158-cbdc-198a",
+            "hidden": false,
+            "sortIndex": 1,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "constraints": [
+              {
+                "id": "37f8-e26e-ceb3-57c9",
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "and",
+                    "conditionGroups": [
+                      {
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6dd6-ae0e-57c0-a5f7",
+                            "childName": "Imperium - Talons of the Emperor",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ],
+                    "conditions": [{"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Crusade Detatchment",
+            "id": "bcf3-91b9-45c9-eedc",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "b8df-5edd-1a96-7abf",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "6dd6-ae0e-57c0-a5f7",
+                    "childName": "Imperium - Talons of the Emperor",
+                    "field": "selections",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              },
+              {"field": "name", "type": "set", "value": "Maelstrom Detachment"}
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "9d6d-1859-5c91-779e",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "9d6d-1859-5c91-779e",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "9d6d-1859-5c91-779e",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "9d6d-1859-5c91-779e",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "error",
+            "type": "add",
+            "value": "{this} requires an Allied Detachment",
+            "conditions": [{"childId": "24ec-3d2c-456d-fe9a", "childName": "Allied Detatchment", "field": "forces", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
           }
         ]
       }
