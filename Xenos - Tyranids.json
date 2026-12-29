@@ -6,7 +6,7 @@
     "gameSystemId": "sys-a003-176c-de1f-4eba",
     "gameSystemRevision": 3,
     "library": false,
-    "revision": 8,
+    "revision": 9,
     "type": "catalogue",
     "categoryEntries": [
       {"name": "AdaptivePhysiology", "id": "cd3a-500c-6521-abb6", "hidden": true},
@@ -1652,6 +1652,7 @@
               {
                 "name": "Fortification",
                 "id": "ec3f-34b6-207e-49e1",
+                "comment": "!",
                 "hidden": false,
                 "targetId": "afd1-1404-6ffb-02d8",
                 "tracked": true,
@@ -1765,7 +1766,49 @@
                   }
                 ]
               },
-              {"name": "Lord of War", "id": "f491-71fa-a686-021f", "hidden": false, "targetId": "acad-b629-5cd8-4c1f", "tracked": true},
+              {
+                "name": "Lord of War",
+                "id": "f491-71fa-a686-021f",
+                "hidden": false,
+                "targetId": "acad-b629-5cd8-4c1f",
+                "tracked": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "8327-eddc-84c2-2966",
+                            "childName": "Override points limit?",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          },
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
               {"name": "Rite of War", "id": "7360-42fa-b306-0b4d", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
               {
                 "name": "Troop",
@@ -1967,6 +2010,1580 @@
           },
           {
             "field": "4661-eca6-6bbb-638a",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Crucible Battle Pack",
+        "id": "064f-0438-f9e3-cf00",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "af96-8bab-39dd-6830", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "727a-9674-dd94-0cc9", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Crucible Detachment",
+            "id": "5e2f-6c1f-9b1e-191f",
+            "hidden": false,
+            "categoryLinks": [
+              {"name": "Rite of War", "id": "8a64-8461-35b4-c9fd", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {"name": "Allegiance", "id": "4b5d-b698-9520-0662", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {
+                "name": "HQ",
+                "id": "5cd3-245f-0e33-33d0",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "ed57-5c97-3b96-b700", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "0c42-9aaa-2886-3888", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "0c42-9aaa-2886-3888",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Troop",
+                "id": "b55e-eaec-d3c8-7ffc",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "8ff6-df5b-d3f0-f5d3", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "ee81-28ac-5025-7233", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "8ff6-df5b-d3f0-f5d3",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Dedicated Transport", "id": "c1f5-89c1-ed0b-3dc2", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "1136-e2a3-1f39-59a1",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "c691-71ab-0fb9-1032", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "bebf-7e80-55bb-bebf",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "325f-3a93-6d8b-d9fa", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Heavy",
+                "id": "ab71-709d-93b8-7f7e",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "6e94-954f-4693-58cd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "ff26-e580-ac5e-6135",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "da92-294d-914c-ab1a", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "0f18-8b43-4c99-39c5",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "47dd-0ede-ff6d-28b2", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d74d-ddea-b335-d8da",
+                        "childName": "Feeder Wave",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "47dd-0ede-ff6d-28b2",
+                        "type": "increment",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7212-ae7b-bd0a-69e5",
+                                "childName": "Average (1500 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "a344-db50-458b-6942",
+                                "childName": "Small (1000 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "field": "47dd-0ede-ff6d-28b2",
+                        "type": "increment",
+                        "value": 2,
+                        "conditions": [
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Lord of War",
+                "id": "3db5-4bd3-8af6-c626",
+                "hidden": false,
+                "targetId": "acad-b629-5cd8-4c1f",
+                "tracked": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditions": [
+                      {
+                        "childId": "a344-db50-458b-6942",
+                        "childName": "Small (1000 Point Limit)",
+                        "field": "selections",
+                        "includeChildForces": false,
+                        "includeChildSelections": true,
+                        "scope": "roster",
+                        "shared": true,
+                        "type": "atLeast",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Free Force Organization", "id": "3d82-0947-7543-3ff0", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"}
+            ],
+            "constraints": [
+              {
+                "id": "c3f0-27e1-09e1-9ed8",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "d001-a967-9c38-c6cc",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "92ed-eaa1-ec06-0f9a",
+                    "childName": "Xenos - Tyranids",
+                    "field": "forces",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "727a-9674-dd94-0cc9",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "727a-9674-dd94-0cc9",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "727a-9674-dd94-0cc9",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "727a-9674-dd94-0cc9",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Maelstrom Battle Pack",
+        "id": "fa24-16df-08e7-6492",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "4315-6ca2-1d14-7115", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "272f-da2e-333e-6fdf", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "Maelstrom Detatchment",
+            "id": "df4c-2f6b-9039-8393",
+            "hidden": false,
+            "sortIndex": 0,
+            "categoryLinks": [
+              {"name": "Allegiance", "id": "fc54-77c3-906c-2b7c", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {"name": "Dedicated Transport", "id": "1b51-2ace-74ca-bd4a", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "312a-03d7-0559-c191",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "bc83-5f5a-a788-7968", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "2417-d27a-30c5-071c",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "1a46-dc35-bb47-febd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "c551-0a1a-365a-24b5",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "145b-2cfb-ba82-296b", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "e151-1c4c-24dd-95b1",
+                "comment": "!",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "9d54-8796-bc9a-ba33", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d74d-ddea-b335-d8da",
+                        "childName": "Feeder Wave",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "9d54-8796-bc9a-ba33",
+                        "type": "increment",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7212-ae7b-bd0a-69e5",
+                                "childName": "Average (1500 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "a344-db50-458b-6942",
+                                "childName": "Small (1000 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "field": "9d54-8796-bc9a-ba33",
+                        "type": "increment",
+                        "value": 2,
+                        "conditions": [
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Free Force Organization", "id": "5bd7-0f9e-75db-90ac", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"},
+              {
+                "name": "Heavy",
+                "id": "a49b-7855-e9ee-f6c3",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "1f8f-324d-a083-0d61", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "HQ",
+                "id": "1eb8-3187-3b17-aa8e",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "717a-b663-ab67-8352", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "34f2-9f3f-6a1e-f3cc", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "34f2-9f3f-6a1e-f3cc",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Lord of War",
+                "id": "61fc-668f-b6e1-1059",
+                "hidden": false,
+                "targetId": "acad-b629-5cd8-4c1f",
+                "tracked": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "8327-eddc-84c2-2966",
+                            "childName": "Override points limit?",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          },
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Rite of War", "id": "ada3-3247-7bb3-0009", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {
+                "name": "Troop",
+                "id": "d85b-a2cf-60a9-7bc5",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "5f3f-f5a0-5106-8099", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "b80c-9384-4215-9b07", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "5f3f-f5a0-5106-8099",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "1828-2ae3-698a-055f",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "385f-dc9d-818c-49a4",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "92ed-eaa1-ec06-0f9a",
+                    "childName": "Xenos - Tyranids",
+                    "field": "forces",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "dfec-e3aa-6314-ada3",
+            "hidden": false,
+            "sortIndex": 1,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "constraints": [
+              {
+                "id": "0056-3f19-aa5e-86c5",
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9870-7fc5-63ff-c540",
+                        "childName": "Xenos - Genestealer Cults",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "272f-da2e-333e-6fdf",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "272f-da2e-333e-6fdf",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "272f-da2e-333e-6fdf",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "272f-da2e-333e-6fdf",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "War Games Battle Pack",
+        "id": "83be-0f28-c1e0-d479",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "36f2-666f-bf5f-3c85", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "8757-b4af-b333-2853", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntries": [
+          {
+            "name": "War Games Detatchment",
+            "id": "e255-d12f-8119-70dc",
+            "hidden": false,
+            "sortIndex": 0,
+            "categoryLinks": [
+              {"name": "Allegiance", "id": "0a34-5236-18bb-e6ae", "hidden": false, "targetId": "803f-929f-0de3-bce7"},
+              {"name": "Dedicated Transport", "id": "4052-c6b4-06ee-d5e0", "hidden": false, "targetId": "cb56-41eb-9b8c-2a8c"},
+              {
+                "name": "Elite",
+                "id": "9941-95b1-3ade-6ee4",
+                "hidden": false,
+                "targetId": "f907-c80d-2520-e7f7",
+                "tracked": true,
+                "constraints": [{"id": "b410-3646-96e7-5fbd", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 4}]
+              },
+              {
+                "name": "Fast",
+                "id": "0e08-7390-4a55-83b3",
+                "hidden": false,
+                "targetId": "d22f-83a4-1032-2783",
+                "tracked": true,
+                "constraints": [{"id": "a143-ceb4-f82f-fc2e", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "Flyer",
+                "id": "efab-fff8-d3d1-edcc",
+                "hidden": false,
+                "targetId": "2285-8753-500e-a8f0",
+                "tracked": true,
+                "constraints": [{"id": "f84a-9668-9c23-8584", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}]
+              },
+              {
+                "name": "Fortification",
+                "id": "ab0c-6756-5f4b-afbb",
+                "comment": "!",
+                "hidden": false,
+                "targetId": "afd1-1404-6ffb-02d8",
+                "tracked": true,
+                "constraints": [{"id": "08f2-2862-7fcb-719c", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 1}],
+                "modifierGroups": [
+                  {
+                    "type": "and",
+                    "conditions": [
+                      {
+                        "childId": "d74d-ddea-b335-d8da",
+                        "childName": "Feeder Wave",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "scope": "force",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ],
+                    "modifiers": [
+                      {
+                        "field": "08f2-2862-7fcb-719c",
+                        "type": "increment",
+                        "value": 1,
+                        "conditionGroups": [
+                          {
+                            "type": "or",
+                            "conditions": [
+                              {
+                                "childId": "7212-ae7b-bd0a-69e5",
+                                "childName": "Average (1500 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              },
+                              {
+                                "childId": "a344-db50-458b-6942",
+                                "childName": "Small (1000 Point Limit)",
+                                "field": "selections",
+                                "includeChildSelections": true,
+                                "scope": "roster",
+                                "shared": true,
+                                "type": "atLeast",
+                                "value": 1
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "field": "08f2-2862-7fcb-719c",
+                        "type": "increment",
+                        "value": 2,
+                        "conditions": [
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "atLeast",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Free Force Organization", "id": "65fb-cb05-b586-0ffa", "hidden": false, "targetId": "d6f4-f5a3-6dc4-1418"},
+              {
+                "name": "Heavy",
+                "id": "8d35-4040-01d0-df1f",
+                "hidden": false,
+                "targetId": "c831-e8d6-bb33-52b3",
+                "tracked": true,
+                "constraints": [{"id": "445c-3b24-5e2b-3c60", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3}]
+              },
+              {
+                "name": "HQ",
+                "id": "d1fa-e5bc-e4cd-e05d",
+                "hidden": false,
+                "targetId": "32ec-1b0c-3325-937c",
+                "tracked": true,
+                "constraints": [
+                  {"id": "505b-8677-b57c-64ef", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 3},
+                  {"id": "f6cc-5a10-7036-ad59", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 1}
+                ],
+                "modifiers": [
+                  {
+                    "field": "f6cc-5a10-7036-ad59",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "56bb-ccc5-5fb7-3101",
+                        "childName": "SSHQ",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "name": "Lord of War",
+                "id": "5ea5-5ed6-92ec-2b58",
+                "hidden": false,
+                "targetId": "acad-b629-5cd8-4c1f",
+                "tracked": true,
+                "modifiers": [
+                  {
+                    "field": "hidden",
+                    "type": "set",
+                    "value": true,
+                    "conditionGroups": [
+                      {
+                        "type": "and",
+                        "conditions": [
+                          {
+                            "childId": "8327-eddc-84c2-2966",
+                            "childName": "Override points limit?",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          },
+                          {
+                            "childId": "e220-3a56-1eb4-4110",
+                            "childName": "Large (2000 Point Limit)",
+                            "field": "selections",
+                            "includeChildForces": true,
+                            "includeChildSelections": true,
+                            "scope": "roster",
+                            "shared": true,
+                            "type": "lessThan",
+                            "value": 1
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {"name": "Rite of War", "id": "5b4e-00a9-936b-125a", "hidden": false, "targetId": "be3a-e529-69f3-b6b9", "tracked": true},
+              {
+                "name": "Troop",
+                "id": "2a42-7298-145d-6902",
+                "hidden": false,
+                "targetId": "9f3a-4892-68dc-2701",
+                "tracked": true,
+                "constraints": [
+                  {"id": "910f-4bc8-d9fe-2a2f", "field": "selections", "scope": "parent", "shared": true, "type": "min", "value": 2},
+                  {"id": "49a1-672b-64f9-b4da", "field": "selections", "scope": "parent", "shared": true, "type": "max", "value": 6}
+                ],
+                "modifiers": [
+                  {
+                    "field": "910f-4bc8-d9fe-2a2f",
+                    "type": "increment",
+                    "value": 1,
+                    "repeats": [
+                      {
+                        "childId": "b083-5347-5eda-25b2",
+                        "childName": "SST",
+                        "field": "selections",
+                        "includeChildSelections": false,
+                        "repeats": 1,
+                        "roundUp": false,
+                        "scope": "force",
+                        "shared": true,
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "constraints": [
+              {
+                "id": "9107-d425-46f5-b97e",
+                "automatic": true,
+                "field": "selections",
+                "includeChildForces": true,
+                "includeChildSelections": true,
+                "scope": "roster",
+                "shared": true,
+                "type": "min",
+                "value": 1
+              },
+              {
+                "id": "8b9c-066b-b497-5868",
+                "automatic": true,
+                "field": "forces",
+                "includeChildForces": true,
+                "includeChildSelections": false,
+                "scope": "roster",
+                "shared": true,
+                "type": "max",
+                "value": 1
+              }
+            ],
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "92ed-eaa1-ec06-0f9a",
+                    "childName": "Xenos - Tyranids",
+                    "field": "forces",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "8757-b4af-b333-2853",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "8757-b4af-b333-2853",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "8757-b4af-b333-2853",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "8757-b4af-b333-2853",
+            "type": "set",
+            "value": 2000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shadow of War Battle Pack",
+        "id": "1163-37ac-568f-35fc",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "7db0-6fdc-9a55-5f88", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "9025-a80c-c7f7-cc00", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntryLinks": [
+          {
+            "name": "Shadow Detatchment",
+            "id": "2a0d-edf4-fe9b-4219",
+            "hidden": false,
+            "targetId": "dcca-bccf-10f6-35c7",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "92ed-eaa1-ec06-0f9a",
+                    "childName": "Xenos - Tyranids",
+                    "field": "forces",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "9025-a80c-c7f7-cc00",
+            "type": "set",
+            "value": 800,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "9025-a80c-c7f7-cc00",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "9025-a80c-c7f7-cc00",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "9025-a80c-c7f7-cc00",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "e220-3a56-1eb4-4110",
+                    "childName": "Large (2000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Void War Battle Pack",
+        "id": "ab7b-a3de-6b6a-a387",
+        "childForcesLabel": "Detachment",
+        "hidden": false,
+        "import": false,
+        "categoryLinks": [{"name": "Configuration", "id": "c330-fea5-e6df-faeb", "hidden": false, "targetId": "bbf1-bbcb-4fd7-5eda"}],
+        "constraints": [{"id": "8a86-3ae5-b0f1-d795", "field": "cbdc-411c-cf55-3186", "scope": "parent", "shared": true, "type": "max", "value": 0}],
+        "forceEntryLinks": [
+          {
+            "name": "Allied Detatchment",
+            "id": "2452-9313-ced3-04c2",
+            "hidden": false,
+            "sortIndex": 1,
+            "targetId": "24ec-3d2c-456d-fe9a",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": false,
+                "conditionGroups": [
+                  {
+                    "type": "or",
+                    "conditions": [
+                      {
+                        "childId": "9870-7fc5-63ff-c540",
+                        "childName": "Xenos - Genestealer Cults",
+                        "field": "forces",
+                        "includeChildSelections": false,
+                        "scope": "primary-catalogue",
+                        "shared": true,
+                        "type": "instanceOf",
+                        "value": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Void Detatchment",
+            "id": "c0b1-4146-f8ad-13a5",
+            "hidden": false,
+            "sortIndex": 0,
+            "targetId": "8f24-f218-6486-ad1e",
+            "type": "forceEntry",
+            "modifiers": [
+              {
+                "field": "hidden",
+                "type": "set",
+                "value": true,
+                "conditions": [
+                  {
+                    "childId": "92ed-eaa1-ec06-0f9a",
+                    "childName": "Xenos - Tyranids",
+                    "field": "forces",
+                    "includeChildSelections": false,
+                    "scope": "primary-catalogue",
+                    "shared": true,
+                    "type": "notInstanceOf",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "modifiers": [
+          {
+            "field": "8a86-3ae5-b0f1-d795",
+            "type": "set",
+            "value": 1000,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "a344-db50-458b-6942",
+                    "childName": "Small (1000 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "8a86-3ae5-b0f1-d795",
+            "type": "set",
+            "value": 1500,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "7212-ae7b-bd0a-69e5",
+                    "childName": "Average (1500 Point Limit)",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  },
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "lessThan",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "8a86-3ae5-b0f1-d795",
+            "type": "set",
+            "value": -1,
+            "conditionGroups": [
+              {
+                "type": "and",
+                "conditions": [
+                  {
+                    "childId": "4043-6681-8508-632a",
+                    "childName": "Override points limit?",
+                    "field": "selections",
+                    "includeChildSelections": true,
+                    "scope": "force",
+                    "shared": true,
+                    "type": "atLeast",
+                    "value": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "field": "8a86-3ae5-b0f1-d795",
             "type": "set",
             "value": 2000,
             "conditionGroups": [
