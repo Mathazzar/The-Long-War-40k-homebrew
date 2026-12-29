@@ -11449,7 +11449,7 @@
                     "field": "add-info",
                     "scope": "force",
                     "type": "add",
-                    "value": "74b8-7376-0fc7-8b8f",
+                    "value": "08c5-282b-7023-2baa",
                     "conditions": [
                       {
                         "childId": "3e59-627b-ab42-b1d5",
@@ -15296,19 +15296,6 @@
             "hidden": false
           }
         ]
-      },
-      {
-        "name": "Skirmisher",
-        "id": "8bd6-1e91-b6da-5902",
-        "defaultAmount": "1",
-        "hidden": false,
-        "import": true,
-        "type": "upgrade",
-        "constraints": [
-          {"id": "f139-d471-2928-4e96-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-          {"id": "f139-d471-2928-4e96-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-        ],
-        "infoLinks": [{"name": "Skirmisher", "id": "19fc-be03-29c6-47ff", "hidden": false, "targetId": "066a-f61a-1732-66d5", "type": "rule"}]
       },
       {
         "name": "Boltgun & Grenade Launcher",
@@ -23191,10 +23178,7 @@
                     "import": true,
                     "type": "upgrade",
                     "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 15}],
-                    "entryLinks": [
-                      {"name": "Skirmisher", "id": "7cc8-d1e6-4050-54d6", "hidden": false, "import": true, "targetId": "8bd6-1e91-b6da-5902", "type": "selectionEntry"},
-                      {"name": "Camo Cloaks", "id": "f15f-820d-4bfd-503c", "hidden": false, "import": true, "targetId": "4aaa-4cad-ce29-b8ef", "type": "selectionEntry"}
-                    ],
+                    "entryLinks": [{"name": "Camo Cloaks", "id": "f15f-820d-4bfd-503c", "hidden": false, "import": true, "targetId": "4aaa-4cad-ce29-b8ef", "type": "selectionEntry"}],
                     "modifierGroups": [
                       {
                         "type": "and",
@@ -23218,6 +23202,14 @@
                             "value": "Precision Hits"
                           }
                         ]
+                      }
+                    ],
+                    "rules": [
+                      {
+                        "name": "Vanguard Operator",
+                        "id": "c6d6-9cdf-7eaf-7571",
+                        "description": "A model with this upgrade gains the Precision Hits special rule on all weapons it is equipped with. The model also exchanges its Power Armour for Phobos Armour and Camo Cloak. The model gains the Skirmisher special rules.",
+                        "hidden": false
                       }
                     ]
                   },
@@ -23516,7 +23508,6 @@
                             "value": 1
                           }
                         ],
-                        "infoLinks": [{"name": "Psyker (x)", "id": "327a-5dac-4ba7-a9e4", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"}],
                         "selectionEntries": [
                           {
                             "name": "Psyker (2)",
@@ -23524,9 +23515,17 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
-                            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+                            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                            "infoLinks": [{"name": "Psyker (x)", "id": "c6ae-51eb-1dd7-fd06", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"}]
                           },
-                          {"name": "Psyker (1)", "id": "d292-b4ae-66a4-732d", "hidden": false, "import": true, "type": "upgrade"}
+                          {
+                            "name": "Psyker (1)",
+                            "id": "d292-b4ae-66a4-732d",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "infoLinks": [{"name": "Psyker (x)", "id": "327a-5dac-4ba7-a9e4", "hidden": false, "targetId": "dbd6-a688-796e-e22e", "type": "rule"}]
+                          }
                         ]
                       }
                     ]
@@ -23677,7 +23676,6 @@
                             "value": 1
                           }
                         ],
-                        "infoLinks": [{"name": "Battle Smith (x)", "id": "cd71-0c3d-e0e7-abff", "hidden": false, "targetId": "1bae-372c-fb85-7975", "type": "rule"}],
                         "selectionEntries": [
                           {
                             "name": "Battle Smith (2)",
@@ -23685,9 +23683,17 @@
                             "hidden": false,
                             "import": true,
                             "type": "upgrade",
-                            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
+                            "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}],
+                            "infoLinks": [{"name": "Battle Smith (x)", "id": "56f4-ff40-f1ea-09a7", "hidden": false, "targetId": "1bae-372c-fb85-7975", "type": "rule"}]
                           },
-                          {"name": "Battle Smith (1)", "id": "59d6-f679-3937-9612", "hidden": false, "import": true, "type": "upgrade"}
+                          {
+                            "name": "Battle Smith (1)",
+                            "id": "59d6-f679-3937-9612",
+                            "hidden": false,
+                            "import": true,
+                            "type": "upgrade",
+                            "infoLinks": [{"name": "Battle Smith (x)", "id": "cd71-0c3d-e0e7-abff", "hidden": false, "targetId": "1bae-372c-fb85-7975", "type": "rule"}]
+                          }
                         ]
                       }
                     ]
@@ -23713,7 +23719,6 @@
                           {"id": "1395-bf7f-fc3d-57c3-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
                         ]
                       },
-                      {"name": "Skirmisher", "id": "50a4-8875-f328-222f", "hidden": false, "targetId": "8bd6-1e91-b6da-5902", "type": "selectionEntry"},
                       {
                         "name": "Grav-Chute",
                         "id": "10b6-3522-0c44-97c7",
@@ -23735,32 +23740,12 @@
                         "costs": [{"name": "pts", "typeId": "cbdc-411c-cf55-3186", "value": 10}]
                       }
                     ],
-                    "selectionEntries": [
+                    "rules": [
                       {
-                        "name": "Scout",
-                        "id": "7654-f324-cf0d-dd4a",
-                        "defaultAmount": "1",
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [
-                          {"id": "c22e-6e0f-2c00-b9a2-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "c22e-6e0f-2c00-b9a2-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ],
-                        "infoLinks": [{"name": "Scout", "id": "c6b1-7813-0c70-3e1b", "hidden": false, "targetId": "40e0-db51-99ce-684c", "type": "rule"}]
-                      },
-                      {
-                        "name": "Fear (x)",
-                        "id": "4959-713b-7263-82f6",
-                        "defaultAmount": "1",
-                        "hidden": false,
-                        "import": true,
-                        "type": "upgrade",
-                        "constraints": [
-                          {"id": "b497-7973-25b1-f5b4-min", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "min", "value": 1},
-                          {"id": "b497-7973-25b1-f5b4-max", "field": "selections", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "max", "value": 1}
-                        ],
-                        "infoLinks": [{"name": "Fear (x)", "id": "def7-7c59-6411-03a5", "hidden": false, "targetId": "719f-3e8c-b6f2-54ee", "type": "rule"}]
+                        "name": "Reiver Commando",
+                        "id": "2392-fabe-c893-38f7",
+                        "description": "A model with this upgrade exchanges its Power Armour for Phobos Armour and gains Shock Grenades. The model gains the Fear (1), Skirmisher and Scout special rules.",
+                        "hidden": false
                       }
                     ]
                   }
@@ -37341,9 +37326,9 @@
             "infoLinks": [
               {"name": "And they shall know no Fear", "id": "9b98-6353-d20b-4e51", "hidden": false, "targetId": "f40b-cc5e-6659-c56e", "type": "rule"},
               {"name": "Relentless", "id": "9c32-b434-b726-289b", "hidden": false, "targetId": "bc7d-2fe4-c376-c0ab", "type": "rule"},
-              {"name": "Hammer of Wrath (x)", "id": "4492-19ed-f225-d4d4", "hidden": false, "targetId": "30b0-80e3-98a2-567c", "type": "rule"},
+              {"name": "Hammer of Wrath (1)", "id": "4492-19ed-f225-d4d4", "hidden": false, "targetId": "7a46-3f34-61fb-6623", "type": "rule"},
               {"name": "Fade & Fire", "id": "6f8e-90ed-fc2d-070e", "hidden": false, "targetId": "a9fb-3a41-13a5-83a4", "type": "rule"},
-              {"name": "Firing Protocols (x)", "id": "c722-8453-36e3-1685", "hidden": false, "targetId": "0947-7853-b23a-ff17", "type": "rule"},
+              {"name": "Firing Protocols (All)", "id": "c722-8453-36e3-1685", "hidden": false, "targetId": "c2fd-671e-ca9f-bb28", "type": "rule"},
               {"name": "Support Squad", "id": "0466-f5f2-d675-d986", "hidden": false, "targetId": "b206-387f-6a4e-2a67", "type": "rule"}
             ],
             "profiles": [
