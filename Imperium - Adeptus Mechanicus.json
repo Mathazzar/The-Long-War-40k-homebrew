@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "6d84-fac5-77c6-2cdc",
-    "revision": 14,
+    "revision": 15,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "0e79-b452-6d4b-0244", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -1873,7 +1873,8 @@
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
-                      }
+                      },
+                      {"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
@@ -2184,6 +2185,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -2304,7 +2323,8 @@
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
-                      }
+                      },
+                      {"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
@@ -2615,6 +2635,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -2774,6 +2812,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -2906,7 +2962,8 @@
                         "shared": true,
                         "type": "notInstanceOf",
                         "value": 1
-                      }
+                      },
+                      {"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
@@ -3060,6 +3117,12 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "error",
+            "type": "add",
+            "value": "{this} requires an Allied Detachment",
+            "conditions": [{"childId": "24ec-3d2c-456d-fe9a", "childName": "Allied Detatchment", "field": "forces", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
           }
         ]
       }

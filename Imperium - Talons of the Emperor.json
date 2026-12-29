@@ -7,7 +7,7 @@
     "gameSystemRevision": 3,
     "library": false,
     "publicationId": "dc2f-4748-e72e-f22e",
-    "revision": 12,
+    "revision": 13,
     "type": "catalogue",
     "catalogueLinks": [{"name": "Imperium - shared rules", "id": "ebc0-ca6c-2f5c-465b", "targetId": "cb87-e388-9772-a046", "type": "catalogue"}],
     "categoryEntries": [
@@ -452,59 +452,65 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
-                    "conditions": [
+                    "type": "and",
+                    "conditionGroups": [
                       {
-                        "childId": "6dd6-ae0e-57c0-a5f7",
-                        "childName": "Imperium - Talons of the Emperor",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ae00-f16b-1c93-5c92",
-                        "childName": "Imperium - Imperial Guard",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "de0d-e9d3-a3b9-cf6d",
-                        "childName": "Imperium - Sisters of Battle",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "42ee-b2e7-9d9b-3c8b",
-                        "childName": "Imperium - Adeptus Mechanicus",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3a8c-a55f-a279-a31d",
-                        "childName": "Imperium - Imperial Agents",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6dd6-ae0e-57c0-a5f7",
+                            "childName": "Imperium - Talons of the Emperor",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
-                    ]
+                    ],
+                    "conditions": [{"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -814,6 +820,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -840,59 +864,65 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
-                    "conditions": [
+                    "type": "and",
+                    "conditionGroups": [
                       {
-                        "childId": "6dd6-ae0e-57c0-a5f7",
-                        "childName": "Imperium - Talons of the Emperor",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ae00-f16b-1c93-5c92",
-                        "childName": "Imperium - Imperial Guard",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "de0d-e9d3-a3b9-cf6d",
-                        "childName": "Imperium - Sisters of Battle",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "42ee-b2e7-9d9b-3c8b",
-                        "childName": "Imperium - Adeptus Mechanicus",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3a8c-a55f-a279-a31d",
-                        "childName": "Imperium - Imperial Agents",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6dd6-ae0e-57c0-a5f7",
+                            "childName": "Imperium - Talons of the Emperor",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
-                    ]
+                    ],
+                    "conditions": [{"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -1202,6 +1232,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -1361,6 +1409,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -1399,59 +1465,65 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
-                    "conditions": [
+                    "type": "and",
+                    "conditionGroups": [
                       {
-                        "childId": "6dd6-ae0e-57c0-a5f7",
-                        "childName": "Imperium - Talons of the Emperor",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "ae00-f16b-1c93-5c92",
-                        "childName": "Imperium - Imperial Guard",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "de0d-e9d3-a3b9-cf6d",
-                        "childName": "Imperium - Sisters of Battle",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "42ee-b2e7-9d9b-3c8b",
-                        "childName": "Imperium - Adeptus Mechanicus",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
-                      },
-                      {
-                        "childId": "3a8c-a55f-a279-a31d",
-                        "childName": "Imperium - Imperial Agents",
-                        "field": "forces",
-                        "includeChildSelections": false,
-                        "scope": "primary-catalogue",
-                        "shared": true,
-                        "type": "instanceOf",
-                        "value": 1
+                        "type": "or",
+                        "conditions": [
+                          {
+                            "childId": "6dd6-ae0e-57c0-a5f7",
+                            "childName": "Imperium - Talons of the Emperor",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "ae00-f16b-1c93-5c92",
+                            "childName": "Imperium - Imperial Guard",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "de0d-e9d3-a3b9-cf6d",
+                            "childName": "Imperium - Sisters of Battle",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "42ee-b2e7-9d9b-3c8b",
+                            "childName": "Imperium - Adeptus Mechanicus",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          },
+                          {
+                            "childId": "3a8c-a55f-a279-a31d",
+                            "childName": "Imperium - Imperial Agents",
+                            "field": "forces",
+                            "includeChildSelections": false,
+                            "scope": "primary-catalogue",
+                            "shared": true,
+                            "type": "instanceOf",
+                            "value": 1
+                          }
+                        ]
                       }
-                    ]
+                    ],
+                    "conditions": [{"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}]
                   }
                 ]
               }
@@ -1604,6 +1676,12 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "error",
+            "type": "add",
+            "value": "{this} requires an Allied Detachment",
+            "conditions": [{"childId": "24ec-3d2c-456d-fe9a", "childName": "Allied Detatchment", "field": "forces", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
           }
         ]
       }

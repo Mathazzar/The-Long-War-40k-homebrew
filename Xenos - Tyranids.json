@@ -1902,7 +1902,7 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
+                    "type": "and",
                     "conditions": [
                       {
                         "childId": "9870-7fc5-63ff-c540",
@@ -1913,7 +1913,8 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
-                      }
+                      },
+                      {"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
@@ -2420,6 +2421,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -2729,7 +2748,7 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
+                    "type": "and",
                     "conditions": [
                       {
                         "childId": "9870-7fc5-63ff-c540",
@@ -2740,7 +2759,8 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
-                      }
+                      },
+                      {"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
@@ -2866,6 +2886,12 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "error",
+            "type": "add",
+            "value": "{this} requires an Allied Detachment",
+            "conditions": [{"childId": "24ec-3d2c-456d-fe9a", "childName": "Allied Detatchment", "field": "forces", "scope": "parent", "shared": true, "type": "lessThan", "value": 1}]
           }
         ]
       },
@@ -3266,6 +3292,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -3423,6 +3467,24 @@
                 ]
               }
             ]
+          },
+          {
+            "field": "warning",
+            "type": "add",
+            "value": "Add main Detachment",
+            "conditions": [
+              {
+                "childId": "force",
+                "childName": "force",
+                "field": "forces",
+                "includeChildForces": false,
+                "includeChildSelections": false,
+                "scope": "force",
+                "shared": true,
+                "type": "lessThan",
+                "value": 1
+              }
+            ]
           }
         ]
       },
@@ -3449,7 +3511,7 @@
                 "value": false,
                 "conditionGroups": [
                   {
-                    "type": "or",
+                    "type": "and",
                     "conditions": [
                       {
                         "childId": "9870-7fc5-63ff-c540",
@@ -3460,7 +3522,8 @@
                         "shared": true,
                         "type": "instanceOf",
                         "value": 1
-                      }
+                      },
+                      {"childId": "any", "childName": "any", "field": "forces", "includeChildSelections": false, "scope": "parent", "shared": true, "type": "atLeast", "value": 1}
                     ]
                   }
                 ]
